@@ -4,8 +4,117 @@
   "end": "2026-11-26"
  },
  "total_decks": 588,
- "median_cost": null,
- "budget": [],
+ "median_cost": 15530,
+ "budget": [
+  {
+   "id": "4fa573",
+   "name": "妖精エルフ",
+   "class": "エルフ",
+   "cost": 10008,
+   "count": 17,
+   "winner": 2,
+   "share": 0.0289,
+   "win_share": 0.0267,
+   "min": {
+    "cost": 6830,
+    "deck_id": "GQ6KN",
+    "date": "2026-11-15",
+    "rank": 8,
+    "player": "信者",
+    "friend_code": "QMMCL"
+   }
+  },
+  {
+   "id": "4a4129",
+   "name": "スペルプリコネ",
+   "class": "プリンセスコネクト！Re:Dive",
+   "cost": 11513,
+   "count": 12,
+   "winner": 1,
+   "share": 0.0204,
+   "win_share": 0.0133,
+   "min": {
+    "cost": 6870,
+    "deck_id": "2C04EG",
+    "date": "2026-11-03",
+    "rank": 7,
+    "player": "GIGAS",
+    "friend_code": "AIJGV"
+   }
+  },
+  {
+   "id": "f9c4be",
+   "name": "宴楽ロイヤル",
+   "class": "ロイヤル",
+   "cost": 11623,
+   "count": 16,
+   "winner": 0,
+   "share": 0.0272,
+   "win_share": 0.0,
+   "min": {
+    "cost": 10990,
+    "deck_id": "2R1W7A",
+    "date": "2026-11-15",
+    "rank": 3,
+    "player": "鮭",
+    "friend_code": "HOVJN"
+   }
+  },
+  {
+   "id": "75161d",
+   "name": "宴楽ナイトメア",
+   "class": "ナイトメア",
+   "cost": 11853,
+   "count": 21,
+   "winner": 2,
+   "share": 0.0357,
+   "win_share": 0.0267,
+   "min": {
+    "cost": 10100,
+    "deck_id": "12X9NC",
+    "date": "2026-11-14",
+    "rank": 2,
+    "player": "立",
+    "friend_code": "BOLRM"
+   }
+  },
+  {
+   "id": "e4937d",
+   "name": "八獄ウィッチ",
+   "class": "ウィッチ",
+   "cost": 13841,
+   "count": 33,
+   "winner": 4,
+   "share": 0.0561,
+   "win_share": 0.0533,
+   "min": {
+    "cost": 11590,
+    "deck_id": "149Q8Y",
+    "date": "2026-11-22",
+    "rank": 4,
+    "player": "雛森",
+    "friend_code": "LPDWF"
+   }
+  },
+  {
+   "id": "99ed4f",
+   "name": "ゴブリンナイトメア",
+   "class": "ナイトメア",
+   "cost": 15170,
+   "count": 57,
+   "winner": 6,
+   "share": 0.0969,
+   "win_share": 0.08,
+   "min": {
+    "cost": 6430,
+    "deck_id": "16FRCG",
+    "date": "2026-11-03",
+    "rank": 6,
+    "player": "koo",
+    "friend_code": "NTTWX"
+   }
+  }
+ ],
  "starters": [
   {
    "code": "EBD01",
