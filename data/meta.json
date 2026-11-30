@@ -1,744 +1,472 @@
 {
   "period": {
-    "start": "2026-11-02",
-    "end": "2026-11-26"
+    "start": "2026-11-27",
+    "end": "2026-11-29"
   },
-  "prev_period": "2026-10-19~2026-11-01",
-  "total_decks": 588,
-  "total_winners": 75,
-  "total_finalists": 150,
+  "prev_period": "2026-11-02~2026-11-26",
+  "total_decks": 209,
+  "total_winners": 26,
+  "total_finalists": 52,
   "event_title": null,
   "archetypes": [
     {
-      "id": "fe5069",
-      "name": "レヴィオンロイヤル",
-      "class": "ロイヤル",
-      "count": 134,
-      "winner": 22,
-      "finalist": 43,
-      "top8_share": 0.2279,
-      "win_share": 0.2933,
-      "deck_rank": 0.69,
+      "id": "1cd490",
+      "name": "闇グラブル",
+      "class": "グランブルーファンタジー",
+      "count": 40,
+      "winner": 7,
+      "finalist": 12,
+      "top8_share": 0.1914,
+      "win_share": 0.2692,
+      "deck_rank": 0.9,
       "top_cards": [
-        "レヴィオンの超越者・ユリウス",
-        "テンタクルバイト",
-        "レヴィオンアックス・ジェノ"
+        "神狼・シス",
+        "闇の理・フェディエル",
+        "メグの親友・まりっぺ"
       ],
-      "prev_id": "b63b09"
+      "prev_id": null
     },
     {
-      "id": "e79924",
+      "id": "65be31",
+      "name": "風グラブル",
+      "class": "グランブルーファンタジー",
+      "count": 26,
+      "winner": 6,
+      "finalist": 11,
+      "top8_share": 0.1244,
+      "win_share": 0.2308,
+      "deck_rank": 1.12,
+      "top_cards": [
+        "風の理・イーウィヤ",
+        "護国真龍・スカーサハ",
+        "眠れる獅子・モルドレッド"
+      ],
+      "prev_id": null
+    },
+    {
+      "id": "8e0fc8",
+      "name": "光グラブル",
+      "class": "グランブルーファンタジー",
+      "count": 23,
+      "winner": 1,
+      "finalist": 7,
+      "top8_share": 0.11,
+      "win_share": 0.0385,
+      "deck_rank": -0.57,
+      "top_cards": [
+        "魔導の申し子・フュンフ",
+        "オンリー・ワン・ウィッシュ",
+        "生滅の技巧・ネハン"
+      ],
+      "prev_id": null
+    },
+    {
+      "id": "63e18e",
+      "name": "水グラブル",
+      "class": "グランブルーファンタジー",
+      "count": 21,
+      "winner": 3,
+      "finalist": 4,
+      "top8_share": 0.1005,
+      "win_share": 0.1154,
+      "deck_rank": 0.38,
+      "top_cards": [
+        "水の理・ワムデュス",
+        "空慕う帰還者・カシウス",
+        "虹色の弓使い・クピタン"
+      ],
+      "prev_id": null
+    },
+    {
+      "id": "5f9745",
       "name": "侮蔑ドラゴン",
       "class": "ドラゴン",
-      "count": 99,
-      "winner": 19,
-      "finalist": 35,
-      "top8_share": 0.1684,
-      "win_share": 0.2533,
-      "deck_rank": 0.71,
+      "count": 20,
+      "winner": 4,
+      "finalist": 6,
+      "top8_share": 0.0957,
+      "win_share": 0.1538,
+      "deck_rank": 0.4,
       "top_cards": [
         "侮蔑の絶傑・ガルミーユ",
         "烈絶の侮蔑・ガルミーユ",
         "烈絶の顕現・ガルミーユ"
       ],
-      "prev_id": "89d65f"
+      "prev_id": "e79924"
     },
     {
-      "id": "99ed4f",
-      "name": "ゴブリンナイトメア",
-      "class": "ナイトメア",
-      "count": 57,
-      "winner": 6,
-      "finalist": 12,
-      "top8_share": 0.0969,
-      "win_share": 0.08,
-      "deck_rank": -0.47,
-      "top_cards": [
-        "ゴブリンエンペラー",
-        "ゴブリンクイーン",
-        "ゴブリンリーダー"
-      ],
-      "prev_id": "2a131d"
-    },
-    {
-      "id": "e9b692",
-      "name": "学院ウィッチ",
-      "class": "ウィッチ",
-      "count": 55,
-      "winner": 8,
-      "finalist": 14,
-      "top8_share": 0.0935,
-      "win_share": 0.1067,
-      "deck_rank": 0.51,
-      "top_cards": [
-        "魔術の始祖・マナリア",
-        "マナリアパーティー",
-        "宿題やるですぅ！"
-      ],
-      "prev_id": "97b0a4"
-    },
-    {
-      "id": "e4937d",
-      "name": "八獄ウィッチ",
-      "class": "ウィッチ",
-      "count": 33,
-      "winner": 4,
-      "finalist": 7,
-      "top8_share": 0.0561,
-      "win_share": 0.0533,
-      "deck_rank": 0.12,
-      "top_cards": [
-        "耽溺の咎人・セフィー",
-        "開闢の予言者",
-        "アズヴォルト"
-      ],
-      "prev_id": "313390"
-    },
-    {
-      "id": "75161d",
-      "name": "宴楽ナイトメア",
-      "class": "ナイトメア",
-      "count": 21,
-      "winner": 2,
-      "finalist": 6,
-      "top8_share": 0.0357,
-      "win_share": 0.0267,
-      "deck_rank": 0.52,
-      "top_cards": [
-        "デモンズグリード・パラセリゼ",
-        "デモンズドミネーター・ゼロヌア",
-        "底無しの契約"
-      ],
-      "prev_id": "7d2904"
-    },
-    {
-      "id": "f2d3fc",
-      "name": "守護ビショップ",
-      "class": "ビショップ",
-      "count": 20,
-      "winner": 0,
-      "finalist": 3,
-      "top8_share": 0.034,
-      "win_share": 0.0,
-      "deck_rank": -1.8,
-      "top_cards": [
-        "ホーリーセイバー",
-        "白翼の慈愛・アイテール",
-        "希望の守護者・ソニア"
-      ],
-      "prev_id": "0ff618"
-    },
-    {
-      "id": "8f58c3",
-      "name": "人形エルフ",
-      "class": "エルフ",
-      "count": 17,
-      "winner": 3,
-      "finalist": 4,
-      "top8_share": 0.0289,
-      "win_share": 0.04,
-      "deck_rank": -0.82,
-      "top_cards": [
-        "シンフォニアハート・ツヴァイ",
-        "プロシードハート・オーキス",
-        "心有る共闘"
-      ],
-      "prev_id": "1373ac"
-    },
-    {
-      "id": "4fa573",
-      "name": "妖精エルフ",
-      "class": "エルフ",
-      "count": 17,
-      "winner": 2,
-      "finalist": 5,
-      "top8_share": 0.0289,
-      "win_share": 0.0267,
-      "deck_rank": 1.12,
-      "top_cards": [
-        "フェアリーブレイダー・アマツ",
-        "純粋なるウォーターフェアリー",
-        "ブレスフェアリーダンサー"
-      ],
-      "prev_id": "ec1fa3"
-    },
-    {
-      "id": "f9c4be",
-      "name": "宴楽ロイヤル",
+      "id": "36f942",
+      "name": "レヴィオンロイヤル",
       "class": "ロイヤル",
       "count": 16,
-      "winner": 0,
-      "finalist": 1,
-      "top8_share": 0.0272,
-      "win_share": 0.0,
-      "deck_rank": -1.06,
+      "winner": 1,
+      "finalist": 3,
+      "top8_share": 0.0766,
+      "win_share": 0.0385,
+      "deck_rank": 0.12,
       "top_cards": [
-        "千金武装の大参謀・アルメリゼ",
-        "艶やかなる太夫・ギンネ",
-        "達人の芸者"
+        "レヴィオンの超越者・ユリウス",
+        "レヴィオンの迅雷・アルベール",
+        "約束の栄光・ガウェイン"
       ],
-      "prev_id": "658b34"
+      "prev_id": "fe5069"
     },
     {
-      "id": "a07f15",
+      "id": "d60708",
+      "name": "守護ビショップ",
+      "class": "ビショップ",
+      "count": 10,
+      "winner": 0,
+      "finalist": 1,
+      "top8_share": 0.0478,
+      "win_share": 0.0,
+      "deck_rank": -2.1,
+      "top_cards": [
+        "グランドナイト・ウィルバート",
+        "ホーリーセイバー",
+        "白翼の慈愛・アイテール"
+      ],
+      "prev_id": "f2d3fc"
+    },
+    {
+      "id": "86f8b8",
+      "name": "土グラブル",
+      "class": "グランブルーファンタジー",
+      "count": 8,
+      "winner": 0,
+      "finalist": 1,
+      "top8_share": 0.0383,
+      "win_share": 0.0,
+      "deck_rank": -2.25,
+      "top_cards": [
+        "刀神・オクトー",
+        "土の理・ガレヲン",
+        "怪力乱神・サラーサ"
+      ],
+      "prev_id": null
+    },
+    {
+      "id": "1375f6",
       "name": "アイドルウィッチ",
       "class": "ウィッチ",
-      "count": 14,
+      "count": 5,
       "winner": 1,
-      "finalist": 1,
-      "top8_share": 0.0238,
-      "win_share": 0.0133,
-      "deck_rank": -1.36,
+      "finalist": 2,
+      "top8_share": 0.0239,
+      "win_share": 0.0385,
+      "deck_rank": 0.8,
       "top_cards": [
         "奏絶の破壊・リーシェナ",
         "奏絶の顕現・リーシェナ",
         "破壊の継承者・アクシア"
       ],
-      "prev_id": "b1c15c"
+      "prev_id": "a07f15"
     },
     {
-      "id": "4a4129",
-      "name": "スペルプリコネ",
-      "class": "プリンセスコネクト！Re:Dive",
-      "count": 12,
-      "winner": 1,
-      "finalist": 3,
-      "top8_share": 0.0204,
-      "win_share": 0.0133,
-      "deck_rank": -0.75,
-      "top_cards": [
-        "いつか、また会う未来で",
-        "ユニ",
-        "クロエ"
-      ],
-      "prev_id": "785381"
-    },
-    {
-      "id": "60b9ea",
-      "name": "2コスナイトメア",
-      "class": "ナイトメア",
-      "count": 10,
-      "winner": 0,
-      "finalist": 1,
-      "top8_share": 0.017,
-      "win_share": 0.0,
-      "deck_rank": -1.9,
-      "top_cards": [
-        "ケルヌンノス",
-        "スケルトンレイダー",
-        "ブラッドロード・ユヅキ"
-      ],
-      "prev_id": "8ae26e"
-    },
-    {
-      "id": "ff0be5",
-      "name": "横並びウマ娘",
-      "class": "ウマ娘 プリティーダービー",
-      "count": 10,
-      "winner": 0,
-      "finalist": 1,
-      "top8_share": 0.017,
-      "win_share": 0.0,
-      "deck_rank": -1.7,
-      "top_cards": [
-        "〔Escorte étoile〕シリウスシンボリ",
-        "〔全力疾走〕オグリキャップ",
-        "〔うららか・ぱっしょん♪〕ハルウララ"
-      ],
-      "prev_id": "22974e"
-    },
-    {
-      "id": "251d00",
-      "name": "透京ウィッチ",
+      "id": "78bcbc",
+      "name": "学院ウィッチ",
       "class": "ウィッチ",
-      "count": 8,
-      "winner": 1,
-      "finalist": 1,
-      "top8_share": 0.0136,
-      "win_share": 0.0133,
-      "deck_rank": -0.12,
-      "top_cards": [
-        "ジュエリーマネージャー・フラージュ",
-        "栄光の華・エレノア",
-        "越光の六銘伝・マナ"
-      ],
-      "prev_id": "148e42"
-    },
-    {
-      "id": "b1e8d9",
-      "name": "コントロールビショップ",
-      "class": "ビショップ",
-      "count": 7,
-      "winner": 1,
-      "finalist": 1,
-      "top8_share": 0.0119,
-      "win_share": 0.0133,
-      "deck_rank": -0.14,
-      "top_cards": [
-        "悠久の絶望",
-        "ゴッド・オブ・カース",
-        "干絶の飢餓・ギルネリーゼ"
-      ],
-      "prev_id": "52a6b8"
-    },
-    {
-      "id": "1ed6a2",
-      "name": "狩人エルフ",
-      "class": "エルフ",
-      "count": 6,
-      "winner": 1,
-      "finalist": 2,
-      "top8_share": 0.0102,
-      "win_share": 0.0133,
-      "deck_rank": 0.0,
-      "top_cards": [
-        "絶命の顕現・エズディア",
-        "不殺の使徒",
-        "駆逐の死矢"
-      ],
-      "prev_id": "c28b0a"
-    },
-    {
-      "id": "2d7e80",
-      "name": "7ドラゴン",
-      "class": "ドラゴン",
-      "count": 4,
-      "winner": 0,
-      "finalist": 1,
-      "top8_share": 0.0068,
-      "win_share": 0.0,
-      "deck_rank": -1.75,
-      "top_cards": [
-        "灼熱のアナテマ・バーンドナイト",
-        "荒波のドラグーン・ザハール",
-        "蒼炎のドラゴニュート"
-      ],
-      "prev_id": "8c3e4c"
-    },
-    {
-      "id": "0e5d10",
-      "name": "NCナイトメア",
-      "class": "ナイトメア",
-      "count": 4,
-      "winner": 1,
-      "finalist": 2,
-      "top8_share": 0.0068,
-      "win_share": 0.0133,
-      "deck_rank": 0.25,
-      "top_cards": [
-        "ストレイホロウ・イルガンノ",
-        "異形",
-        "人外魔境・クリストフ"
-      ],
-      "prev_id": "e31e57"
-    },
-    {
-      "id": "89a9f2",
-      "name": "ミロエルナイトメア",
-      "class": "ナイトメア",
       "count": 4,
       "winner": 0,
       "finalist": 0,
-      "top8_share": 0.0068,
+      "top8_share": 0.0191,
       "win_share": 0.0,
       "deck_rank": -2.5,
       "top_cards": [
-        "勅令の咎人・イステンデッド",
-        "アズヴォルト",
-        "滅屍の執行者・ミロエル"
+        "御伽の姫・アマリリス",
+        "破式の執行者・シュマエル",
+        "精彩の魔導・アン"
       ],
-      "prev_id": "5e8cb1"
+      "prev_id": "e9b692"
     },
     {
-      "id": "e03494",
-      "name": "コンボエルフ",
-      "class": "エルフ",
-      "count": 3,
-      "winner": 0,
-      "finalist": 0,
-      "top8_share": 0.0051,
-      "win_share": 0.0,
-      "deck_rank": -1.33,
-      "top_cards": [
-        "〔渚の花嫁〕新田美波",
-        "不思議な青空・アリス",
-        "深緑の弓使い・アリサ"
-      ],
-      "prev_id": "94e5d9"
-    },
-    {
-      "id": "feb942",
-      "name": "クレストビショップ",
-      "class": "ビショップ",
-      "count": 3,
-      "winner": 0,
-      "finalist": 0,
-      "top8_share": 0.0051,
-      "win_share": 0.0,
-      "deck_rank": -2.33,
-      "top_cards": [
-        "安息の継承者・ヒメカ",
-        "結盟の咎人・エルラーデ",
-        "絶望の顕現・マーウィン"
-      ],
-      "prev_id": "475a57"
-    },
-    {
-      "id": "28a7e3",
-      "name": "天使ロイヤル",
-      "class": "ロイヤル",
-      "count": 3,
-      "winner": 0,
-      "finalist": 0,
-      "top8_share": 0.0051,
-      "win_share": 0.0,
-      "deck_rank": -2.33,
-      "top_cards": [
-        "グランスエンジェル",
-        "フォーリンショット",
-        "ベルエンジェル"
-      ],
-      "prev_id": "033db9"
-    },
-    {
-      "id": "b876c3",
-      "name": "財宝ロイヤル",
-      "class": "ロイヤル",
-      "count": 3,
-      "winner": 1,
-      "finalist": 2,
-      "top8_share": 0.0051,
-      "win_share": 0.0133,
-      "deck_rank": 2.0,
-      "top_cards": [
-        "出航の咎人・バルバロス",
-        "空絶の簒奪・オクトリス",
-        "潮流の砲手"
-      ],
-      "prev_id": "996d38"
-    },
-    {
-      "id": "04c778",
-      "name": "コントロールナイトメア",
+      "id": "86ee8b",
+      "name": "ゴブリンナイトメア",
       "class": "ナイトメア",
-      "count": 3,
-      "winner": 0,
-      "finalist": 0,
-      "top8_share": 0.0051,
-      "win_share": 0.0,
-      "deck_rank": -1.33,
-      "top_cards": [
-        "沈黙の詩",
-        "沈黙の絶傑・ルルナイ",
-        "ソウルコンバージョン"
-      ],
-      "prev_id": "944696"
-    },
-    {
-      "id": "c095f8",
-      "name": "クールデレマス",
-      "class": "アイドルマスター シンデレラガールズ",
-      "count": 2,
-      "winner": 2,
-      "finalist": 2,
-      "top8_share": 0.0034,
-      "win_share": 0.0267,
-      "deck_rank": 9.0,
-      "top_cards": [
-        "〔Triad Primus〕渋谷凛",
-        "〔individuals〕森久保乃々",
-        "〔シンデレラガール〕北条加蓮"
-      ],
-      "prev_id": "ae9976"
-    },
-    {
-      "id": "ff985d",
-      "name": "透京エルフ",
-      "class": "エルフ",
-      "count": 2,
-      "winner": 0,
-      "finalist": 0,
-      "top8_share": 0.0034,
-      "win_share": 0.0,
-      "deck_rank": -4.0,
-      "top_cards": [
-        "安らぎの女神・プルメリア",
-        "樹正の木鐸・キョウ",
-        "浄樹の六銘伝・ロロ・ロニエ"
-      ],
-      "prev_id": "f0f3c7"
-    },
-    {
-      "id": "d00f0e",
-      "name": "墓場エルフ",
-      "class": "エルフ",
-      "count": 2,
-      "winner": 0,
-      "finalist": 0,
-      "top8_share": 0.0034,
-      "win_share": 0.0,
-      "deck_rank": 0.0,
-      "top_cards": [
-        "万象の加護",
-        "デッドリーエルフ",
-        "アイヴィーキング"
-      ],
-      "prev_id": "3bdab0"
-    },
-    {
-      "id": "2a59b0",
-      "name": "武闘竜人ドラゴン",
-      "class": "ドラゴン",
-      "count": 2,
+      "count": 4,
       "winner": 0,
       "finalist": 1,
-      "top8_share": 0.0034,
+      "top8_share": 0.0191,
       "win_share": 0.0,
       "deck_rank": 0.0,
       "top_cards": [
-        "壊竜の六銘伝・エル",
-        "暴竜・伊達政宗",
-        "炎髄の副会長・テンカ"
-      ],
-      "prev_id": "f9e8af"
-    },
-    {
-      "id": "44bf11",
-      "name": "真紅ナイトメア",
-      "class": "ナイトメア",
-      "count": 2,
-      "winner": 0,
-      "finalist": 0,
-      "top8_share": 0.0034,
-      "win_share": 0.0,
-      "deck_rank": 0.0,
-      "top_cards": [
-        "クラッシュデビル・デモニア",
-        "スピリットキュレーター",
-        "巨大なる怨念"
-      ],
-      "prev_id": "866bac"
-    },
-    {
-      "id": "c82fad",
-      "name": "学院ナイトメア",
-      "class": "ナイトメア",
-      "count": 2,
-      "winner": 0,
-      "finalist": 1,
-      "top8_share": 0.0034,
-      "win_share": 0.0,
-      "deck_rank": 2.0,
-      "top_cards": [
-        "逢魔の校長・ヴォルガス",
-        "大いなる学び舎",
-        "煌奏の学徒・アンリエット"
-      ],
-      "prev_id": "d347b0"
-    },
-    {
-      "id": "3ad383",
-      "name": "アグロビショップ",
-      "class": "ビショップ",
-      "count": 2,
-      "winner": 0,
-      "finalist": 0,
-      "top8_share": 0.0034,
-      "win_share": 0.0,
-      "deck_rank": -3.5,
-      "top_cards": [
-        "デュアルカノンマザー・ラナ",
-        "メルティングシュガー・セリーナ",
-        "希望導く聖乙女・ジャンヌ"
-      ],
-      "prev_id": "cc9551"
-    },
-    {
-      "id": "464832",
-      "name": "パッションデレマス",
-      "class": "アイドルマスター シンデレラガールズ",
-      "count": 1,
-      "winner": 0,
-      "finalist": 0,
-      "top8_share": 0.0017,
-      "win_share": 0.0,
-      "deck_rank": -3.0,
-      "top_cards": [
-        "〔アタシ★スタイル〕城ヶ崎美嘉",
-        "〔シンデレラガール〕イヴ・サンタクロース",
-        "〔シンデレラガール〕十時愛梨"
-      ],
-      "prev_id": "1cef67"
-    },
-    {
-      "id": "9b43e7",
-      "name": "ゴブリンエルフ",
-      "class": "エルフ",
-      "count": 1,
-      "winner": 0,
-      "finalist": 0,
-      "top8_share": 0.0017,
-      "win_share": 0.0,
-      "deck_rank": -3.0,
-      "top_cards": [
-        "宿命の狐火・セッカ",
+        "デスサイズゴブリン",
         "ゴブリンエンペラー",
         "ゴブリンクイーン"
       ],
-      "prev_id": "c1a774"
+      "prev_id": "99ed4f"
     },
     {
-      "id": "4da2c2",
-      "name": "獣エルフ",
-      "class": "エルフ",
-      "count": 1,
-      "winner": 0,
+      "id": "44fee8",
+      "name": "宴楽ナイトメア",
+      "class": "ナイトメア",
+      "count": 4,
+      "winner": 1,
       "finalist": 1,
-      "top8_share": 0.0017,
-      "win_share": 0.0,
-      "deck_rank": 4.0,
+      "top8_share": 0.0191,
+      "win_share": 0.0385,
+      "deck_rank": 3.0,
       "top_cards": [
-        "太陽の勇士・セタス",
-        "新緑の新入生・カステル",
-        "カッティングキャット"
+        "デモンズグリード・パラセリゼ",
+        "デモンズドミネーター・ゼロヌア",
+        "底無しの契約"
       ],
-      "prev_id": "be2eef"
+      "prev_id": "75161d"
     },
     {
-      "id": "9492c5",
-      "name": "海洋ドラゴン",
-      "class": "ドラゴン",
-      "count": 1,
+      "id": "96c2aa",
+      "name": "八獄ウィッチ",
+      "class": "ウィッチ",
+      "count": 3,
       "winner": 0,
       "finalist": 0,
-      "top8_share": 0.0017,
+      "top8_share": 0.0144,
       "win_share": 0.0,
       "deck_rank": -3.0,
       "top_cards": [
-        "神魚・ディズレスタン",
-        "乙姫の扇",
-        "蒼海の裁き・ネプチューン"
+        "耽溺の咎人・セフィー",
+        "開闢の予言者",
+        "アズヴォルト"
       ],
-      "prev_id": "baa516"
+      "prev_id": "e4937d"
     },
     {
-      "id": "0d81e1",
-      "name": "透京ロイヤル",
-      "class": "ロイヤル",
-      "count": 1,
+      "id": "17e067",
+      "name": "狩人エルフ",
+      "class": "エルフ",
+      "count": 3,
       "winner": 0,
       "finalist": 0,
-      "top8_share": 0.0017,
+      "top8_share": 0.0144,
+      "win_share": 0.0,
+      "deck_rank": -2.67,
+      "top_cards": [
+        "不殺の継承者・クルル",
+        "絶命の顕現・エズディア",
+        "不殺の使徒"
+      ],
+      "prev_id": "1ed6a2"
+    },
+    {
+      "id": "357e88",
+      "name": "コントロールビショップ",
+      "class": "ビショップ",
+      "count": 3,
+      "winner": 0,
+      "finalist": 0,
+      "top8_share": 0.0144,
+      "win_share": 0.0,
+      "deck_rank": -2.33,
+      "top_cards": [
+        "絶望の安息・マーウィン",
+        "干絶の飢餓・ギルネリーゼ",
+        "テミスの審判"
+      ],
+      "prev_id": "b1e8d9"
+    },
+    {
+      "id": "5ceb64",
+      "name": "スペルプリコネ",
+      "class": "プリンセスコネクト！Re:Dive",
+      "count": 3,
+      "winner": 0,
+      "finalist": 0,
+      "top8_share": 0.0144,
+      "win_share": 0.0,
+      "deck_rank": -1.0,
+      "top_cards": [
+        "ユニ",
+        "いつか、また会う未来で",
+        "クロエ"
+      ],
+      "prev_id": "4a4129"
+    },
+    {
+      "id": "917d62",
+      "name": "宴楽ロイヤル",
+      "class": "ロイヤル",
+      "count": 3,
+      "winner": 1,
+      "finalist": 1,
+      "top8_share": 0.0144,
+      "win_share": 0.0385,
+      "deck_rank": 1.67,
+      "top_cards": [
+        "千金武装の大参謀・アルメリゼ",
+        "艶やかなる太夫・ギンネ",
+        "華の大将・タケツミ"
+      ],
+      "prev_id": "f9c4be"
+    },
+    {
+      "id": "69b3d0",
+      "name": "7ドラゴン",
+      "class": "ドラゴン",
+      "count": 2,
+      "winner": 0,
+      "finalist": 0,
+      "top8_share": 0.0096,
+      "win_share": 0.0,
+      "deck_rank": -3.5,
+      "top_cards": [
+        "イグニスドラゴン",
+        "天威のドラグーン",
+        "灼熱のアナテマ・バーンドナイト"
+      ],
+      "prev_id": "2d7e80"
+    },
+    {
+      "id": "3ad26f",
+      "name": "透京ロイヤル",
+      "class": "ロイヤル",
+      "count": 2,
+      "winner": 0,
+      "finalist": 0,
+      "top8_share": 0.0096,
       "win_share": 0.0,
       "deck_rank": -3.0,
       "top_cards": [
         "ワイルドメディエーター・ガンマ",
         "全識の六銘伝・シンラ",
-        "月光の執行者・リオード"
+        "ギガブレード"
       ],
-      "prev_id": "b62194"
+      "prev_id": "0d81e1"
     },
     {
-      "id": "7da7d7",
-      "name": "アグロロイヤル",
-      "class": "ロイヤル",
-      "count": 1,
+      "id": "8306a2",
+      "name": "火水グラブル",
+      "class": "グランブルーファンタジー",
+      "count": 2,
       "winner": 0,
       "finalist": 0,
-      "top8_share": 0.0017,
-      "win_share": 0.0,
-      "deck_rank": 0.0,
-      "top_cards": [
-        "白銀の騎士団長・エミリア",
-        "煌刃の勇者・アマリア",
-        "シールドフォーメーション"
-      ],
-      "prev_id": "396e1a"
-    },
-    {
-      "id": "94983e",
-      "name": "八獄ドラゴン",
-      "class": "ドラゴン",
-      "count": 1,
-      "winner": 0,
-      "finalist": 0,
-      "top8_share": 0.0017,
+      "top8_share": 0.0096,
       "win_share": 0.0,
       "deck_rank": -4.0,
       "top_cards": [
-        "ブルータルドラゴニュート",
-        "禁牙の執行者・ドラズエル",
-        "遊猟の咎人・アンテマリア"
+        "アルケミック・フレア",
+        "炎獄の葬送者・エルモート",
+        "緋焔の踊り子・アンスリア"
       ],
-      "prev_id": "9b2326"
+      "prev_id": null
     },
     {
-      "id": "bc5501",
-      "name": "ドラゴニュートドラゴン",
-      "class": "ドラゴン",
+      "id": "842f72",
+      "name": "墓場エルフ",
+      "class": "エルフ",
       "count": 1,
       "winner": 0,
       "finalist": 0,
-      "top8_share": 0.0017,
+      "top8_share": 0.0048,
       "win_share": 0.0,
-      "deck_rank": -4.0,
+      "deck_rank": -3.0,
       "top_cards": [
-        "独尊龍・スーロン",
-        "華麗なる竜人・マリオン",
-        "オーシャンスター・ジゼル"
+        "デッドリーエルフ",
+        "ユグドラシル",
+        "森の巫女・パメラ"
       ],
-      "prev_id": "be5032"
+      "prev_id": "6ee28a"
     },
     {
-      "id": "00100b",
-      "name": "チョイスナイトメア",
+      "id": "2cc388",
+      "name": "学院ナイトメア",
       "class": "ナイトメア",
       "count": 1,
       "winner": 0,
       "finalist": 0,
-      "top8_share": 0.0017,
+      "top8_share": 0.0048,
+      "win_share": 0.0,
+      "deck_rank": -3.0,
+      "top_cards": [
+        "カオスルーラー・アイシィレンドリング",
+        "レジェンドティーチャー・ルシウス",
+        "屍術王・コルネリウス"
+      ],
+      "prev_id": "c82fad"
+    },
+    {
+      "id": "6596eb",
+      "name": "真紅ナイトメア",
+      "class": "ナイトメア",
+      "count": 1,
+      "winner": 0,
+      "finalist": 0,
+      "top8_share": 0.0048,
       "win_share": 0.0,
       "deck_rank": 0.0,
       "top_cards": [
-        "混融の継承者・シャム＝ナクア",
-        "交錯する力",
-        "ヘルヴォール"
+        "愛絶の欲望・ヴァーナレク",
+        "終幕の吸血鬼・ユリアス",
+        "クラッシュデビル・デモニア"
       ],
-      "prev_id": "667096"
+      "prev_id": "44bf11"
     },
     {
-      "id": "de577c",
-      "name": "ゴルシビショップ",
-      "class": "ビショップ",
+      "id": "942abe",
+      "name": "天使ロイヤル",
+      "class": "ロイヤル",
+      "count": 1,
+      "winner": 1,
+      "finalist": 1,
+      "top8_share": 0.0048,
+      "win_share": 0.0385,
+      "deck_rank": 12.0,
+      "top_cards": [
+        "新たなる少女・エース",
+        "グランスエンジェル",
+        "フォーリンショット"
+      ],
+      "prev_id": "28a7e3"
+    },
+    {
+      "id": "aa9ac7",
+      "name": "八獄アグロロイヤル",
+      "class": "ロイヤル",
       "count": 1,
       "winner": 0,
       "finalist": 0,
-      "top8_share": 0.0017,
+      "top8_share": 0.0048,
       "win_share": 0.0,
       "deck_rank": -3.0,
       "top_cards": [
-        "ゴールドシップ",
-        "半月の女神 ツクヨミ",
-        "その背中を越えて"
+        "出航の咎人・バルバロス",
+        "学び舎の黄昏・リーシャ＆ナノ",
+        "忠義の剣士・エリカ"
       ],
-      "prev_id": "a61a5f"
+      "prev_id": "1360fc"
     },
     {
-      "id": "1ba5af",
-      "name": "ランプウマ娘",
-      "class": "ウマ娘 プリティーダービー",
+      "id": "8d4aeb",
+      "name": "妖精エルフ",
+      "class": "エルフ",
+      "count": 1,
+      "winner": 0,
+      "finalist": 1,
+      "top8_share": 0.0048,
+      "win_share": 0.0,
+      "deck_rank": 5.0,
+      "top_cards": [
+        "フェアリーブレイダー・アマツ",
+        "ブリリアントフェアリー",
+        "翅の女王・ティターニア"
+      ],
+      "prev_id": "4fa573"
+    },
+    {
+      "id": "f32286",
+      "name": "人形エルフ",
+      "class": "エルフ",
       "count": 1,
       "winner": 0,
       "finalist": 0,
-      "top8_share": 0.0017,
+      "top8_share": 0.0048,
       "win_share": 0.0,
-      "deck_rank": -3.0,
+      "deck_rank": -5.0,
       "top_cards": [
-        "サトノクラウン",
-        "ジェンティルドンナ",
-        "ネオユニヴァース"
+        "シンフォニアハート・ツヴァイ",
+        "プロシードハート・オーキス",
+        "剪定の咎人・マガチヨ"
       ],
-      "prev_id": "6ee770"
+      "prev_id": "8f58c3"
     }
   ]
 }

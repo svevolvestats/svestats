@@ -1,0 +1,40 @@
+{
+  "auto_splits": [],
+  "merges": [
+    {
+      "_comment": "sources: list of IDs to merge. class/rep_card/name are informational.",
+      "sources": [],
+      "class": "",
+      "rep_card": "",
+      "name": ""
+    }
+  ],
+  "splits": [
+    {
+      "source": "18bb00",
+      "rules": [
+        {
+          "required": ["コロッサス・マグナ"],
+          "name": "火水グラブル"
+        },
+        {
+          "required": [],
+          "name": "土グラブル"
+        }
+      ]
+    },
+	{
+      "source": "b84cc8",
+      "rules": [
+        {
+          "required": ["純粋なるウォーターフェアリー"],
+          "name": "妖精エルフ"
+        },
+        {
+          "required": [],
+          "name": "人形エルフ"
+        }
+      ]
+    }
+  ]
+}
