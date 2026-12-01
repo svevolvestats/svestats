@@ -4,8 +4,45 @@
   "end": "2026-11-29"
  },
  "total_decks": 209,
- "median_cost": null,
- "budget": [],
+ "median_cost": 18878,
+ "budget": [
+  {
+   "id": "36f942",
+   "name": "レヴィオンロイヤル",
+   "class": "ロイヤル",
+   "cost": 15516,
+   "count": 16,
+   "winner": 1,
+   "share": 0.0766,
+   "win_share": 0.0385,
+   "min": {
+    "cost": 13820,
+    "deck_id": "1J5D36",
+    "date": "2026-11-29",
+    "rank": 2,
+    "player": "さく",
+    "friend_code": "QPXAF"
+   }
+  },
+  {
+   "id": "1375f6",
+   "name": "アイドルウィッチ",
+   "class": "ウィッチ",
+   "cost": 17784,
+   "count": 5,
+   "winner": 1,
+   "share": 0.0239,
+   "win_share": 0.0385,
+   "min": {
+    "cost": 14190,
+    "deck_id": "GVQ9A",
+    "date": "2026-11-28",
+    "rank": 6,
+    "player": "カイト",
+    "friend_code": "ICUYK"
+   }
+  }
+ ],
  "starters": [
   {
    "code": "EBD01",
