@@ -1,0 +1,3360 @@
+{
+ "_meta": {
+  "generated": "2026-12-10",
+  "about": "Shop tournament (ショップ大会) prizes per period, from the official /event/shop/ page (live + Wayback snapshots). Built by scraper/build_shop_prizes.py"
+ },
+ "periods": [
+  {
+   "start": "2022-04",
+   "end": "2022-05",
+   "label": "賞品 / 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20220528014238/https://shadowverse-evolve.com/event/shop/",
+    "date": "2022-05-28"
+   },
+   "tiers": [],
+   "packs": [
+    {
+     "name": "PRカード",
+     "lines": [
+      "エボルヴニュース#3にて配布PRカードが公開！"
+     ],
+     "cards": [
+      "PR-011",
+      "PR-015"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2022-09",
+   "end": "2022-09",
+   "label": "９月度賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20220924200806/https://shadowverse-evolve.com/event/shop/",
+    "date": "2022-09-24"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.1」1パック ＋ ブシナビ称号「ラプラス・ダークネス」",
+      "※こちらの景品は7月～、8月ショップ大会と同様のものとなります。",
+      "※ブシナビ称号の反映は大会ご参加日の翌日となります。"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.1」4パック ＋ プレミアム加工PRカード 1枚",
+      "※プレミアム加工のPRカードは4種の内、ランダム1種のお渡しとなります。"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞",
+     "lines": [
+      "プレミアム加工PRカード 1枚",
+      "※プレミアム加工のPRカードは4種の内、ランダム1種のお渡しとなります。"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパックVol.1",
+     "lines": [],
+     "cards": [
+      "PR-020",
+      "PR-021",
+      "PR-022",
+      "PR-023",
+      "PR-024",
+      "PR-025",
+      "PR-026",
+      "PR-027"
+     ]
+    },
+    {
+     "name": "プレミアム加工カード",
+     "lines": [],
+     "cards": [
+      "PR-003",
+      "PR-005",
+      "PR-012",
+      "PR-014"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2022-10",
+   "end": "2022-10",
+   "label": "10月度賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20220924200806/https://shadowverse-evolve.com/event/shop/",
+    "date": "2022-09-24"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.1」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.1」4パック"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパックVol.1",
+     "lines": [],
+     "cards": [
+      "PR-020",
+      "PR-021",
+      "PR-022",
+      "PR-023",
+      "PR-024",
+      "PR-025",
+      "PR-026",
+      "PR-027"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2022-11",
+   "end": "2022-11",
+   "label": "11月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20221111030726/https://shadowverse-evolve.com/event/shop/",
+    "date": "2022-11-11"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.2」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.2」4パック"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパックVol.2",
+     "lines": [],
+     "cards": [
+      "PR-031",
+      "PR-032",
+      "PR-033",
+      "PR-034",
+      "PR-035",
+      "PR-036",
+      "PR-037",
+      "PR-038",
+      "PR-039",
+      "PR-051"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2022-12",
+   "end": "2022-12",
+   "label": "12月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20221111030726/https://shadowverse-evolve.com/event/shop/",
+    "date": "2022-11-11"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.2 アディショナル」1パック",
+      "※「Shadowverse EVOLVE PRパックVol.2 アディショナル」は「Shadowverse EVOLVE PRパックVol.2 」収録カード9種に、追加で極稀に『フェアリープリンセス・アリア』が登場するPRパックとなっております。"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.2 アディショナル」3パック ＋ PRカード『にんじん』プレミアム加工 1枚"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.2 アディショナル」1パック or PRカード『にんじん』プレミアム加工 1枚"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパックVol.2 アディショナル",
+     "lines": [],
+     "cards": [
+      "PR-031",
+      "PR-032",
+      "PR-034",
+      "PR-035",
+      "PR-037",
+      "PR-038",
+      "PR-051"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2023-02",
+   "end": "2023-02",
+   "label": "2月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20230208173442/https://shadowverse-evolve.com/event/shop/",
+    "date": "2023-02-08"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.3」1パック",
+      "ブシナビ称号「壱百満天原サロメ」"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.3」2パック",
+      "PRカード『赤ずきん・メイジー』1枚",
+      "「Shadowverse EVOLVE PRパック EXTRA vol.1」1パック"
+     ],
+     "cards": [
+      "PR-063"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(3名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.3」1パック",
+      "PRカード『赤ずきん・メイジー』1枚",
+      "「Shadowverse EVOLVE PRパック EXTRA vol.1」1パック",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパックVol.3",
+     "lines": [
+      "1パック1枚入り(全10種)",
+      "※極稀にイラスト違い・SL仕様『ルナルの魔術師・プリス』が出現いたします。"
+     ],
+     "cards": [
+      "PR-053",
+      "PR-054",
+      "PR-055",
+      "PR-056",
+      "PR-057",
+      "PR-058",
+      "PR-059",
+      "PR-060",
+      "PR-061",
+      "PR-062"
+     ]
+    },
+    {
+     "name": "Shadowverse EVOLVE PRパック EXTRA vol.1",
+     "lines": [
+      "1パック1枚入り(全6種)"
+     ],
+     "cards": [
+      "PR-065",
+      "PR-066",
+      "PR-067",
+      "PR-068",
+      "PR-069",
+      "PR-070"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2023-03",
+   "end": "2023-04",
+   "label": "3月度 賞品 / 4月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20230414121603/https://shadowverse-evolve.com/event/shop/",
+    "date": "2023-04-14"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.4」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.4」1パック",
+      "PRカード『黄金都市の姫・リテュエル』進化前／進化後 1セット"
+     ],
+     "cards": [
+      "PR-086",
+      "PR-087"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "PRカード『黄金都市の姫・リテュエル』進化前 1枚",
+      "PRカード『黄金都市の姫・リテュエル』進化後 1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパックVol.4",
+     "lines": [
+      "1パック1枚入り(全11種)",
+      "※極稀にイラスト違い・SL仕様『スターフェニックス』進化前/進化後が出現いたします。"
+     ],
+     "cards": [
+      "PR-075",
+      "PR-076",
+      "PR-077",
+      "PR-078",
+      "PR-079",
+      "PR-080",
+      "PR-081",
+      "PR-082",
+      "PR-083",
+      "PR-084",
+      "PR-085"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2023-05",
+   "end": "2023-06",
+   "label": "5月～6月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20230531005249/https://shadowverse-evolve.com/event/shop/",
+    "date": "2023-05-31"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.5」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.5」2パック",
+      "PRカード『爆砕の傭兵・フィーナ』 1枚"
+     ],
+     "cards": [
+      "PR-128"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.5」1パック",
+      "PRカード『爆砕の傭兵・フィーナ』 1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパックVol.5",
+     "lines": [
+      "1パック1枚入り(全10種)",
+      "※極稀にイラスト違い・SL仕様『造られし獣人・サフィラ』が出現いたします。"
+     ],
+     "cards": [
+      "PR-118",
+      "PR-119",
+      "PR-120",
+      "PR-121",
+      "PR-122",
+      "PR-123",
+      "PR-125",
+      "PR-126",
+      "PR-127"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2023-09",
+   "end": "2023-09",
+   "label": "",
+   "estimated": true,
+   "upload": "2023-08-04",
+   "src": null,
+   "tiers": [
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [],
+     "cards": [
+      "PR-156"
+     ]
+    }
+   ],
+   "packs": []
+  },
+  {
+   "start": "2023-10",
+   "end": "2023-10",
+   "label": "10月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20231027011632/https://shadowverse-evolve.com/event/shop/",
+    "date": "2023-10-27"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「アイドルマスター シンデレラガールズ PRパック」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「アイドルマスター シンデレラガールズ PRパック」2パック",
+      "PRカード『魔法の靴』1枚"
+     ],
+     "cards": [
+      "PR-155"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「アイドルマスター シンデレラガールズ PRパック」1パック",
+      "PRカード『魔法の靴』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "アイドルマスター シンデレラガールズ PRパック",
+     "lines": [
+      "1パック1枚入り(全12種)",
+      "※収録カードはすべてイラスト違い・アイドルの箔押しサイン入りカードです。",
+      "※極稀にSL仕様の『前川みく』『久川凪』『鷺沢文香』が出現いたします。"
+     ],
+     "cards": [
+      "PR-143",
+      "PR-144",
+      "PR-145",
+      "PR-146",
+      "PR-147",
+      "PR-148",
+      "PR-149",
+      "PR-150",
+      "PR-151",
+      "PR-152",
+      "PR-153",
+      "PR-154"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2023-11",
+   "end": "2023-12",
+   "label": "11～12月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20231027011632/https://shadowverse-evolve.com/event/shop/",
+    "date": "2023-10-27"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.7」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.7」2パック",
+      "PRカード イラスト違い・SL仕様『マシンエンジェル』1枚"
+     ],
+     "cards": [
+      "PR-179"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.7」1パック",
+      "PRカード イラスト違い・SL仕様『マシンエンジェル』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパックVol.7",
+     "lines": [
+      "1パック1枚入り(全10種)",
+      "※極稀にイラスト違い・SL仕様『荒野の案内人』が出現いたします。"
+     ],
+     "cards": [
+      "PR-169",
+      "PR-170",
+      "PR-171",
+      "PR-172",
+      "PR-173",
+      "PR-174",
+      "PR-175",
+      "PR-176",
+      "PR-177",
+      "PR-178"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2024-01",
+   "end": "2024-02",
+   "label": "",
+   "estimated": true,
+   "upload": "2023-12-08",
+   "src": null,
+   "tiers": [
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [],
+     "cards": [
+      "PR-208"
+     ]
+    }
+   ],
+   "packs": [
+    {
+     "name": "",
+     "lines": [],
+     "cards": [
+      "PR-198",
+      "PR-199",
+      "PR-200",
+      "PR-201",
+      "PR-202",
+      "PR-203",
+      "PR-204",
+      "PR-205",
+      "PR-206",
+      "PR-207"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2024-03",
+   "end": "2024-04",
+   "label": "3～4月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20240301213240/https://shadowverse-evolve.com/event/shop/",
+    "date": "2024-03-01"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.9」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.9」2パック",
+      "PRカード イラスト違い・SL仕様『静かなるメイド・ノーニャ』1枚"
+     ],
+     "cards": [
+      "PR-235"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.9」1パック",
+      "PRカード イラスト違い・SL仕様『静かなるメイド・ノーニャ』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパックVol.9",
+     "lines": [
+      "1パック1枚入り(全11種)",
+      "※極稀にイラスト違い・SL仕様『天界の尖兵』、『天界の尖兵（EVOLVE）』が出現いたします。"
+     ],
+     "cards": [
+      "PR-224",
+      "PR-225",
+      "PR-226",
+      "PR-227",
+      "PR-228",
+      "PR-229",
+      "PR-230",
+      "PR-231",
+      "PR-232",
+      "PR-233",
+      "PR-234"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2024-06",
+   "end": "2024-06",
+   "label": "6月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20240714205108/https://shadowverse-evolve.com/event/shop/",
+    "date": "2024-07-14"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.10」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.10」2パック",
+      "PRカード イラスト違い・SL仕様『天覇風神・フェイラン』1枚"
+     ],
+     "cards": [
+      "PR-248"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパックVol.10」1パック",
+      "PRカード イラスト違い・SL仕様『天覇風神・フェイラン』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパックVol.10",
+     "lines": [
+      "1パック1枚入り(全10種)",
+      "※極稀にイラスト違い・SL仕様『決意の預言者・ルーニィ』が出現いたします。"
+     ],
+     "cards": [
+      "PR-238",
+      "PR-239",
+      "PR-240",
+      "PR-241",
+      "PR-242",
+      "PR-243",
+      "PR-244",
+      "PR-245",
+      "PR-246",
+      "PR-247"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2024-07",
+   "end": "2024-08",
+   "label": "7～8月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20240714205108/https://shadowverse-evolve.com/event/shop/",
+    "date": "2024-07-14"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "7月度 参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE ヴァンガードコラボ PRパック」1パック＋限定称号「絆の導き手」"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "participation",
+     "title": "8月度 参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE ヴァンガードコラボ PRパック」1パック＋限定称号「孤高の炎」"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE ヴァンガードコラボ PRパック」2パック",
+      "PRカード プレミアム仕様『ドライブポイント』1枚"
+     ],
+     "cards": [
+      "PR-285"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE ヴァンガードコラボ PRパック」1パック",
+      "PRカード プレミアム仕様『ドライブポイント』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE ヴァンガードコラボ PRパック",
+     "lines": [
+      "1パック1枚入り(全12種)",
+      "※極稀にイラスト違い・SL仕様『パープル・トラピージスト』『ブラスター・ダーク』『バトルシスター ここあ』が出現いたします。"
+     ],
+     "cards": [
+      "PR-273",
+      "PR-274",
+      "PR-275",
+      "PR-276",
+      "PR-277",
+      "PR-278",
+      "PR-279",
+      "PR-280",
+      "PR-281",
+      "PR-282",
+      "PR-283",
+      "PR-284"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2024-09",
+   "end": "2024-10",
+   "label": "9月度 賞品 / 10月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20240922033524/https://shadowverse-evolve.com/event/shop/",
+    "date": "2024-09-22"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "9月度 参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック Vol.11」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック Vol.11」2パック",
+      "イラスト違い・SL仕様『大ツルハシの骸』1枚"
+     ],
+     "cards": [
+      "PR-313"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック Vol.11」1パック",
+      "イラスト違い・SL仕様『大ツルハシの骸』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパック Vol.11",
+     "lines": [
+      "1パック1枚入り(全11種)",
+      "※極稀にイラスト違い・SL仕様『自由なる冒険者』『自由なる冒険者(EVOLVE)』が出現いたします。"
+     ],
+     "cards": [
+      "PR-302",
+      "PR-303",
+      "PR-304",
+      "PR-305",
+      "PR-306",
+      "PR-307",
+      "PR-308",
+      "PR-309",
+      "PR-310",
+      "PR-311",
+      "PR-312"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2024-11",
+   "end": "2024-12",
+   "label": "11～12月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20241113060001/https://shadowverse-evolve.com/event/shop/",
+    "date": "2024-11-13"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック Vol.12」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック Vol.12」2パック",
+      "イラスト違い・SL仕様『熾天使の剣』1枚"
+     ],
+     "cards": [
+      "PR-340"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック Vol.12」1パック",
+      "イラスト違い・SL仕様『熾天使の剣』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパック Vol.12",
+     "lines": [
+      "1パック1枚入り(全11種)",
+      "※極稀にSL仕様『ワンダーコック』『メカニカルガンナー』が出現いたします。"
+     ],
+     "cards": [
+      "PR-329",
+      "PR-330",
+      "PR-331",
+      "PR-332",
+      "PR-333",
+      "PR-334",
+      "PR-335",
+      "PR-336",
+      "PR-337",
+      "PR-338",
+      "PR-339"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2025-01",
+   "end": "2025-02",
+   "label": "1～2月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20250207084000/https://shadowverse-evolve.com/event/shop/",
+    "date": "2025-02-07"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.1」1パック ＋ ブシナビ称号",
+      "※ブシナビ称号のデザインは開催月によって異なります。"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.1」2パック",
+      "イラスト違い・SL仕様『魔術の始祖・マナリア』1枚"
+     ],
+     "cards": [
+      "PR-364"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.1」1パック",
+      "イラスト違い・SL仕様『魔術の始祖・マナリア』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパック 2025 Vol.1",
+     "lines": [
+      "1パック1枚入り(全12種)",
+      "※極稀にSL仕様『九尾の決意』『爆炎の咆哮』『ウオッカ』『マヤノトップガン』が出現いたします。"
+     ],
+     "cards": [
+      "PR-352",
+      "PR-353",
+      "PR-354",
+      "PR-355",
+      "PR-356",
+      "PR-357",
+      "PR-358",
+      "PR-359",
+      "PR-360",
+      "PR-361",
+      "PR-362",
+      "PR-363"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2025-03",
+   "end": "2025-04",
+   "label": "3～4月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20250429183910/https://shadowverse-evolve.com/event/shop/",
+    "date": "2025-04-29"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.2」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.2」2パック",
+      "イラスト違い・SL仕様『 天使の恩寵』1枚"
+     ],
+     "cards": [
+      "PR-380"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.2」1パック",
+      "イラスト違い・SL仕様『天使の恩寵』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパック 2025 Vol.2",
+     "lines": [
+      "1パック1枚入り(全10種)",
+      "※極稀にSL仕様『伊達の大見得』『惑わぬ意志』が出現いたします。"
+     ],
+     "cards": [
+      "PR-370",
+      "PR-371",
+      "PR-372",
+      "PR-373",
+      "PR-374",
+      "PR-375",
+      "PR-377",
+      "PR-378",
+      "PR-379"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2025-05",
+   "end": "2025-06",
+   "label": "5～6月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20250429183910/https://shadowverse-evolve.com/event/shop/",
+    "date": "2025-04-29"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.3」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.3」2パック",
+      "イラスト違い・SL仕様『アシッドゴーレム』1セット"
+     ],
+     "cards": [
+      "PR-396",
+      "PR-397"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.3」1パック",
+      "イラスト違い・SL仕様『アシッドゴーレム』1セット",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパック 2025 Vol.3",
+     "lines": [
+      "1パック1枚入り(全8種)",
+      "※極稀にイラスト違い・SL仕様『凍土の女王・ピアシィ』、『凍土の女王・ピアシィ（EVOLVE）』が出現いたします。"
+     ],
+     "cards": [
+      "PR-388",
+      "PR-389",
+      "PR-390",
+      "PR-391",
+      "PR-392",
+      "PR-393",
+      "PR-394",
+      "PR-395"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2025-07",
+   "end": "2025-09",
+   "label": "7～9月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20250804065633/https://shadowverse-evolve.com/event/shop/",
+    "date": "2025-08-04"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.4」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.4」2パック",
+      "イラスト違い・SL仕様『煌刃の勇者・アマリア』1枚",
+      "※7/1(火)～7/10(木)の期間、「PRパック 2025 Vol.4」収録カードおよび『煌刃の勇者・アマリア』は「Shadowverse EVOLVE Championship」では使用できません。"
+     ],
+     "cards": [
+      "PR-432"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.4」1パック",
+      "イラスト違い・SL仕様『煌刃の勇者・アマリア』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパック 2025 Vol.4",
+     "lines": [
+      "1パック1枚入り(全8種)",
+      "※極稀にイラスト違い・SL仕様『青薔薇の令嬢・セレス』、『穏やかなる教会』が出現いたします。"
+     ],
+     "cards": [
+      "PR-424",
+      "PR-425",
+      "PR-426",
+      "PR-427",
+      "PR-428",
+      "PR-429",
+      "PR-430",
+      "PR-431"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2025-10",
+   "end": "2025-11",
+   "label": "10月～11月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20251207133101/https://shadowverse-evolve.com/event/shop/",
+    "date": "2025-12-07"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.5」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.5」2パック＋イラスト違い・SL仕様『温かな抱擁』1枚"
+     ],
+     "cards": [
+      "PR-460"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.5」1パック",
+      "イラスト違い・SL仕様『温かな抱擁』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパック 2025 Vol.5",
+     "lines": [
+      "1パック1枚入り(全8種)",
+      "※極稀にSL仕様『創出の紫紺・エンネア』、『創出の紫紺・エンネア(EVOLVE)』が出現いたします。"
+     ],
+     "cards": [
+      "PR-452",
+      "PR-453",
+      "PR-454",
+      "PR-455",
+      "PR-456",
+      "PR-457",
+      "PR-458",
+      "PR-459"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2025-12",
+   "end": "2026-01",
+   "label": "12月～1月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20251207133101/https://shadowverse-evolve.com/event/shop/",
+    "date": "2025-12-07"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.6」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.6」2パック＋イラスト違い・SL仕様『ダークセイバー・メリッサ』1枚＋「Shadowverse EVOLVE PRパック EXTRA Vol.6」1パック"
+     ],
+     "cards": [
+      "PR-478"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2025 Vol.6」1パック",
+      "イラスト違い・SL仕様『ダークセイバー・メリッサ』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": [
+      "PR-478"
+     ]
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパック 2025 Vol.6",
+     "lines": [
+      "1パック1枚入り(全8種)",
+      "※極稀にSL仕様『放課後の一時』、『炎術検定A級』が出現いたします。"
+     ],
+     "cards": [
+      "PR-470",
+      "PR-471",
+      "PR-472",
+      "PR-473",
+      "PR-474",
+      "PR-475",
+      "PR-476",
+      "PR-477"
+     ]
+    },
+    {
+     "name": "Shadowverse EVOLVE PRパック EXTRA Vol.3",
+     "lines": [
+      "1パック1枚入り(全6種)"
+     ],
+     "cards": [
+      "PR-489",
+      "PR-490",
+      "PR-491",
+      "PR-492",
+      "PR-493",
+      "PR-494"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2026-02",
+   "end": "2026-03",
+   "label": "2月～3月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20260305145128/https://shadowverse-evolve.com/event/shop/",
+    "date": "2026-03-05"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE プリンセスコネクト！Re:Dive PRパック 」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE プリンセスコネクト！Re:Dive PRパック」2パック＋イラスト違い・SL仕様『カスミ』1枚"
+     ],
+     "cards": [
+      "PR-504"
+     ]
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE プリンセスコネクト！Re:Dive PRパック」1パック",
+      "イラスト違い・SL仕様『カスミ』1枚",
+      "※それぞれ1名ずつ"
+     ],
+     "cards": [
+      "PR-504"
+     ]
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE プリンセスコネクト！Re:Dive PRパック",
+     "lines": [
+      "1パック1枚入り(全9種)",
+      "※極稀にSL仕様『ネネカ』、『ムイミ』が出現いたします。"
+     ],
+     "cards": [
+      "PR-495",
+      "PR-496",
+      "PR-497",
+      "PR-498",
+      "PR-499",
+      "PR-500",
+      "PR-501",
+      "PR-502",
+      "PR-503"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2026-04",
+   "end": "2026-05",
+   "label": "",
+   "estimated": true,
+   "upload": "2026-03-10",
+   "src": null,
+   "tiers": [
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [],
+     "cards": [
+      "PR-524"
+     ]
+    }
+   ],
+   "packs": [
+    {
+     "name": "",
+     "lines": [],
+     "cards": [
+      "PR-516",
+      "PR-517",
+      "PR-518",
+      "PR-519",
+      "PR-520",
+      "PR-521",
+      "PR-522",
+      "PR-523"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2026-06",
+   "end": "2026-07",
+   "label": "6月～7月度 賞品",
+   "src": {
+    "url": "https://web.archive.org/web/20260614042325/https://shadowverse-evolve.com/event/shop/",
+    "date": "2026-06-14"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2026 Vol.2」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2026 Vol.2」2パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2026 Vol.2」1パック"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパック 2026 Vol.2",
+     "lines": [
+      "1パック1枚入り(全12種)",
+      "※稀にSL仕様のカードが出現いたします。"
+     ],
+     "cards": [
+      "PR-545",
+      "PR-546",
+      "PR-547",
+      "PR-548",
+      "PR-549",
+      "PR-550",
+      "PR-551",
+      "PR-552",
+      "PR-553",
+      "PR-554",
+      "PR-555",
+      "PR-556"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2026-08",
+   "end": "2026-09",
+   "label": "",
+   "estimated": true,
+   "upload": "2026-07-13",
+   "src": null,
+   "tiers": [],
+   "packs": [
+    {
+     "name": "",
+     "lines": [],
+     "cards": [
+      "PR-569",
+      "PR-570",
+      "PR-571",
+      "PR-572",
+      "PR-573",
+      "PR-574",
+      "PR-575",
+      "PR-576",
+      "PR-577",
+      "PR-578",
+      "PR-579",
+      "PR-580"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2026-10",
+   "end": "2026-11",
+   "label": "10月～11月度 賞品",
+   "src": {
+    "url": "https://shadowverse-evolve.com/event/shop/",
+    "date": "2026-12-10"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2026 Vol.4」1パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2026 Vol.4」2パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE PRパック 2026 Vol.4」1パック"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE PRパック 2026 Vol.4",
+     "lines": [
+      "1パック1枚入り(全12種)",
+      "※稀にSL仕様のカードが出現いたします。"
+     ],
+     "cards": [
+      "PR-595",
+      "PR-596",
+      "PR-597",
+      "PR-598",
+      "PR-599",
+      "PR-601",
+      "PR-602",
+      "PR-603",
+      "PR-604",
+      "PR-605",
+      "PR-606"
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2026-12",
+   "end": "2027-01",
+   "label": "12月～1月度 賞品",
+   "src": {
+    "url": "https://shadowverse-evolve.com/event/shop/",
+    "date": "2026-12-10"
+   },
+   "tiers": [
+    {
+     "tier": "participation",
+     "title": "参加賞",
+     "lines": [
+      "「Shadowverse EVOLVE グランブルーファンタジー PRパック」1パック＆コラボブシナビ称号"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "winner",
+     "title": "優勝",
+     "lines": [
+      "「Shadowverse EVOLVE グランブルーファンタジー PRパック」2パック"
+     ],
+     "cards": []
+    },
+    {
+     "tier": "random",
+     "title": "ランダム賞(2名)",
+     "lines": [
+      "「Shadowverse EVOLVE グランブルーファンタジー PRパック」1パック"
+     ],
+     "cards": []
+    }
+   ],
+   "packs": [
+    {
+     "name": "Shadowverse EVOLVE グランブルーファンタジー PRパック",
+     "lines": [
+      "1パック1枚入り(全12種)",
+      "※稀にGBF仕様『天才美少女錬金術師・カリオストロ』、『天才美少女錬金術師・カリオストロ（EVOLVE）』、『不屈の鋭刃・バザラガ』、『威容なる星晶騎士・ヴィーラ』、『威容なる星晶騎士・ヴィーラ（EVOLVE）』、『空駆ける庇護者・カタリナ』が出現いたします。"
+     ],
+     "cards": [
+      "PR-629",
+      "PR-630",
+      "PR-631",
+      "PR-632",
+      "PR-633",
+      "PR-634",
+      "PR-635",
+      "PR-636",
+      "PR-637",
+      "PR-638",
+      "PR-639",
+      "PR-640"
+     ]
+    }
+   ]
+  }
+ ],
+ "cards": {
+  "PR-003": {
+   "name": "自然の導き",
+   "oracle_id": "BP01-015",
+   "class": "エルフ",
+   "img": "PR/pr-003.webp"
+  },
+  "PR-005": {
+   "name": "クイックブレーダー",
+   "oracle_id": "SD02-012",
+   "class": "ロイヤル",
+   "img": "PR/pr-005.webp"
+  },
+  "PR-011": {
+   "name": "リリム",
+   "oracle_id": "SD05-013",
+   "class": "ナイトメア",
+   "img": "PR/PR_011.webp"
+  },
+  "PR-012": {
+   "name": "死の祝福",
+   "oracle_id": "BP01-115",
+   "class": "ナイトメア",
+   "img": "PR/pr-012.webp"
+  },
+  "PR-014": {
+   "name": "破邪の光",
+   "oracle_id": "SD06-005",
+   "class": "ビショップ",
+   "img": "PR/PR_014.webp"
+  },
+  "PR-015": {
+   "name": "エクスキューション",
+   "oracle_id": "BP01-169",
+   "class": "ニュートラル",
+   "img": "PR/PR_015.webp"
+  },
+  "PR-020": {
+   "name": "アドバンスブレーダー",
+   "oracle_id": "BP02-032",
+   "class": "ロイヤル",
+   "img": "PR/PR_020.webp"
+  },
+  "PR-021": {
+   "name": "炎の握撃",
+   "oracle_id": "BP01-073",
+   "class": "ウィッチ",
+   "img": "PR/PR_021.webp"
+  },
+  "PR-022": {
+   "name": "炎熱の術式",
+   "oracle_id": "BP02-051",
+   "class": "ウィッチ",
+   "img": "PR/PR_022.webp"
+  },
+  "PR-023": {
+   "name": "ドラゴンテイマー",
+   "oracle_id": "BP02-066",
+   "class": "ドラゴン",
+   "img": "PR/PR_023.webp"
+  },
+  "PR-024": {
+   "name": "ソウルコンバージョン",
+   "oracle_id": "BP01-116",
+   "class": "ナイトメア",
+   "img": "PR/PR_024.webp"
+  },
+  "PR-025": {
+   "name": "ソウルミニデビル",
+   "oracle_id": "BP02-083",
+   "class": "ナイトメア",
+   "img": "PR/PR_025.webp"
+  },
+  "PR-026": {
+   "name": "獣姫の呼び声",
+   "oracle_id": "BP02-099",
+   "class": "ビショップ",
+   "img": "PR/PR_026.webp"
+  },
+  "PR-027": {
+   "name": "冥府への道",
+   "oracle_id": "BP01-162",
+   "class": "ニュートラル",
+   "img": "PR/PR_027.webp"
+  },
+  "PR-031": {
+   "name": "ウォーターフェアリー",
+   "oracle_id": "SD01-012",
+   "class": "エルフ",
+   "img": "PR/pr-031.webp"
+  },
+  "PR-032": {
+   "name": "エイシンフラッシュ",
+   "oracle_id": "CP01-007",
+   "class": "エルフ",
+   "img": "PR/pr-032.webp"
+  },
+  "PR-033": {
+   "name": "オースレスナイト",
+   "oracle_id": "SD02-011",
+   "class": "ロイヤル",
+   "img": "PR/pr-033.webp"
+  },
+  "PR-034": {
+   "name": "検証、開始",
+   "oracle_id": "CP01-021",
+   "class": "ロイヤル",
+   "img": "PR/pr-034.webp"
+  },
+  "PR-035": {
+   "name": "見習い魔女と長い夜",
+   "oracle_id": "CP01-034",
+   "class": "ウィッチ",
+   "img": "PR/pr-035.webp"
+  },
+  "PR-036": {
+   "name": "海剣竜",
+   "oracle_id": "SD04-014",
+   "class": "ドラゴン",
+   "img": "PR/pr-036.webp"
+  },
+  "PR-037": {
+   "name": "タマモクロス",
+   "oracle_id": "CP01-046",
+   "class": "ドラゴン",
+   "img": "PR/pr-037.webp"
+  },
+  "PR-038": {
+   "name": "雨の独奏、私の独創",
+   "oracle_id": "CP01-060",
+   "class": "ナイトメア",
+   "img": "PR/pr-038.webp"
+  },
+  "PR-039": {
+   "name": "運の行方",
+   "oracle_id": "CP01-073",
+   "class": "ビショップ",
+   "img": "PR/pr-039.webp"
+  },
+  "PR-051": {
+   "name": "フェアリープリンセス・アリア",
+   "oracle_id": "SD01-001",
+   "class": "エルフ",
+   "img": "PR/pr-051.webp"
+  },
+  "PR-053": {
+   "name": "フラワープリンセス",
+   "oracle_id": "BP03-012",
+   "class": "エルフ",
+   "img": "PR/pr-053.webp"
+  },
+  "PR-054": {
+   "name": "ヒロイックエントリー！",
+   "oracle_id": "BP03-037",
+   "class": "ロイヤル",
+   "img": "PR/pr-054.webp"
+  },
+  "PR-055": {
+   "name": "マジカルルーク",
+   "oracle_id": "BP03-051",
+   "class": "ウィッチ",
+   "img": "PR/pr-055.webp"
+  },
+  "PR-056": {
+   "name": "ドラゴサモナー",
+   "oracle_id": "BP03-070",
+   "class": "ドラゴン",
+   "img": "PR/pr-056.webp"
+  },
+  "PR-057": {
+   "name": "灼熱の嵐",
+   "oracle_id": "BP01-089",
+   "class": "ドラゴン",
+   "img": "PR/pr-057.webp"
+  },
+  "PR-058": {
+   "name": "パンクデビル・デモニア",
+   "oracle_id": "BP03-077",
+   "class": "ナイトメア",
+   "img": "PR/pr-058.webp"
+  },
+  "PR-059": {
+   "name": "鳥飼いの使徒",
+   "oracle_id": "BP03-104",
+   "class": "ビショップ",
+   "img": "PR/pr-059.webp"
+  },
+  "PR-060": {
+   "name": "ダークオファリング",
+   "oracle_id": "BP01-140",
+   "class": "ビショップ",
+   "img": "PR/pr-060.webp"
+  },
+  "PR-061": {
+   "name": "反転する翼",
+   "oracle_id": "BP03-117",
+   "class": "ニュートラル",
+   "img": "PR/pr-061.webp"
+  },
+  "PR-062": {
+   "name": "ルナルの魔術師・プリス",
+   "oracle_id": "BP03-041",
+   "class": "ウィッチ",
+   "img": "PR/pr-062.webp"
+  },
+  "PR-063": {
+   "name": "赤ずきん・メイジー",
+   "oracle_id": "BP03-022",
+   "class": "ロイヤル",
+   "img": "PR/pr-063.webp"
+  },
+  "PR-065": {
+   "name": "収穫祭",
+   "oracle_id": "BP01-016",
+   "class": "エルフ",
+   "img": "PR/pr-065.webp"
+  },
+  "PR-066": {
+   "name": "剣豪",
+   "oracle_id": "BP01-038",
+   "class": "ロイヤル",
+   "img": "PR/pr-066.webp"
+  },
+  "PR-067": {
+   "name": "フレイムデストロイヤー",
+   "oracle_id": "BP01-061",
+   "class": "ウィッチ",
+   "img": "PR/pr-067.webp"
+  },
+  "PR-068": {
+   "name": "ドラゴンテイマー",
+   "oracle_id": "BP02-065",
+   "class": "ドラゴン",
+   "img": "PR/pr-068.webp"
+  },
+  "PR-069": {
+   "name": "アルカード",
+   "oracle_id": "SD05-002",
+   "class": "ナイトメア",
+   "img": "PR/pr-069.webp"
+  },
+  "PR-070": {
+   "name": "守護の陽光",
+   "oracle_id": "BP01-149",
+   "class": "ビショップ",
+   "img": "PR/pr-070.webp"
+  },
+  "PR-075": {
+   "name": "妖精の調べ",
+   "oracle_id": "BP04-013",
+   "class": "エルフ",
+   "img": "PR/pr-075.webp"
+  },
+  "PR-076": {
+   "name": "森の音楽隊",
+   "oracle_id": "BP03-017",
+   "class": "エルフ",
+   "img": "PR/pr-076.webp"
+  },
+  "PR-077": {
+   "name": "宝杖の司令官",
+   "oracle_id": "BP01-036",
+   "class": "ロイヤル",
+   "img": "PR/pr-077.webp"
+  },
+  "PR-078": {
+   "name": "マジカルビショップ",
+   "oracle_id": "BP03-052",
+   "class": "ウィッチ",
+   "img": "PR/pr-078.webp"
+  },
+  "PR-079": {
+   "name": "竜を育む者・マチルダ",
+   "oracle_id": "BP04-073",
+   "class": "ドラゴン",
+   "img": "PR/pr-079.webp"
+  },
+  "PR-080": {
+   "name": "スパルトイサージェント",
+   "oracle_id": "BP01-120",
+   "class": "ナイトメア",
+   "img": "PR/pr-080.webp"
+  },
+  "PR-081": {
+   "name": "スケルトンファイター",
+   "oracle_id": "BP01-117",
+   "class": "ナイトメア",
+   "img": "PR/pr-081.webp"
+  },
+  "PR-082": {
+   "name": "アンドロメダ",
+   "oracle_id": "BP04-103",
+   "class": "ビショップ",
+   "img": "PR/pr-082.webp"
+  },
+  "PR-083": {
+   "name": "純心の歌い手",
+   "oracle_id": "BP04-123",
+   "class": "ニュートラル",
+   "img": "PR/pr-083.webp"
+  },
+  "PR-084": {
+   "name": "スターフェニックス",
+   "oracle_id": "BP04-064",
+   "class": "ドラゴン",
+   "img": "PR/pr-084.webp"
+  },
+  "PR-085": {
+   "name": "スターフェニックス",
+   "oracle_id": "BP04-065",
+   "class": "ドラゴン",
+   "img": "PR/pr-085.webp"
+  },
+  "PR-086": {
+   "name": "黄金都市の姫・リテュエル",
+   "oracle_id": "BP04-101",
+   "class": "ビショップ",
+   "img": "PR/pr-086.webp"
+  },
+  "PR-087": {
+   "name": "黄金都市の姫・リテュエル",
+   "oracle_id": "BP04-102",
+   "class": "ビショップ",
+   "img": "PR/pr-087.webp"
+  },
+  "PR-118": {
+   "name": "妖精の奔流",
+   "oracle_id": "BP05-007",
+   "class": "エルフ",
+   "img": "PR/pr-118.webp"
+  },
+  "PR-119": {
+   "name": "円卓会議",
+   "oracle_id": "BP04-031",
+   "class": "ロイヤル",
+   "img": "PR/pr-119.webp"
+  },
+  "PR-120": {
+   "name": "疾風怒濤",
+   "oracle_id": "SD02-016",
+   "class": "ロイヤル",
+   "img": "PR/pr-120.webp"
+  },
+  "PR-121": {
+   "name": "お菓子の家",
+   "oracle_id": "BP03-048",
+   "class": "ウィッチ",
+   "img": "PR/pr-121.webp"
+  },
+  "PR-122": {
+   "name": "カースドストーン",
+   "oracle_id": "BP05-061",
+   "class": "ドラゴン",
+   "img": "PR/pr-122.webp"
+  },
+  "PR-123": {
+   "name": "竜の怒り",
+   "oracle_id": "BP01-090",
+   "class": "ドラゴン",
+   "img": "PR/pr-123.webp"
+  },
+  "PR-125": {
+   "name": "ブリキの兵隊",
+   "oracle_id": "BP03-101",
+   "class": "ビショップ",
+   "img": "PR/pr-125.webp"
+  },
+  "PR-126": {
+   "name": "鋼鉄の壊し屋",
+   "oracle_id": "BP05-116",
+   "class": "ニュートラル",
+   "img": "PR/pr-126.webp"
+  },
+  "PR-127": {
+   "name": "造られし獣人・サフィラ",
+   "oracle_id": "BP05-040",
+   "class": "ウィッチ",
+   "img": "PR/pr-127.webp"
+  },
+  "PR-128": {
+   "name": "爆砕の傭兵・フィーナ",
+   "oracle_id": "BP05-109",
+   "class": "ニュートラル",
+   "img": "PR/pr-128.webp"
+  },
+  "PR-143": {
+   "name": "工藤忍",
+   "oracle_id": "CP02-008",
+   "class": "エルフ",
+   "img": "PR/pr-143.webp"
+  },
+  "PR-144": {
+   "name": "双葉杏",
+   "oracle_id": "CP02-025",
+   "class": "ロイヤル",
+   "img": "PR/pr-144.webp"
+  },
+  "PR-145": {
+   "name": "トキメキ☆ホーダイ",
+   "oracle_id": "CP02-028",
+   "class": "ロイヤル",
+   "img": "PR/pr-145.webp"
+  },
+  "PR-146": {
+   "name": "小早川紗枝",
+   "oracle_id": "CP02-049",
+   "class": "ウィッチ",
+   "img": "PR/pr-146.webp"
+  },
+  "PR-147": {
+   "name": "おしゃまなコアクマ",
+   "oracle_id": "CP02-045",
+   "class": "ウィッチ",
+   "img": "PR/pr-147.webp"
+  },
+  "PR-148": {
+   "name": "夢見りあむが見た夢",
+   "oracle_id": "CP02-062",
+   "class": "ドラゴン",
+   "img": "PR/pr-148.webp"
+  },
+  "PR-149": {
+   "name": "美味しく､食べて……?",
+   "oracle_id": "CP02-085",
+   "class": "ナイトメア",
+   "img": "PR/pr-149.webp"
+  },
+  "PR-150": {
+   "name": "的場梨沙",
+   "oracle_id": "CP02-093",
+   "class": "ビショップ",
+   "img": "PR/pr-150.webp"
+  },
+  "PR-151": {
+   "name": "ナターリア",
+   "oracle_id": "CP02-097",
+   "class": "ビショップ",
+   "img": "PR/pr-151.webp"
+  },
+  "PR-152": {
+   "name": "前川みく",
+   "oracle_id": "CP02-003",
+   "class": "エルフ",
+   "img": "PR/pr-152.webp"
+  },
+  "PR-153": {
+   "name": "久川凪",
+   "oracle_id": "CP02-020",
+   "class": "ロイヤル",
+   "img": "PR/pr-153.webp"
+  },
+  "PR-154": {
+   "name": "鷺沢文香",
+   "oracle_id": "CP02-055",
+   "class": "ドラゴン",
+   "img": "PR/pr-154.webp"
+  },
+  "PR-155": {
+   "name": "魔法の靴",
+   "oracle_id": "CP02-T01",
+   "class": "ニュートラル",
+   "img": "PR/pr-155.webp"
+  },
+  "PR-156": {
+   "name": "魔法のドレス",
+   "oracle_id": "CP02-T01",
+   "class": "ニュートラル",
+   "img": "PR/pr-156.webp"
+  },
+  "PR-169": {
+   "name": "スケアリートレント",
+   "oracle_id": "BP07-013",
+   "class": "エルフ",
+   "img": "PR/pr-169.webp"
+  },
+  "PR-170": {
+   "name": "躍動する獣戦士",
+   "oracle_id": "BP07-029",
+   "class": "ロイヤル",
+   "img": "PR/pr-170.webp"
+  },
+  "PR-171": {
+   "name": "機械生命体",
+   "oracle_id": "BP07-044",
+   "class": "ウィッチ",
+   "img": "PR/pr-171.webp"
+  },
+  "PR-172": {
+   "name": "魔女の雷撃",
+   "oracle_id": "BP02-049",
+   "class": "ウィッチ",
+   "img": "PR/pr-172.webp"
+  },
+  "PR-173": {
+   "name": "旋風のプテラノドン",
+   "oracle_id": "BP07-062",
+   "class": "ドラゴン",
+   "img": "PR/pr-173.webp"
+  },
+  "PR-174": {
+   "name": "ボーンドローン",
+   "oracle_id": "BP07-081",
+   "class": "ナイトメア",
+   "img": "PR/pr-174.webp"
+  },
+  "PR-175": {
+   "name": "鋭利な一裂き",
+   "oracle_id": "BP01-125",
+   "class": "ナイトメア",
+   "img": "PR/pr-175.webp"
+  },
+  "PR-176": {
+   "name": "鉄腕の修道女",
+   "oracle_id": "BP07-097",
+   "class": "ビショップ",
+   "img": "PR/pr-176.webp"
+  },
+  "PR-177": {
+   "name": "粛清の英雄・メイシア",
+   "oracle_id": "BP07-108",
+   "class": "ニュートラル",
+   "img": "PR/pr-177.webp"
+  },
+  "PR-178": {
+   "name": "荒野の案内人",
+   "oracle_id": "BP07-107",
+   "class": "ニュートラル",
+   "img": "PR/pr-178.webp"
+  },
+  "PR-179": {
+   "name": "マシンエンジェル",
+   "oracle_id": "BP07-106",
+   "class": "ニュートラル",
+   "img": "PR/pr-179.webp"
+  },
+  "PR-198": {
+   "name": "心無き決闘",
+   "oracle_id": "BP08-011",
+   "class": "エルフ",
+   "img": "PR/pr-198.webp"
+  },
+  "PR-199": {
+   "name": "ブレスフェアリーダンサー",
+   "oracle_id": "BP01-011",
+   "class": "エルフ",
+   "img": "PR/pr-199.webp"
+  },
+  "PR-200": {
+   "name": "紫電の黒豹",
+   "oracle_id": "BP08-023",
+   "class": "ロイヤル",
+   "img": "PR/pr-200.webp"
+  },
+  "PR-201": {
+   "name": "真理の発見",
+   "oracle_id": "BP08-045",
+   "class": "ウィッチ",
+   "img": "PR/pr-201.webp"
+  },
+  "PR-202": {
+   "name": "侮蔑の狂信者",
+   "oracle_id": "BP08-063",
+   "class": "ドラゴン",
+   "img": "PR/pr-202.webp"
+  },
+  "PR-203": {
+   "name": "サロメ",
+   "oracle_id": "BP08-078",
+   "class": "ナイトメア",
+   "img": "PR/pr-203.webp"
+  },
+  "PR-204": {
+   "name": "セクメト",
+   "oracle_id": "BP08-091",
+   "class": "ビショップ",
+   "img": "PR/pr-204.webp"
+  },
+  "PR-205": {
+   "name": "ワンダーコック",
+   "oracle_id": "BP07-112",
+   "class": "ニュートラル",
+   "img": "PR/pr-205.webp"
+  },
+  "PR-206": {
+   "name": "メカニカルガンナー",
+   "oracle_id": "BP07-116",
+   "class": "ニュートラル",
+   "img": "PR/pr-206.webp"
+  },
+  "PR-207": {
+   "name": "片翼の悪魔・ピユラ",
+   "oracle_id": "BP08-074",
+   "class": "ナイトメア",
+   "img": "PR/pr-207.webp"
+  },
+  "PR-208": {
+   "name": "ルナールツインズ・リナ＆レナ",
+   "oracle_id": "BP08-007",
+   "class": "エルフ",
+   "img": "PR/pr-208.webp"
+  },
+  "PR-224": {
+   "name": "ジャンク",
+   "oracle_id": "BP08-012",
+   "class": "エルフ",
+   "img": "PR/pr-224.webp"
+  },
+  "PR-225": {
+   "name": "すり替わり",
+   "oracle_id": "BP09-016",
+   "class": "エルフ",
+   "img": "PR/pr-225.webp"
+  },
+  "PR-226": {
+   "name": "ハルバードウルフ",
+   "oracle_id": "BP07-030",
+   "class": "ロイヤル",
+   "img": "PR/pr-226.webp"
+  },
+  "PR-227": {
+   "name": "マナリアの見習い教師・パスカル",
+   "oracle_id": "BP09-044",
+   "class": "ウィッチ",
+   "img": "PR/pr-227.webp"
+  },
+  "PR-228": {
+   "name": "竜装の大剣士",
+   "oracle_id": "BP09-065",
+   "class": "ドラゴン",
+   "img": "PR/pr-228.webp"
+  },
+  "PR-229": {
+   "name": "悪夢の始まり",
+   "oracle_id": "BP06-083",
+   "class": "ナイトメア",
+   "img": "PR/pr-229.webp"
+  },
+  "PR-230": {
+   "name": "眷属への贈り物",
+   "oracle_id": "BP09-075",
+   "class": "ナイトメア",
+   "img": "PR/pr-230.webp"
+  },
+  "PR-231": {
+   "name": "愚神礼賛",
+   "oracle_id": "BP09-102",
+   "class": "ビショップ",
+   "img": "PR/pr-231.webp"
+  },
+  "PR-232": {
+   "name": "エクストリームキャロット",
+   "oracle_id": "BP07-117",
+   "class": "ニュートラル",
+   "img": "PR/pr-232.webp"
+  },
+  "PR-233": {
+   "name": "天界の尖兵",
+   "oracle_id": "BP09-106",
+   "class": "ニュートラル",
+   "img": "PR/pr-233.webp"
+  },
+  "PR-234": {
+   "name": "天界の尖兵",
+   "oracle_id": "BP09-107",
+   "class": "ニュートラル",
+   "img": "PR/pr-234.webp"
+  },
+  "PR-235": {
+   "name": "静かなるメイド・ノーニャ",
+   "oracle_id": "BP09-023",
+   "class": "ロイヤル",
+   "img": "PR/pr-235.webp"
+  },
+  "PR-238": {
+   "name": "アネモネタイガー",
+   "oracle_id": "BP10-007",
+   "class": "エルフ",
+   "img": "PR/pr-238.webp"
+  },
+  "PR-239": {
+   "name": "わがままな呼び出し",
+   "oracle_id": "BP10-036",
+   "class": "ロイヤル",
+   "img": "PR/pr-239.webp"
+  },
+  "PR-240": {
+   "name": "形成の魔術師",
+   "oracle_id": "BP10-050",
+   "class": "ウィッチ",
+   "img": "PR/pr-240.webp"
+  },
+  "PR-241": {
+   "name": "マナリアライター・ティコ",
+   "oracle_id": "BP09-050",
+   "class": "ウィッチ",
+   "img": "PR/pr-241.webp"
+  },
+  "PR-242": {
+   "name": "流麗なる竜人",
+   "oracle_id": "BP10-070",
+   "class": "ドラゴン",
+   "img": "PR/pr-242.webp"
+  },
+  "PR-243": {
+   "name": "アーマーパージ",
+   "oracle_id": "ETD01-017",
+   "class": "ドラゴン",
+   "img": "PR/pr-243.webp"
+  },
+  "PR-244": {
+   "name": "スピリットキュレーター",
+   "oracle_id": "BP10-088",
+   "class": "ナイトメア",
+   "img": "PR/pr-244.webp"
+  },
+  "PR-245": {
+   "name": "アズライトメイデン",
+   "oracle_id": "BP10-105",
+   "class": "ビショップ",
+   "img": "PR/pr-245.webp"
+  },
+  "PR-246": {
+   "name": "フォーリンショット",
+   "oracle_id": "BP10-114",
+   "class": "ニュートラル",
+   "img": "PR/pr-246.webp"
+  },
+  "PR-247": {
+   "name": "決意の予言者・ルーニィ",
+   "oracle_id": "BP10-039",
+   "class": "ウィッチ",
+   "img": "PR/pr-247.webp"
+  },
+  "PR-248": {
+   "name": "天覇風神・フェイラン",
+   "oracle_id": "BP10-113",
+   "class": "ニュートラル",
+   "img": "PR/pr-248.webp"
+  },
+  "PR-273": {
+   "name": "ティアーナイト テオ",
+   "oracle_id": "CP03-011",
+   "class": "エルフ",
+   "img": "PR/pr-273.webp"
+  },
+  "PR-274": {
+   "name": "ティアーナイト キプロス",
+   "oracle_id": "CP03-013",
+   "class": "エルフ",
+   "img": "PR/pr-274.webp"
+  },
+  "PR-275": {
+   "name": "孤高の騎士 ガンスロッド",
+   "oracle_id": "CP03-028",
+   "class": "ロイヤル",
+   "img": "PR/pr-275.webp"
+  },
+  "PR-276": {
+   "name": "ばーくがる",
+   "oracle_id": "CP03-030",
+   "class": "ロイヤル",
+   "img": "PR/pr-276.webp"
+  },
+  "PR-277": {
+   "name": "パープル・トラピージスト",
+   "oracle_id": "CP03-045",
+   "class": "ウィッチ",
+   "img": "PR/pr-277.webp"
+  },
+  "PR-278": {
+   "name": "ジャンピング・ジル",
+   "oracle_id": "CP03-060",
+   "class": "ウィッチ",
+   "img": "PR/pr-278.webp"
+  },
+  "PR-279": {
+   "name": "約束の火 エルモ",
+   "oracle_id": "CP03-070",
+   "class": "ドラゴン",
+   "img": "PR/pr-279.webp"
+  },
+  "PR-280": {
+   "name": "希望の火 エルモ",
+   "oracle_id": "CP03-081",
+   "class": "ドラゴン",
+   "img": "PR/pr-280.webp"
+  },
+  "PR-281": {
+   "name": "ブラスター・ダーク",
+   "oracle_id": "CP03-086",
+   "class": "ナイトメア",
+   "img": "PR/pr-281.webp"
+  },
+  "PR-282": {
+   "name": "漆黒の乙女 マーハ",
+   "oracle_id": "CP03-090",
+   "class": "ナイトメア",
+   "img": "PR/pr-282.webp"
+  },
+  "PR-283": {
+   "name": "バトルシスター ここあ",
+   "oracle_id": "CP03-112",
+   "class": "ビショップ",
+   "img": "PR/pr-283.webp"
+  },
+  "PR-284": {
+   "name": "ダーク・キャット",
+   "oracle_id": "CP03-116",
+   "class": "ビショップ",
+   "img": "PR/pr-284.webp"
+  },
+  "PR-285": {
+   "name": "ドライブポイント",
+   "oracle_id": "CP03-127",
+   "class": "ニュートラル",
+   "img": "PR/pr-285.webp"
+  },
+  "PR-302": {
+   "name": "ストリングマイスター",
+   "oracle_id": "BP11-010",
+   "class": "エルフ",
+   "img": "PR/pr-302.webp"
+  },
+  "PR-303": {
+   "name": "アウトローガンナー",
+   "oracle_id": "BP11-027",
+   "class": "ロイヤル",
+   "img": "PR/pr-303.webp"
+  },
+  "PR-304": {
+   "name": "レヴィールの保安官補",
+   "oracle_id": "BP11-048",
+   "class": "ウィッチ",
+   "img": "PR/pr-304.webp"
+  },
+  "PR-305": {
+   "name": "燎火のレンチスミス",
+   "oracle_id": "BP11-057",
+   "class": "ドラゴン",
+   "img": "PR/pr-305.webp"
+  },
+  "PR-306": {
+   "name": "パンプキンドラゴン",
+   "oracle_id": "BP11-066",
+   "class": "ドラゴン",
+   "img": "PR/pr-306.webp"
+  },
+  "PR-307": {
+   "name": "魔剣の騎士・ハザン",
+   "oracle_id": "BP11-072",
+   "class": "ナイトメア",
+   "img": "PR/pr-307.webp"
+  },
+  "PR-308": {
+   "name": "魔剣の騎士・ハザン",
+   "oracle_id": "BP11-073",
+   "class": "ナイトメア",
+   "img": "PR/pr-308.webp"
+  },
+  "PR-309": {
+   "name": "リボルバーイーグル",
+   "oracle_id": "BP11-099",
+   "class": "ビショップ",
+   "img": "PR/pr-309.webp"
+  },
+  "PR-310": {
+   "name": "ゴブリンクイーン",
+   "oracle_id": "BP11-107",
+   "class": "ニュートラル",
+   "img": "PR/pr-310.webp"
+  },
+  "PR-311": {
+   "name": "自由なる冒険者",
+   "oracle_id": "BP11-105",
+   "class": "ニュートラル",
+   "img": "PR/pr-311.webp"
+  },
+  "PR-312": {
+   "name": "自由なる冒険者",
+   "oracle_id": "BP11-106",
+   "class": "ニュートラル",
+   "img": "PR/pr-312.webp"
+  },
+  "PR-313": {
+   "name": "大ツルハシの骸",
+   "oracle_id": "BP11-074",
+   "class": "ナイトメア",
+   "img": "PR/pr-313.webp"
+  },
+  "PR-329": {
+   "name": "追い風の妖精",
+   "oracle_id": "BP12-010",
+   "class": "エルフ",
+   "img": "PR/pr-329.webp"
+  },
+  "PR-330": {
+   "name": "プライマルギガント",
+   "oracle_id": "BP07-004",
+   "class": "エルフ",
+   "img": "PR/pr-330.webp"
+  },
+  "PR-331": {
+   "name": "優雅なもてなし",
+   "oracle_id": "BP12-028",
+   "class": "ロイヤル",
+   "img": "PR/pr-331.webp"
+  },
+  "PR-332": {
+   "name": "マシンブックソーサラー",
+   "oracle_id": "BP12-049",
+   "class": "ウィッチ",
+   "img": "PR/pr-332.webp"
+  },
+  "PR-333": {
+   "name": "岩石のアンキロサウルス",
+   "oracle_id": "BP12-065",
+   "class": "ドラゴン",
+   "img": "PR/pr-333.webp"
+  },
+  "PR-334": {
+   "name": "猛火のティラノサウルス",
+   "oracle_id": "BP07-055",
+   "class": "ドラゴン",
+   "img": "PR/pr-334.webp"
+  },
+  "PR-335": {
+   "name": "機械鋸の死運び",
+   "oracle_id": "BP12-083",
+   "class": "ナイトメア",
+   "img": "PR/pr-335.webp"
+  },
+  "PR-336": {
+   "name": "機械鞭の僧侶",
+   "oracle_id": "BP12-091",
+   "class": "ビショップ",
+   "img": "PR/pr-336.webp"
+  },
+  "PR-337": {
+   "name": "メタリックファーザー",
+   "oracle_id": "BP07-089",
+   "class": "ビショップ",
+   "img": "PR/pr-337.webp"
+  },
+  "PR-338": {
+   "name": "ワンダーコック",
+   "oracle_id": "BP07-112",
+   "class": "ニュートラル",
+   "img": "PR/pr-338.webp"
+  },
+  "PR-339": {
+   "name": "メカニカルガンナー",
+   "oracle_id": "BP07-116",
+   "class": "ニュートラル",
+   "img": "PR/pr-339.webp"
+  },
+  "PR-340": {
+   "name": "熾天使の剣",
+   "oracle_id": "BP12-106",
+   "class": "ニュートラル",
+   "img": "PR/pr-340.webp"
+  },
+  "PR-352": {
+   "name": "フォレストフェアリー",
+   "oracle_id": "BP13-013",
+   "class": "エルフ",
+   "img": "PR/PR-352.webp"
+  },
+  "PR-353": {
+   "name": "フォレストフェアリー",
+   "oracle_id": "BP13-014",
+   "class": "エルフ",
+   "img": "PR/PR-353.webp"
+  },
+  "PR-354": {
+   "name": "暴威の武人・ジェノ",
+   "oracle_id": "BP13-028",
+   "class": "ロイヤル",
+   "img": "PR/PR-354.webp"
+  },
+  "PR-355": {
+   "name": "グランドブレイク",
+   "oracle_id": "BP13-047",
+   "class": "ウィッチ",
+   "img": "PR/PR-355.webp"
+  },
+  "PR-356": {
+   "name": "大地のドラゴニュート",
+   "oracle_id": "BP13-067",
+   "class": "ドラゴン",
+   "img": "PR/PR-356.webp"
+  },
+  "PR-357": {
+   "name": "鎖杖のネクロマンサー",
+   "oracle_id": "BP13-082",
+   "class": "ナイトメア",
+   "img": "PR/PR-357.webp"
+  },
+  "PR-358": {
+   "name": "鎖杖のネクロマンサー",
+   "oracle_id": "BP13-083",
+   "class": "ナイトメア",
+   "img": "PR/PR-358.webp"
+  },
+  "PR-359": {
+   "name": "封じられた法典",
+   "oracle_id": "BP13-104",
+   "class": "ビショップ",
+   "img": "PR/PR-359.webp"
+  },
+  "PR-360": {
+   "name": "九尾の決意",
+   "oracle_id": "BP13-008",
+   "class": "エルフ",
+   "img": "PR/PR-360.webp"
+  },
+  "PR-361": {
+   "name": "爆炎の咆哮",
+   "oracle_id": "BP13-060",
+   "class": "ドラゴン",
+   "img": "PR/PR-361.webp"
+  },
+  "PR-362": {
+   "name": "ウオッカ",
+   "oracle_id": "CP01-030",
+   "class": "ウィッチ",
+   "img": "PR/PR-362.webp"
+  },
+  "PR-363": {
+   "name": "マヤノトップガン",
+   "oracle_id": "CP01-059",
+   "class": "ナイトメア",
+   "img": "PR/PR-363.webp"
+  },
+  "PR-364": {
+   "name": "魔術の始祖・マナリア",
+   "oracle_id": "BP06-037",
+   "class": "ウィッチ",
+   "img": "PR/PR-364.webp"
+  },
+  "PR-370": {
+   "name": "ねじまき売り子",
+   "oracle_id": "BP14-010",
+   "class": "エルフ",
+   "img": "PR/PR-370.webp"
+  },
+  "PR-371": {
+   "name": "盗賊の乱飛",
+   "oracle_id": "BP14-034",
+   "class": "ロイヤル",
+   "img": "PR/PR-371.webp"
+  },
+  "PR-372": {
+   "name": "雷雲のアルケミスト",
+   "oracle_id": "BP14-045",
+   "class": "ウィッチ",
+   "img": "PR/PR-372.webp"
+  },
+  "PR-373": {
+   "name": "竜山の鳴動",
+   "oracle_id": "BP14-063",
+   "class": "ドラゴン",
+   "img": "PR/PR-373.webp"
+  },
+  "PR-374": {
+   "name": "月下の跳躍",
+   "oracle_id": "BP14-087",
+   "class": "ナイトメア",
+   "img": "PR/PR-374.webp"
+  },
+  "PR-375": {
+   "name": "清めの間",
+   "oracle_id": "BP14-094",
+   "class": "ビショップ",
+   "img": "PR/PR-375.webp"
+  },
+  "PR-377": {
+   "name": "招来の狐",
+   "oracle_id": "BP14-T06",
+   "class": "ビショップ",
+   "img": "PR/PR-377.webp"
+  },
+  "PR-378": {
+   "name": "伊達の大見得",
+   "oracle_id": "BP14-025",
+   "class": "ロイヤル",
+   "img": "PR/PR-378.webp"
+  },
+  "PR-379": {
+   "name": "惑わぬ意志",
+   "oracle_id": "BP14-081",
+   "class": "ナイトメア",
+   "img": "PR/PR-379.webp"
+  },
+  "PR-380": {
+   "name": "天使の恩寵",
+   "oracle_id": "BP14-110",
+   "class": "ニュートラル",
+   "img": "PR/PR-380.webp"
+  },
+  "PR-388": {
+   "name": "ヒーリングフェアリー",
+   "oracle_id": "BP15-013",
+   "class": "エルフ",
+   "img": "PR/pr-388.webp"
+  },
+  "PR-389": {
+   "name": "戦技斬刀",
+   "oracle_id": "BP15-031",
+   "class": "ロイヤル",
+   "img": "PR/pr-389.webp"
+  },
+  "PR-390": {
+   "name": "真実の隠者",
+   "oracle_id": "BP15-053",
+   "class": "ウィッチ",
+   "img": "PR/pr-390.webp"
+  },
+  "PR-391": {
+   "name": "トロピカルマーメイド",
+   "oracle_id": "BP15-069",
+   "class": "ドラゴン",
+   "img": "PR/pr-391.webp"
+  },
+  "PR-392": {
+   "name": "潰し宴",
+   "oracle_id": "BP15-083",
+   "class": "ナイトメア",
+   "img": "PR/pr-392.webp"
+  },
+  "PR-393": {
+   "name": "背理盾・ゼノン",
+   "oracle_id": "BP15-104",
+   "class": "ビショップ",
+   "img": "PR/pr-393.webp"
+  },
+  "PR-394": {
+   "name": "凍土の女王・ピアシィ",
+   "oracle_id": "BP15-004",
+   "class": "エルフ",
+   "img": "PR/pr-394.webp"
+  },
+  "PR-395": {
+   "name": "凍土の女王・ピアシィ",
+   "oracle_id": "BP15-005",
+   "class": "エルフ",
+   "img": "PR/pr-395.webp"
+  },
+  "PR-396": {
+   "name": "アシッドゴーレム",
+   "oracle_id": "BP15-043",
+   "class": "ウィッチ",
+   "img": "PR/pr-396.webp"
+  },
+  "PR-397": {
+   "name": "アシッドゴーレム",
+   "oracle_id": "BP15-044",
+   "class": "ウィッチ",
+   "img": "PR/pr-397.webp"
+  },
+  "PR-424": {
+   "name": "ベビーカーバンクル",
+   "oracle_id": "BP16-017",
+   "class": "エルフ",
+   "img": "PR/PR-424.webp"
+  },
+  "PR-425": {
+   "name": "勇猛のルミナスランサー",
+   "oracle_id": "BP16-033",
+   "class": "ロイヤル",
+   "img": "PR/PR-425.webp"
+  },
+  "PR-426": {
+   "name": "アドラブルティーチャー・ミラ",
+   "oracle_id": "BP16-048",
+   "class": "ウィッチ",
+   "img": "PR/PR-426.webp"
+  },
+  "PR-427": {
+   "name": "艶麗なる竜人・マリオン",
+   "oracle_id": "BP16-067",
+   "class": "ドラゴン",
+   "img": "PR/PR-427.webp"
+  },
+  "PR-428": {
+   "name": "魂の捕食",
+   "oracle_id": "BP16-086",
+   "class": "ナイトメア",
+   "img": "PR/PR-428.webp"
+  },
+  "PR-429": {
+   "name": "水の守護神・サレファ",
+   "oracle_id": "BP16-099",
+   "class": "ビショップ",
+   "img": "PR/PR-429.webp"
+  },
+  "PR-430": {
+   "name": "青薔薇の令嬢・セレス",
+   "oracle_id": "BP16-082",
+   "class": "ナイトメア",
+   "img": "PR/PR-430.webp"
+  },
+  "PR-431": {
+   "name": "穏やかなる教会",
+   "oracle_id": "BP16-104",
+   "class": "ビショップ",
+   "img": "PR/PR-431.webp"
+  },
+  "PR-432": {
+   "name": "煌刃の勇者・アマリア",
+   "oracle_id": "BP16-025",
+   "class": "ロイヤル",
+   "img": "PR/PR-432.webp"
+  },
+  "PR-452": {
+   "name": "英雄の覚悟",
+   "oracle_id": "BP17-011",
+   "class": "エルフ",
+   "img": "PR/PR-452.webp"
+  },
+  "PR-453": {
+   "name": "陽だまりの邂逅",
+   "oracle_id": "BP17-025",
+   "class": "ロイヤル",
+   "img": "PR/PR-453.webp"
+  },
+  "PR-454": {
+   "name": "叡智の結実",
+   "oracle_id": "BP17-048",
+   "class": "ウィッチ",
+   "img": "PR/PR-454.webp"
+  },
+  "PR-455": {
+   "name": "未知との遭遇",
+   "oracle_id": "BP17-066",
+   "class": "ドラゴン",
+   "img": "PR/PR-455.webp"
+  },
+  "PR-456": {
+   "name": "マンマル2号",
+   "oracle_id": "BP17-083",
+   "class": "ナイトメア",
+   "img": "PR/PR-456.webp"
+  },
+  "PR-457": {
+   "name": "不器用な信頼",
+   "oracle_id": "BP17-103",
+   "class": "ビショップ",
+   "img": "PR/PR-457.webp"
+  },
+  "PR-458": {
+   "name": "創出の紫紺・エンネア",
+   "oracle_id": "BP17-077",
+   "class": "ナイトメア",
+   "img": "PR/PR-458.webp"
+  },
+  "PR-459": {
+   "name": "創出の紫紺・エンネア",
+   "oracle_id": "BP17-078",
+   "class": "ナイトメア",
+   "img": "PR/PR-459.webp"
+  },
+  "PR-460": {
+   "name": "温かな抱擁",
+   "oracle_id": "BP17-007",
+   "class": "エルフ",
+   "img": "PR/PR-460.webp"
+  },
+  "PR-470": {
+   "name": "浄土蒔植",
+   "oracle_id": "BP18-013",
+   "class": "エルフ",
+   "img": "PR/PR-470.webp"
+  },
+  "PR-471": {
+   "name": "異端の調査協力",
+   "oracle_id": "BP18-031",
+   "class": "ロイヤル",
+   "img": "PR/PR-471.webp"
+  },
+  "PR-472": {
+   "name": "銀灰の星・アレイスター",
+   "oracle_id": "BP18-045",
+   "class": "ウィッチ",
+   "img": "PR/PR-472.webp"
+  },
+  "PR-473": {
+   "name": "オラクルドラゴン",
+   "oracle_id": "BP18-064",
+   "class": "ドラゴン",
+   "img": "PR/PR-473.webp"
+  },
+  "PR-474": {
+   "name": "高貴なる闇夜・ヴァイト",
+   "oracle_id": "BP18-084",
+   "class": "ナイトメア",
+   "img": "PR/PR-474.webp"
+  },
+  "PR-475": {
+   "name": "先導者の語らい",
+   "oracle_id": "BP18-109",
+   "class": "ビショップ",
+   "img": "PR/PR-475.webp"
+  },
+  "PR-476": {
+   "name": "放課後の一時",
+   "oracle_id": "BP18-065",
+   "class": "ドラゴン",
+   "img": "PR/PR-476.webp"
+  },
+  "PR-477": {
+   "name": "炎術検定A級",
+   "oracle_id": "BP18-123",
+   "class": "ニュートラル",
+   "img": "PR/PR-477.webp"
+  },
+  "PR-478": {
+   "name": "ダークセイバー・メリッサ",
+   "oracle_id": "BP18-026",
+   "class": "ロイヤル",
+   "img": "PR/PR-478.webp"
+  },
+  "PR-489": {
+   "name": "森番の弓",
+   "oracle_id": "BP17-008",
+   "class": "エルフ",
+   "img": "PR/PR-489.webp"
+  },
+  "PR-490": {
+   "name": "アヴァリティア",
+   "oracle_id": "BP05-034",
+   "class": "ロイヤル",
+   "img": "PR/PR-490.webp"
+  },
+  "PR-491": {
+   "name": "一世の探究",
+   "oracle_id": "BP14-042",
+   "class": "ウィッチ",
+   "img": "PR/PR-491.webp"
+  },
+  "PR-492": {
+   "name": "白亜の竜騎士",
+   "oracle_id": "DSD01b-007",
+   "class": "ドラゴン",
+   "img": "PR/PR-492.webp"
+  },
+  "PR-493": {
+   "name": "ファースト・ワン",
+   "oracle_id": "BP07-075",
+   "class": "ナイトメア",
+   "img": "PR/PR-493.webp"
+  },
+  "PR-494": {
+   "name": "エイラの祈祷",
+   "oracle_id": "BP02-095",
+   "class": "ビショップ",
+   "img": "PR/PR-494.webp"
+  },
+  "PR-495": {
+   "name": "ミツキ",
+   "oracle_id": "CP04-033",
+   "class": "ロイヤル",
+   "img": "PR/PR-495.webp"
+  },
+  "PR-496": {
+   "name": "クロエ",
+   "oracle_id": "CP04-048",
+   "class": "ウィッチ",
+   "img": "PR/PR-496.webp"
+  },
+  "PR-497": {
+   "name": "ヒヨリ",
+   "oracle_id": "CP04-061",
+   "class": "ドラゴン",
+   "img": "PR/PR-497.webp"
+  },
+  "PR-498": {
+   "name": "イノリ",
+   "oracle_id": "CP04-064",
+   "class": "ドラゴン",
+   "img": "PR/PR-498.webp"
+  },
+  "PR-499": {
+   "name": "レイ",
+   "oracle_id": "CP04-080",
+   "class": "ナイトメア",
+   "img": "PR/PR-499.webp"
+  },
+  "PR-500": {
+   "name": "ユイ",
+   "oracle_id": "CP04-096",
+   "class": "ビショップ",
+   "img": "PR/PR-500.webp"
+  },
+  "PR-501": {
+   "name": "ミサト",
+   "oracle_id": "CP04-101",
+   "class": "ビショップ",
+   "img": "PR/PR-501.webp"
+  },
+  "PR-502": {
+   "name": "ネネカ",
+   "oracle_id": "CP04-040",
+   "class": "ウィッチ",
+   "img": "PR/PR-502.webp"
+  },
+  "PR-503": {
+   "name": "ムイミ",
+   "oracle_id": "CP04-058",
+   "class": "ドラゴン",
+   "img": "PR/PR-503.webp"
+  },
+  "PR-504": {
+   "name": "カスミ",
+   "oracle_id": "CP04-116",
+   "class": "ニュートラル",
+   "img": "PR/PR-504.webp"
+  },
+  "PR-516": {
+   "name": "ドールズトレーニング",
+   "oracle_id": "BP19-012",
+   "class": "エルフ",
+   "img": "PR/PR-516.webp"
+  },
+  "PR-517": {
+   "name": "海原の斥候",
+   "oracle_id": "BP19-030",
+   "class": "ロイヤル",
+   "img": "PR/PR-517.webp"
+  },
+  "PR-518": {
+   "name": "没頭の実験体",
+   "oracle_id": "BP19-048",
+   "class": "ウィッチ",
+   "img": "PR/PR-518.webp"
+  },
+  "PR-519": {
+   "name": "歴戦のマーマン",
+   "oracle_id": "BP19-067",
+   "class": "ドラゴン",
+   "img": "PR/PR-519.webp"
+  },
+  "PR-520": {
+   "name": "威圧の防衛隊長",
+   "oracle_id": "BP19-089",
+   "class": "ナイトメア",
+   "img": "PR/PR-520.webp"
+  },
+  "PR-521": {
+   "name": "光輝の宝珠",
+   "oracle_id": "BP19-108",
+   "class": "ビショップ",
+   "img": "PR/PR-521.webp"
+  },
+  "PR-522": {
+   "name": "若芽の組員",
+   "oracle_id": "BP19-009",
+   "class": "エルフ",
+   "img": "PR/PR-522.webp"
+  },
+  "PR-523": {
+   "name": "若芽の組員",
+   "oracle_id": "BP19-010",
+   "class": "エルフ",
+   "img": "PR/PR-523.webp"
+  },
+  "PR-524": {
+   "name": "ミュースの料理人",
+   "oracle_id": "BP19-099",
+   "class": "ビショップ",
+   "img": "PR/PR-524.webp"
+  },
+  "PR-545": {
+   "name": "不殺の団結者",
+   "oracle_id": "BP20-007",
+   "class": "エルフ",
+   "img": "PR/PR-545.webp"
+  },
+  "PR-546": {
+   "name": "簒奪のアジト",
+   "oracle_id": "BP20-030",
+   "class": "ロイヤル",
+   "img": "PR/PR-546.webp"
+  },
+  "PR-547": {
+   "name": "破壊の祈祷者",
+   "oracle_id": "BP20-048",
+   "class": "ウィッチ",
+   "img": "PR/PR-547.webp"
+  },
+  "PR-548": {
+   "name": "深海の接近",
+   "oracle_id": "BP20-066",
+   "class": "ドラゴン",
+   "img": "PR/PR-548.webp"
+  },
+  "PR-549": {
+   "name": "混融の肯定者",
+   "oracle_id": "BP20-089",
+   "class": "ナイトメア",
+   "img": "PR/PR-549.webp"
+  },
+  "PR-550": {
+   "name": "セイクリッドシープ",
+   "oracle_id": "BP20-099",
+   "class": "ビショップ",
+   "img": "PR/PR-550.webp"
+  },
+  "PR-551": {
+   "name": "返還の剣閃",
+   "oracle_id": "BP20-026",
+   "class": "ロイヤル",
+   "img": "PR/PR-551.webp"
+  },
+  "PR-552": {
+   "name": "殲滅の歌声",
+   "oracle_id": "BP20-045",
+   "class": "ウィッチ",
+   "img": "PR/PR-552.webp"
+  },
+  "PR-553": {
+   "name": "蒼炎の猛威",
+   "oracle_id": "BP20-063",
+   "class": "ドラゴン",
+   "img": "PR/PR-553.webp"
+  },
+  "PR-554": {
+   "name": "混融の祈祷者",
+   "oracle_id": "BP20-085",
+   "class": "ナイトメア",
+   "img": "PR/PR-554.webp"
+  },
+  "PR-555": {
+   "name": "勇気に満ちし者",
+   "oracle_id": "BP20-114",
+   "class": "ニュートラル",
+   "img": "PR/PR-555.webp"
+  },
+  "PR-556": {
+   "name": "勇気に満ちし者",
+   "oracle_id": "BP20-115",
+   "class": "ニュートラル",
+   "img": "PR/PR-556.webp"
+  },
+  "PR-569": {
+   "name": "ナチュラルテイマー",
+   "oracle_id": "BP21-011",
+   "class": "エルフ",
+   "img": "PR/PR-569.webp"
+  },
+  "PR-570": {
+   "name": "必中の訓練生",
+   "oracle_id": "BP21-029",
+   "class": "ロイヤル",
+   "img": "PR/PR-570.webp"
+  },
+  "PR-571": {
+   "name": "マナリアパーティー",
+   "oracle_id": "BP21-043",
+   "class": "ウィッチ",
+   "img": "PR/PR-571.webp"
+  },
+  "PR-572": {
+   "name": "オルカサーファー",
+   "oracle_id": "BP21-069",
+   "class": "ドラゴン",
+   "img": "PR/PR-572.webp"
+  },
+  "PR-573": {
+   "name": "韋駄天のパシリ・マロン",
+   "oracle_id": "BP21-081",
+   "class": "ナイトメア",
+   "img": "PR/PR-573.webp"
+  },
+  "PR-574": {
+   "name": "韋駄天のパシリ・マロン",
+   "oracle_id": "BP21-082",
+   "class": "ナイトメア",
+   "img": "PR/PR-574.webp"
+  },
+  "PR-575": {
+   "name": "フォレストシバルリー・シンシア",
+   "oracle_id": "BP21-007",
+   "class": "エルフ",
+   "img": "PR/PR-575.webp"
+  },
+  "PR-576": {
+   "name": "選別の教員・ヴァイス",
+   "oracle_id": "BP21-025",
+   "class": "ロイヤル",
+   "img": "PR/PR-576.webp"
+  },
+  "PR-577": {
+   "name": "カースドソーサラー・リーズ",
+   "oracle_id": "BP21-047",
+   "class": "ウィッチ",
+   "img": "PR/PR-577.webp"
+  },
+  "PR-578": {
+   "name": "銀色の清純・アルジャンテ",
+   "oracle_id": "BP21-062",
+   "class": "ドラゴン",
+   "img": "PR/PR-578.webp"
+  },
+  "PR-579": {
+   "name": "優雅なる修練・ルゥ",
+   "oracle_id": "BP21-096",
+   "class": "ビショップ",
+   "img": "PR/PR-579.webp"
+  },
+  "PR-580": {
+   "name": "優雅なる修練・ルゥ",
+   "oracle_id": "BP21-097",
+   "class": "ビショップ",
+   "img": "PR/PR-580.webp"
+  },
+  "PR-595": {
+   "name": "繚乱の庭",
+   "oracle_id": "BP21-018",
+   "class": "エルフ",
+   "img": "PR/PR-595.webp"
+  },
+  "PR-596": {
+   "name": "アサルトナイト",
+   "oracle_id": "BP22-023",
+   "class": "ロイヤル",
+   "img": "PR/PR-596.webp"
+  },
+  "PR-597": {
+   "name": "アサルトナイト",
+   "oracle_id": "BP22-024",
+   "class": "ロイヤル",
+   "img": "PR/PR-597.webp"
+  },
+  "PR-598": {
+   "name": "界門のホムンクルス・ラズリ",
+   "oracle_id": "BP22-045",
+   "class": "ウィッチ",
+   "img": "PR/PR-598.webp"
+  },
+  "PR-599": {
+   "name": "竜の託宣",
+   "oracle_id": "SD04-002",
+   "class": "ドラゴン",
+   "img": "PR/PR-599.webp"
+  },
+  "PR-601": {
+   "name": "アイヴィーキング",
+   "oracle_id": "BP22-007",
+   "class": "エルフ",
+   "img": "PR/PR-601.webp"
+  },
+  "PR-602": {
+   "name": "黒白の乱舞・ノール＆ブラン",
+   "oracle_id": "BP22-060",
+   "class": "ドラゴン",
+   "img": "PR/PR-602.webp"
+  },
+  "PR-603": {
+   "name": "黒白の乱舞・ノール＆ブラン",
+   "oracle_id": "BP22-061",
+   "class": "ドラゴン",
+   "img": "PR/PR-603.webp"
+  },
+  "PR-604": {
+   "name": "セイクリッドレオ",
+   "oracle_id": "BP22-096",
+   "class": "ビショップ",
+   "img": "PR/PR-604.webp"
+  },
+  "PR-605": {
+   "name": "セイクリッドレオ",
+   "oracle_id": "BP22-097",
+   "class": "ビショップ",
+   "img": "PR/PR-605.webp"
+  },
+  "PR-606": {
+   "name": "〔勝利目指して〕ハルウララ",
+   "oracle_id": "BP22-116",
+   "class": "エルフ",
+   "img": "PR/PR-606.webp"
+  },
+  "PR-629": {
+   "name": "箒星",
+   "oracle_id": "CP05-018",
+   "class": "エルフ",
+   "img": "PR/PR-629.webp"
+  },
+  "PR-630": {
+   "name": "決意の輝竜・アーサー",
+   "oracle_id": "CP05-033",
+   "class": "ロイヤル",
+   "img": "PR/PR-630.webp"
+  },
+  "PR-631": {
+   "name": "迷夢の獅子・モルドレッド",
+   "oracle_id": "CP05-034",
+   "class": "ロイヤル",
+   "img": "PR/PR-631.webp"
+  },
+  "PR-632": {
+   "name": "懐旧の送り火・エルモート",
+   "oracle_id": "CP05-051",
+   "class": "ウィッチ",
+   "img": "PR/PR-632.webp"
+  },
+  "PR-633": {
+   "name": "ゼエン教の僧侶・ソフィア",
+   "oracle_id": "CP05-101",
+   "class": "ビショップ",
+   "img": "PR/PR-633.webp"
+  },
+  "PR-634": {
+   "name": "ゼエン教の僧侶・ソフィア",
+   "oracle_id": "CP05-102",
+   "class": "ビショップ",
+   "img": "PR/PR-634.webp"
+  },
+  "PR-635": {
+   "name": "天才美少女錬金術師・カリオストロ",
+   "oracle_id": "CP05-041",
+   "class": "ウィッチ",
+   "img": "PR/PR-635.webp"
+  },
+  "PR-636": {
+   "name": "天才美少女錬金術師・カリオストロ",
+   "oracle_id": "CP05-042",
+   "class": "ウィッチ",
+   "img": "PR/PR-636.webp"
+  },
+  "PR-637": {
+   "name": "不屈の鋭刃・バザラガ",
+   "oracle_id": "CP05-082",
+   "class": "ナイトメア",
+   "img": "PR/PR-637.webp"
+  },
+  "PR-638": {
+   "name": "威容なる星晶騎士・ヴィーラ",
+   "oracle_id": "CP05-093",
+   "class": "ビショップ",
+   "img": "PR/PR-638.webp"
+  },
+  "PR-639": {
+   "name": "威容なる星晶騎士・ヴィーラ",
+   "oracle_id": "CP05-094",
+   "class": "ビショップ",
+   "img": "PR/PR-639.webp"
+  },
+  "PR-640": {
+   "name": "空駆ける庇護者・カタリナ",
+   "oracle_id": "CP05-111",
+   "class": "ニュートラル",
+   "img": "PR/PR-640.webp"
+  }
+ }
+}
