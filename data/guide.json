@@ -4,8 +4,80 @@
   "end": "2026-11-29"
  },
  "total_decks": 209,
- "median_cost": 19050,
+ "median_cost": 14916,
  "budget": [
+  {
+   "id": "63e18e",
+   "name": "水グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 11843,
+   "count": 21,
+   "winner": 3,
+   "share": 0.1005,
+   "win_share": 0.1154,
+   "min": {
+    "cost": 9750,
+    "deck_id": "HQQU8",
+    "date": "2026-11-28",
+    "rank": 3,
+    "player": "永遠之久遠(トワノクオン)",
+    "friend_code": "EBCVN"
+   }
+  },
+  {
+   "id": "8e0fc8",
+   "name": "光グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 12461,
+   "count": 23,
+   "winner": 1,
+   "share": 0.11,
+   "win_share": 0.0385,
+   "min": {
+    "cost": 8240,
+    "deck_id": "W4YB6",
+    "date": "2026-11-28",
+    "rank": 3,
+    "player": "イグー",
+    "friend_code": "YBMDN"
+   }
+  },
+  {
+   "id": "86f8b8",
+   "name": "土グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 13028,
+   "count": 8,
+   "winner": 0,
+   "share": 0.0383,
+   "win_share": 0.0,
+   "min": {
+    "cost": 5130,
+    "deck_id": "UWU68",
+    "date": "2026-11-28",
+    "rank": 4,
+    "player": "じゃのびー",
+    "friend_code": "FZGGT"
+   }
+  },
+  {
+   "id": "65be31",
+   "name": "風グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 13875,
+   "count": 26,
+   "winner": 6,
+   "share": 0.1244,
+   "win_share": 0.2308,
+   "min": {
+    "cost": 8100,
+    "deck_id": "ZR8BJ",
+    "date": "2026-11-28",
+    "rank": 5,
+    "player": "サンタイム",
+    "friend_code": "TRGSR"
+   }
+  },
   {
    "id": "36f942",
    "name": "レヴィオンロイヤル",
@@ -22,24 +94,6 @@
     "rank": 2,
     "player": "さく",
     "friend_code": "QPXAF"
-   }
-  },
-  {
-   "id": "1375f6",
-   "name": "アイドルウィッチ",
-   "class": "ウィッチ",
-   "cost": 18384,
-   "count": 5,
-   "winner": 1,
-   "share": 0.0239,
-   "win_share": 0.0385,
-   "min": {
-    "cost": 14790,
-    "deck_id": "GVQ9A",
-    "date": "2026-11-28",
-    "rank": 6,
-    "player": "カイト",
-    "friend_code": "ICUYK"
    }
   }
  ],
