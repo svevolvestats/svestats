@@ -1,0 +1,37 @@
+{
+  "auto_splits": [],
+  "merges": [
+    {
+      "sources": [],
+      "name": ""
+    }
+  ],
+  "splits": [
+    {
+      "source": "342875",
+      "rules": [
+        {
+          "required": ["安息の継承者・ヒメカ"],
+          "name": "クレストビショップ"
+        },
+        {
+          "required": [],
+          "name": "コントロールビショップ"
+        }
+      ]
+    },
+    {
+      "source": "12d09d",
+      "rules": [
+        {
+          "required": ["デュアルカノンマザー・ラナ"],
+          "name": "アグロビショップ"
+        },
+        {
+          "required": [],
+          "name": "守護ビショップ"
+        }
+      ]
+    }
+  ]
+}
