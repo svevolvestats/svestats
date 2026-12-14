@@ -10,7 +10,7 @@
    "id": "63e18e",
    "name": "水グラブル",
    "class": "グランブルーファンタジー",
-   "cost": 10671,
+   "cost": 10633,
    "count": 21,
    "winner": 3,
    "share": 0.1005,
@@ -25,28 +25,10 @@
    }
   },
   {
-   "id": "8e0fc8",
-   "name": "光グラブル",
-   "class": "グランブルーファンタジー",
-   "cost": 12304,
-   "count": 23,
-   "winner": 1,
-   "share": 0.11,
-   "win_share": 0.0385,
-   "min": {
-    "cost": 8240,
-    "deck_id": "W4YB6",
-    "date": "2026-11-28",
-    "rank": 3,
-    "player": "イグー",
-    "friend_code": "YBMDN"
-   }
-  },
-  {
    "id": "86f8b8",
    "name": "土グラブル",
    "class": "グランブルーファンタジー",
-   "cost": 12578,
+   "cost": 12128,
    "count": 8,
    "winner": 0,
    "share": 0.0383,
@@ -61,10 +43,28 @@
    }
   },
   {
+   "id": "8e0fc8",
+   "name": "光グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 12148,
+   "count": 23,
+   "winner": 1,
+   "share": 0.11,
+   "win_share": 0.0385,
+   "min": {
+    "cost": 8240,
+    "deck_id": "W4YB6",
+    "date": "2026-11-28",
+    "rank": 3,
+    "player": "イグー",
+    "friend_code": "YBMDN"
+   }
+  },
+  {
    "id": "65be31",
    "name": "風グラブル",
    "class": "グランブルーファンタジー",
-   "cost": 13579,
+   "cost": 13325,
    "count": 26,
    "winner": 6,
    "share": 0.1244,
