@@ -4,8 +4,117 @@
   "end": "2026-12-13"
  },
  "total_decks": 384,
- "median_cost": null,
- "budget": [],
+ "median_cost": 14763,
+ "budget": [
+  {
+   "id": "8a96b0",
+   "name": "水グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 10897,
+   "count": 55,
+   "winner": 6,
+   "share": 0.1432,
+   "win_share": 0.1176,
+   "min": {
+    "cost": 9800,
+    "deck_id": "A5PL0",
+    "date": "2026-12-05",
+    "rank": 6,
+    "player": "カラカル",
+    "friend_code": "BSCYU"
+   }
+  },
+  {
+   "id": "2640cd",
+   "name": "風水グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 11517,
+   "count": 15,
+   "winner": 1,
+   "share": 0.0391,
+   "win_share": 0.0196,
+   "min": {
+    "cost": 10050,
+    "deck_id": "1X8T1W",
+    "date": "2026-12-05",
+    "rank": 1,
+    "player": "なぼる",
+    "friend_code": "JOEOY"
+   }
+  },
+  {
+   "id": "a3f7ef",
+   "name": "光グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 11550,
+   "count": 44,
+   "winner": 7,
+   "share": 0.1146,
+   "win_share": 0.1373,
+   "min": {
+    "cost": 9290,
+    "deck_id": "J45J8",
+    "date": "2026-12-13",
+    "rank": 6,
+    "player": "キュウ",
+    "friend_code": "RDWIA"
+   }
+  },
+  {
+   "id": "491cc5",
+   "name": "土グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 12734,
+   "count": 8,
+   "winner": 1,
+   "share": 0.0208,
+   "win_share": 0.0196,
+   "min": {
+    "cost": 8030,
+    "deck_id": "1D20NG",
+    "date": "2026-12-13",
+    "rank": 5,
+    "player": "すなちよ。",
+    "friend_code": "JLJCQ"
+   }
+  },
+  {
+   "id": "63d209",
+   "name": "風グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 13648,
+   "count": 37,
+   "winner": 3,
+   "share": 0.0964,
+   "win_share": 0.0588,
+   "min": {
+    "cost": 8300,
+    "deck_id": "1D390Q",
+    "date": "2026-12-05",
+    "rank": 1,
+    "player": "なぼる",
+    "friend_code": "JOEOY"
+   }
+  },
+  {
+   "id": "e28190",
+   "name": "レヴィオンロイヤル",
+   "class": "ロイヤル",
+   "cost": 14763,
+   "count": 10,
+   "winner": 2,
+   "share": 0.026,
+   "win_share": 0.0392,
+   "min": {
+    "cost": 13730,
+    "deck_id": "2A0KGG",
+    "date": "2026-12-12",
+    "rank": 3,
+    "player": "サバタ",
+    "friend_code": "FBMPC"
+   }
+  }
+ ],
  "starters": [
   {
    "code": "EBD01",
