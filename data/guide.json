@@ -7,6 +7,24 @@
  "median_cost": 14763,
  "budget": [
   {
+   "id": "2640cd",
+   "name": "風水グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 10749,
+   "count": 15,
+   "winner": 1,
+   "share": 0.0391,
+   "win_share": 0.0196,
+   "min": {
+    "cost": 9410,
+    "deck_id": "2R2YLL",
+    "date": "2026-12-01",
+    "rank": 7,
+    "player": "優姫",
+    "friend_code": "UVWYO"
+   }
+  },
+  {
    "id": "8a96b0",
    "name": "水グラブル",
    "class": "グランブルーファンタジー",
@@ -22,24 +40,6 @@
     "rank": 6,
     "player": "カラカル",
     "friend_code": "BSCYU"
-   }
-  },
-  {
-   "id": "2640cd",
-   "name": "風水グラブル",
-   "class": "グランブルーファンタジー",
-   "cost": 11349,
-   "count": 15,
-   "winner": 1,
-   "share": 0.0391,
-   "win_share": 0.0196,
-   "min": {
-    "cost": 10010,
-    "deck_id": "2R2YLL",
-    "date": "2026-12-01",
-    "rank": 7,
-    "player": "優姫",
-    "friend_code": "UVWYO"
    }
   },
   {
@@ -82,13 +82,13 @@
    "id": "63d209",
    "name": "風グラブル",
    "class": "グランブルーファンタジー",
-   "cost": 13278,
+   "cost": 12681,
    "count": 37,
    "winner": 3,
    "share": 0.0964,
    "win_share": 0.0588,
    "min": {
-    "cost": 7880,
+    "cost": 7280,
     "deck_id": "1D390Q",
     "date": "2026-12-05",
     "rank": 1,
