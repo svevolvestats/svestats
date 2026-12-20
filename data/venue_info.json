@@ -302,7 +302,7 @@
   },
   "BOOK OFF SUPER BAZAAR 甲府貢川店": {
     "pref_code": 19,
-    "address": "甲府市富竹1-10-33　3階",
+    "address": "甲府市富竹1-10-33 コジマxビックカメラ３階",
     "lat": 35.6570691,
     "lng": 138.5454113,
     "upcoming": [],
@@ -315,7 +315,8 @@
     "_addr_src": "shop",
     "shop_info": {
       "phone": "0552217211",
-      "hours": "全日10時00分～20時00分"
+      "hours": "全日10時00分～20時00分",
+      "url": "https://www.bookoff.co.jp/shop/shop20545.html"
     }
   },
   "BOOK OFF SUPER BAZAAR 町田中央通り店(本・ホビー館)": {
@@ -473,6 +474,15 @@
       "url": "https://www.bookoff.co.jp/shop/shop20466.html"
     }
   },
+  "BOOKOFF SUPER BAZAAR 甲府貢川店": {
+    "pref_code": 19,
+    "address": "甲府市富竹1-10-33　3階",
+    "lat": 35.6570691,
+    "lng": 138.5454113,
+    "last_cs": null,
+    "upcoming": [],
+    "_last_seen": "2025-09-21"
+  },
   "BOOKOFF SUPER BAZAAR 町田中央通り店（本・ホビー館）": {
     "pref_code": 13,
     "address": "町田市原町田4-4-8　4F",
@@ -546,7 +556,8 @@
         "time": "09:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1170
+        "organizer_id": 1170,
+        "participants": 3
       },
       {
         "date": "2026-12-21",
@@ -625,6 +636,39 @@
       "hours": "［月・火・水・木・金・土・日・祝］10:00〜21:00",
       "holiday": "年中無休",
       "url": "https://www.bookoff.co.jp/shop/shop20465.html"
+    }
+  },
+  "BOOKOFF イオンタウン金沢駅西本町店": {
+    "pref_code": 17,
+    "address": "金沢市駅西本町5-2-13 イオンタウンテナント棟",
+    "lat": 36.5841286,
+    "lng": 136.6296031,
+    "last_cs": null,
+    "upcoming": [
+      {
+        "date": "2026-12-24",
+        "type": "その他",
+        "time": "07:00",
+        "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
+        "series_id": 3596,
+        "organizer_id": 103
+      },
+      {
+        "date": "2026-12-30",
+        "type": "その他",
+        "time": "03:00",
+        "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
+        "series_id": 3596,
+        "organizer_id": 103
+      }
+    ],
+    "_last_seen": "2026-12-30",
+    "organizer_id": 103,
+    "_addr_src": "shop",
+    "shop_info": {
+      "phone": "0762321511",
+      "hours": "10:00~20:00",
+      "holiday": "定休日なし"
     }
   },
   "BOOKOFF イオン橋本店": {
@@ -739,9 +783,9 @@
   },
   "BOOKOFF 岐阜オーキッドパーク店": {
     "pref_code": 21,
-    "address": "岐阜市香蘭2-23　WEST2F",
-    "lat": 35.4107267,
-    "lng": 136.7449465,
+    "address": "岐阜市2-33west2F",
+    "lat": 35.41121,
+    "lng": 136.745001,
     "upcoming": [
       {
         "date": "2026-10-03",
@@ -956,7 +1000,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1458
+        "organizer_id": 1458,
+        "participants": 4
       },
       {
         "date": "2026-12-19",
@@ -964,7 +1009,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1458
+        "organizer_id": 1458,
+        "participants": 4
       },
       {
         "date": "2026-12-26",
@@ -1096,6 +1142,15 @@
       "holiday": "なし",
       "url": "https://www.bookoff.co.jp/shop/shop20192.html"
     }
+  },
+  "BOOKOFF 那覇小禄店": {
+    "pref_code": 47,
+    "address": "那覇市赤嶺2-1-7",
+    "lat": 26.1928544,
+    "lng": 127.6613201,
+    "last_cs": null,
+    "upcoming": [],
+    "_last_seen": "2026-03-07"
   },
   "BOOKOFF名古屋平針店（トレカ・ホビー館）": {
     "pref_code": 23,
@@ -1521,7 +1576,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 26
+        "organizer_id": 26,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -1529,7 +1585,8 @@
         "time": "08:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 26
+        "organizer_id": 26,
+        "participants": 0
       },
       {
         "date": "2026-12-22",
@@ -2390,7 +2447,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1207
+        "organizer_id": 1207,
+        "participants": 3
       },
       {
         "date": "2026-12-22",
@@ -2448,18 +2506,18 @@
   "Book oFF お宝大陸和泉中央店": {
     "pref_code": 27,
     "address": "和泉市いぶき野5-6-17",
-    "lat": 34.461067,
-    "lng": 135.4595918,
+    "lat": 34.4609542,
+    "lng": 135.4595921,
     "last_cs": null,
     "upcoming": [],
     "_last_seen": "2024-10-24",
     "organizer_id": 773,
     "_addr_src": "shop",
     "shop_info": {
-      "phone": "0725566022",
+      "phone": "05018079649",
       "hours": "平日/休日・9：00～22：00",
       "holiday": "なし",
-      "url": "http://www.bookoff_with.jp"
+      "url": "https://www.bookoff-with.jp/"
     }
   },
   "BungBung住吉店": {
@@ -2710,7 +2768,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 946
+        "organizer_id": 946,
+        "participants": 0
       },
       {
         "date": "2026-12-15",
@@ -2718,7 +2777,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 946
+        "organizer_id": 946,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -2726,7 +2786,8 @@
         "time": "06:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 946
+        "organizer_id": 946,
+        "participants": 0
       },
       {
         "date": "2026-12-22",
@@ -3331,7 +3392,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1221
+        "organizer_id": 1221,
+        "participants": 0
       },
       {
         "date": "2026-12-16",
@@ -3339,7 +3401,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1221
+        "organizer_id": 1221,
+        "participants": 0
       },
       {
         "date": "2026-12-22",
@@ -3945,7 +4008,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 166
+        "organizer_id": 166,
+        "participants": 3
       },
       {
         "date": "2026-12-19",
@@ -3953,7 +4017,8 @@
         "time": "11:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 166
+        "organizer_id": 166,
+        "participants": 2
       },
       {
         "date": "2026-12-25",
@@ -4179,7 +4244,8 @@
         "time": "09:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 488
+        "organizer_id": 488,
+        "participants": 1
       },
       {
         "date": "2026-12-19",
@@ -4187,7 +4253,8 @@
         "time": "07:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 488
+        "organizer_id": 488,
+        "participants": 1
       },
       {
         "date": "2026-12-20",
@@ -4475,7 +4542,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 548
+        "organizer_id": 548,
+        "participants": 2
       },
       {
         "date": "2026-12-15",
@@ -4483,7 +4551,8 @@
         "time": "11:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 548
+        "organizer_id": 548,
+        "participants": 3
       },
       {
         "date": "2026-12-22",
@@ -4718,7 +4787,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 602
+        "organizer_id": 602,
+        "participants": 13
       },
       {
         "date": "2026-12-18",
@@ -4726,7 +4796,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 602
+        "organizer_id": 602,
+        "participants": 9
       },
       {
         "date": "2026-12-22",
@@ -5065,7 +5136,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 130
+        "organizer_id": 130,
+        "participants": 1
       },
       {
         "date": "2026-12-20",
@@ -5952,7 +6024,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 717
+        "organizer_id": 717,
+        "participants": 6
       },
       {
         "date": "2026-12-23",
@@ -6397,7 +6470,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 449
+        "organizer_id": 449,
+        "participants": 0
       },
       {
         "date": "2026-12-18",
@@ -6405,7 +6479,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 449
+        "organizer_id": 449,
+        "participants": 3
       },
       {
         "date": "2026-12-25",
@@ -6729,7 +6804,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 936
+        "organizer_id": 936,
+        "participants": 0
       },
       {
         "date": "2026-12-15",
@@ -6737,7 +6813,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 936
+        "organizer_id": 936,
+        "participants": 7
       },
       {
         "date": "2026-12-22",
@@ -7079,7 +7156,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1268
+        "organizer_id": 1268,
+        "participants": 1
       },
       {
         "date": "2026-12-16",
@@ -7087,7 +7165,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1268
+        "organizer_id": 1268,
+        "participants": 1
       },
       {
         "date": "2026-12-23",
@@ -7305,7 +7384,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 189
+        "organizer_id": 189,
+        "participants": 3
       },
       {
         "date": "2026-12-20",
@@ -7692,7 +7772,8 @@
         "time": "10:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 186
+        "organizer_id": 186,
+        "participants": 3
       },
       {
         "date": "2026-12-19",
@@ -7700,7 +7781,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 186
+        "organizer_id": 186,
+        "participants": 12
       },
       {
         "date": "2026-12-19",
@@ -7708,7 +7790,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 186
+        "organizer_id": 186,
+        "participants": 2
       },
       {
         "date": "2026-12-24",
@@ -8157,7 +8240,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 149
+        "organizer_id": 149,
+        "participants": 1
       },
       {
         "date": "2026-12-17",
@@ -8165,7 +8249,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 149
+        "organizer_id": 149,
+        "participants": 0
       },
       {
         "date": "2026-12-21",
@@ -8348,7 +8433,8 @@
           "pref_code": 27,
           "lat": 34.661696,
           "lng": 135.5050524
-        }
+        },
+        "participants": 10
       },
       {
         "date": "2027-01-04",
@@ -8758,6 +8844,69 @@
       "holiday": "年中無休"
     }
   },
+  "GIRAFULL 広島店": {
+    "pref_code": 34,
+    "address": "広島市中区紙屋町1ｰ4-7　ライラックⅡ2階",
+    "lat": 34.3937386,
+    "lng": 132.4587202,
+    "last_cs": null,
+    "upcoming": [
+      {
+        "date": "2026-12-02",
+        "type": "ショップ大会",
+        "time": "09:30",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 940,
+        "participants": 10,
+        "game_title_id": 6
+      },
+      {
+        "date": "2026-12-09",
+        "type": "ショップ大会",
+        "time": "09:30",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 940,
+        "participants": 9,
+        "game_title_id": 6
+      },
+      {
+        "date": "2026-12-16",
+        "type": "ショップ大会",
+        "time": "09:30",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 940,
+        "participants": 6,
+        "game_title_id": 6
+      },
+      {
+        "date": "2026-12-23",
+        "type": "ショップ大会",
+        "time": "09:30",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 940
+      },
+      {
+        "date": "2027-01-09",
+        "type": "CS",
+        "time": "02:00",
+        "name": "[エボルヴ]【個人戦】1月開催 Championship (2027)",
+        "series_id": 3674,
+        "organizer_id": 940
+      }
+    ],
+    "_last_seen": "2027-01-09",
+    "organizer_id": 940,
+    "_addr_src": "shop",
+    "shop_info": {
+      "phone": "0822585375",
+      "hours": "［月・火・水・木・金］12:00〜20:00 / ［土・日・祝］10:00〜20:00",
+      "holiday": "年中無休"
+    }
+  },
   "GIRAFULLオタロード店": {
     "pref_code": 27,
     "address": "大阪市浪速区日本橋3-8-16 2階",
@@ -8878,7 +9027,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1317
+        "organizer_id": 1317,
+        "participants": 8
       },
       {
         "date": "2026-12-22",
@@ -8977,7 +9127,8 @@
         "time": "08:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 553
+        "organizer_id": 553,
+        "participants": 4
       },
       {
         "date": "2027-01-06",
@@ -9249,7 +9400,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1094
+        "organizer_id": 1094,
+        "participants": 0
       },
       {
         "date": "2026-12-18",
@@ -9257,7 +9409,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1094
+        "organizer_id": 1094,
+        "participants": 0
       },
       {
         "date": "2026-12-21",
@@ -9589,7 +9742,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 183
+        "organizer_id": 183,
+        "participants": 2
       },
       {
         "date": "2026-12-17",
@@ -9597,7 +9751,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 183
+        "organizer_id": 183,
+        "participants": 2
       },
       {
         "date": "2026-12-24",
@@ -10009,7 +10164,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 789
+        "organizer_id": 789,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -10017,7 +10173,8 @@
         "time": "04:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 789
+        "organizer_id": 789,
+        "participants": 2
       },
       {
         "date": "2026-12-24",
@@ -10199,7 +10356,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1424
+        "organizer_id": 1424,
+        "participants": 1
       },
       {
         "date": "2027-01-04",
@@ -10967,7 +11125,8 @@
         "time": "05:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 88
+        "organizer_id": 88,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -10975,7 +11134,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 88
+        "organizer_id": 88,
+        "participants": 0
       },
       {
         "date": "2026-12-26",
@@ -11320,7 +11480,8 @@
         "time": "08:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1036
+        "organizer_id": 1036,
+        "participants": 1
       },
       {
         "date": "2026-12-18",
@@ -11328,7 +11489,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1036
+        "organizer_id": 1036,
+        "participants": 4
       },
       {
         "date": "2026-12-25",
@@ -11731,7 +11893,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 427
+        "organizer_id": 427,
+        "participants": 2
       },
       {
         "date": "2026-12-26",
@@ -12117,7 +12280,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 198
+        "organizer_id": 198,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -12125,7 +12289,8 @@
         "time": "08:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 198
+        "organizer_id": 198,
+        "participants": 1
       },
       {
         "date": "2026-12-24",
@@ -12430,7 +12595,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 534
+        "organizer_id": 534,
+        "participants": 2
       },
       {
         "date": "2026-12-26",
@@ -12739,7 +12905,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 848
+        "organizer_id": 848,
+        "participants": 0
       },
       {
         "date": "2026-12-18",
@@ -12747,7 +12914,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 848
+        "organizer_id": 848,
+        "participants": 0
       },
       {
         "date": "2026-12-21",
@@ -12973,7 +13141,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 910
+        "organizer_id": 910,
+        "participants": 5
       },
       {
         "date": "2026-12-23",
@@ -13226,7 +13395,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 241
+        "organizer_id": 241,
+        "participants": 14
       },
       {
         "date": "2026-12-26",
@@ -13582,7 +13752,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 689
+        "organizer_id": 689,
+        "participants": 5
       },
       {
         "date": "2026-12-23",
@@ -13915,8 +14086,8 @@
     "lat": 35.750785,
     "lng": 139.8045137,
     "last_cs": {
-      "date": "2026-11-28",
-      "participants": 18
+      "date": "2026-12-19",
+      "participants": 32
     },
     "upcoming": [
       {
@@ -13949,7 +14120,8 @@
         "time": "07:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1224
+        "organizer_id": 1224,
+        "participants": 3
       },
       {
         "date": "2026-12-17",
@@ -13957,7 +14129,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1224
+        "organizer_id": 1224,
+        "participants": 3
       },
       {
         "date": "2026-12-19",
@@ -13965,7 +14138,8 @@
         "time": "04:30",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 1224
+        "organizer_id": 1224,
+        "participants": 37
       },
       {
         "date": "2026-12-24",
@@ -14310,7 +14484,8 @@
         "time": "07:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1403
+        "organizer_id": 1403,
+        "participants": 1
       },
       {
         "date": "2026-12-15",
@@ -14318,7 +14493,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1403
+        "organizer_id": 1403,
+        "participants": 1
       },
       {
         "date": "2026-12-20",
@@ -14781,7 +14957,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1162
+        "organizer_id": 1162,
+        "participants": 1
       },
       {
         "date": "2026-12-17",
@@ -14789,7 +14966,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1162
+        "organizer_id": 1162,
+        "participants": 4
       },
       {
         "date": "2026-12-20",
@@ -15303,7 +15481,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1149
+        "organizer_id": 1149,
+        "participants": 4
       },
       {
         "date": "2026-12-20",
@@ -15467,7 +15646,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1253
+        "organizer_id": 1253,
+        "participants": 0
       },
       {
         "date": "2026-12-22",
@@ -15594,7 +15774,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1290
+        "organizer_id": 1290,
+        "participants": 1
       },
       {
         "date": "2027-01-06",
@@ -15669,9 +15850,9 @@
   },
   "TSUTAYA中標津店": {
     "pref_code": 1,
-    "address": "標津郡中標津町西６条北1-1",
-    "lat": 43.545724988377,
-    "lng": 144.96739899367,
+    "address": "標津郡中標津町西６条北1丁目胃番地",
+    "lat": 43.5481109,
+    "lng": 144.9636789,
     "upcoming": [
       {
         "date": "2026-10-10",
@@ -15687,7 +15868,7 @@
     "organizer_id": 1040,
     "_addr_src": "shop",
     "shop_info": {
-      "phone": "0153720039",
+      "phone": "0153727878",
       "hours": "年中：10時00分～22時00分\n年末年始は短縮あり"
     }
   },
@@ -15794,7 +15975,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1115
+        "organizer_id": 1115,
+        "participants": 5
       },
       {
         "date": "2026-12-26",
@@ -16454,7 +16636,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 938
+        "organizer_id": 938,
+        "participants": 1
       },
       {
         "date": "2026-12-24",
@@ -16696,7 +16879,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 815
+        "organizer_id": 815,
+        "participants": 0
       },
       {
         "date": "2026-12-29",
@@ -16838,7 +17022,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1615
+        "organizer_id": 1615,
+        "participants": 4
       },
       {
         "date": "2026-12-23",
@@ -16996,9 +17181,9 @@
   },
   "TSUTAYA姫路広峰店": {
     "pref_code": 28,
-    "address": "姫路市広峰1-1-30",
-    "lat": 34.8532793,
-    "lng": 134.7039081,
+    "address": "姫路市広峰1丁目1-30",
+    "lat": 34.85328,
+    "lng": 134.7039715,
     "last_cs": null,
     "upcoming": [],
     "_last_seen": "2026-04-14",
@@ -17507,7 +17692,8 @@
         "time": "10:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1467
+        "organizer_id": 1467,
+        "participants": 3
       },
       {
         "date": "2026-12-17",
@@ -17515,7 +17701,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1467
+        "organizer_id": 1467,
+        "participants": 4
       },
       {
         "date": "2026-12-24",
@@ -17560,7 +17747,7 @@
       {
         "date": "2027-01-14",
         "type": "その他",
-        "time": "11:00",
+        "time": "10:00",
         "name": "[エボルヴ]1月度「グランブルーファンタジー」限定構築大会(2027)",
         "series_id": 3597,
         "organizer_id": 1467
@@ -17600,7 +17787,7 @@
       {
         "date": "2027-01-28",
         "type": "その他",
-        "time": "11:00",
+        "time": "10:00",
         "name": "[エボルヴ]1月度「グランブルーファンタジー」限定構築大会(2027)",
         "series_id": 3597,
         "organizer_id": 1467
@@ -17774,7 +17961,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 756
+        "organizer_id": 756,
+        "participants": 4
       },
       {
         "date": "2026-12-18",
@@ -17782,7 +17970,8 @@
         "time": "10:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 756
+        "organizer_id": 756,
+        "participants": 7
       },
       {
         "date": "2026-12-24",
@@ -18166,7 +18355,8 @@
         "time": "08:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 837
+        "organizer_id": 837,
+        "participants": 1
       },
       {
         "date": "2026-12-16",
@@ -18174,7 +18364,8 @@
         "time": "05:00",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 837
+        "organizer_id": 837,
+        "participants": 19
       },
       {
         "date": "2026-12-18",
@@ -18182,7 +18373,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 837
+        "organizer_id": 837,
+        "participants": 1
       },
       {
         "date": "2026-12-21",
@@ -18276,8 +18468,8 @@
     "_last_seen": "2027-01-29",
     "organizer_id": 837,
     "last_cs": {
-      "date": "2026-11-25",
-      "participants": 13
+      "date": "2026-12-16",
+      "participants": 19
     },
     "_addr_src": "shop",
     "shop_info": {
@@ -18514,7 +18706,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1035
+        "organizer_id": 1035,
+        "participants": 0
       },
       {
         "date": "2027-01-02",
@@ -19089,7 +19282,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1586
+        "organizer_id": 1586,
+        "participants": 7
       },
       {
         "date": "2027-01-26",
@@ -19527,7 +19721,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1614
+        "organizer_id": 1614,
+        "participants": 0
       },
       {
         "date": "2026-12-29",
@@ -19977,7 +20172,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1069
+        "organizer_id": 1069,
+        "participants": 6
       },
       {
         "date": "2026-12-19",
@@ -19985,7 +20181,8 @@
         "time": "05:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1069
+        "organizer_id": 1069,
+        "participants": 6
       },
       {
         "date": "2026-12-25",
@@ -20230,7 +20427,10 @@
     "address": "河内長野市西之山町1-2",
     "lat": 34.4543948,
     "lng": 135.5641061,
-    "last_cs": null,
+    "last_cs": {
+      "date": "2026-12-07",
+      "participants": 9
+    },
     "upcoming": [
       {
         "date": "2026-12-17",
@@ -20348,9 +20548,9 @@
   },
   "eco book 千歳船橋店": {
     "pref_code": 13,
-    "address": "世田谷区船橋1-13-19",
-    "lat": 35.6484607,
-    "lng": 139.6230087,
+    "address": "世田谷区船橋1-13-19　千歳ハイツ１階",
+    "lat": 35.6484856,
+    "lng": 139.6230713,
     "upcoming": [
       {
         "date": "2026-10-03",
@@ -20583,6 +20783,185 @@
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
         "organizer_id": 348
+      },
+      {
+        "date": "2026-12-26",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 348
+      },
+      {
+        "date": "2026-12-27",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
+        "series_id": 3574,
+        "organizer_id": 348
+      },
+      {
+        "date": "2027-01-02",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 348
+      },
+      {
+        "date": "2027-01-03",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 348
+      },
+      {
+        "date": "2027-01-04",
+        "type": "その他",
+        "time": "09:00",
+        "name": "[エボルヴ]1月度「グランブルーファンタジー」限定構築大会(2027)",
+        "series_id": 3597,
+        "organizer_id": 348
+      },
+      {
+        "date": "2027-01-09",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 348
+      },
+      {
+        "date": "2027-01-11",
+        "type": "クロスオーバーショップ大会",
+        "time": "07:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 348
+      },
+      {
+        "date": "2027-01-13",
+        "type": "その他",
+        "time": "09:00",
+        "name": "[エボルヴ]1月度「グランブルーファンタジー」限定構築大会(2027)",
+        "series_id": 3597,
+        "organizer_id": 348
+      },
+      {
+        "date": "2027-01-16",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 348
+      },
+      {
+        "date": "2027-01-17",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 348
+      },
+      {
+        "date": "2027-01-23",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 348
+      },
+      {
+        "date": "2027-01-24",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 348
+      },
+      {
+        "date": "2027-01-30",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 348
+      },
+      {
+        "date": "2027-01-31",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 348
+      }
+    ],
+    "_last_seen": "2027-01-31",
+    "organizer_id": 348,
+    "_addr_src": "shop",
+    "shop_info": {
+      "phone": "0357999171",
+      "hours": "平日・休日：11：00～24：00",
+      "holiday": "なし"
+    }
+  },
+  "ecoBOOK千歳船橋店": {
+    "pref_code": 13,
+    "address": "世田谷区船橋1-13-19　千歳ハイツ１階",
+    "lat": 35.6484856,
+    "lng": 139.6230713,
+    "last_cs": null,
+    "upcoming": [
+      {
+        "date": "2026-12-05",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 348,
+        "participants": 5,
+        "game_title_id": 6
+      },
+      {
+        "date": "2026-12-06",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
+        "series_id": 3574,
+        "organizer_id": 348,
+        "participants": 2,
+        "game_title_id": 6
+      },
+      {
+        "date": "2026-12-12",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 348,
+        "participants": 3,
+        "game_title_id": 6
+      },
+      {
+        "date": "2026-12-13",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
+        "series_id": 3574,
+        "organizer_id": 348,
+        "participants": 0,
+        "game_title_id": 6
+      },
+      {
+        "date": "2026-12-19",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 348,
+        "participants": 4,
+        "game_title_id": 6
       },
       {
         "date": "2026-12-26",
@@ -20952,7 +21331,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1573
+        "organizer_id": 1573,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -20960,7 +21340,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1573
+        "organizer_id": 1573,
+        "participants": 2
       },
       {
         "date": "2026-12-23",
@@ -21138,7 +21519,8 @@
         "time": "09:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1417
+        "organizer_id": 1417,
+        "participants": 2
       },
       {
         "date": "2026-12-26",
@@ -21499,7 +21881,7 @@
   },
   "いえろーきゃっと姫路駅前店": {
     "pref_code": 28,
-    "address": "姫路市呉服町33　WOFビル3F",
+    "address": "姫路市呉服町33 WOFビル３F",
     "lat": 34.8308986,
     "lng": 134.6923837,
     "last_cs": null,
@@ -21509,8 +21891,7 @@
     "_addr_src": "shop",
     "shop_info": {
       "phone": "08062026205",
-      "hours": "月曜日～火曜日　13時～21時\n金曜日13時～23時\n土曜日11時～23時\n日曜日11時～21時",
-      "url": "https://twitter.com/cardshop_start"
+      "hours": "月曜日～火曜日　13時～21時\n金曜日13時～23時\n土曜日11時～23時\n日曜日11時～21時"
     }
   },
   "うさぎやTSUTAYA宇都宮東簗瀬店": {
@@ -21707,7 +22088,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 264
+        "organizer_id": 264,
+        "participants": 6
       },
       {
         "date": "2026-12-26",
@@ -21954,7 +22336,8 @@
         "time": "03:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 127
+        "organizer_id": 127,
+        "participants": 6
       },
       {
         "date": "2026-12-19",
@@ -21962,7 +22345,8 @@
         "time": "07:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 127
+        "organizer_id": 127,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -22197,7 +22581,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 19
+        "organizer_id": 19,
+        "participants": 3
       },
       {
         "date": "2026-12-25",
@@ -22516,7 +22901,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 674
+        "organizer_id": 674,
+        "participants": 2
       },
       {
         "date": "2026-12-25",
@@ -23003,7 +23389,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 338
+        "organizer_id": 338,
+        "participants": 2
       },
       {
         "date": "2026-12-19",
@@ -23011,7 +23398,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 338
+        "organizer_id": 338,
+        "participants": 2
       },
       {
         "date": "2026-12-26",
@@ -23450,7 +23838,8 @@
           "lat": 43.019073,
           "lng": 141.360245,
           "geocoded": true
-        }
+        },
+        "participants": 2
       },
       {
         "date": "2026-12-20",
@@ -24227,7 +24616,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 107
+        "organizer_id": 107,
+        "participants": 9
       },
       {
         "date": "2026-12-26",
@@ -24362,7 +24752,8 @@
         "time": "05:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 766
+        "organizer_id": 766,
+        "participants": 1
       },
       {
         "date": "2026-12-26",
@@ -24493,7 +24884,8 @@
         "time": "05:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 140
+        "organizer_id": 140,
+        "participants": 1
       },
       {
         "date": "2026-12-26",
@@ -24960,7 +25352,8 @@
         "time": "05:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 216
+        "organizer_id": 216,
+        "participants": 9
       },
       {
         "date": "2026-12-19",
@@ -24968,7 +25361,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 216
+        "organizer_id": 216,
+        "participants": 8
       },
       {
         "date": "2026-12-26",
@@ -25321,7 +25715,8 @@
         "time": "07:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1355
+        "organizer_id": 1355,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -25329,7 +25724,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1355
+        "organizer_id": 1355,
+        "participants": 0
       },
       {
         "date": "2026-12-24",
@@ -25831,7 +26227,8 @@
         "time": "08:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 159
+        "organizer_id": 159,
+        "participants": 6
       },
       {
         "date": "2026-12-19",
@@ -25839,7 +26236,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 159
+        "organizer_id": 159,
+        "participants": 3
       },
       {
         "date": "2026-12-26",
@@ -26027,7 +26425,8 @@
         "time": "02:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 32
+        "organizer_id": 32,
+        "participants": 2
       },
       {
         "date": "2026-12-20",
@@ -26298,7 +26697,8 @@
         "time": "04:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 299
+        "organizer_id": 299,
+        "participants": 7
       },
       {
         "date": "2026-12-19",
@@ -26306,7 +26706,8 @@
         "time": "06:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 299
+        "organizer_id": 299,
+        "participants": 7
       },
       {
         "date": "2026-12-20",
@@ -26676,7 +27077,8 @@
         "time": "05:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1269
+        "organizer_id": 1269,
+        "participants": 2
       },
       {
         "date": "2026-12-19",
@@ -26684,7 +27086,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1269
+        "organizer_id": 1269,
+        "participants": 3
       },
       {
         "date": "2026-12-20",
@@ -27021,7 +27424,8 @@
         "time": "04:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 80
+        "organizer_id": 80,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -27350,7 +27754,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1284
+        "organizer_id": 1284,
+        "participants": 5
       },
       {
         "date": "2026-12-18",
@@ -27358,7 +27763,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1284
+        "organizer_id": 1284,
+        "participants": 4
       },
       {
         "date": "2026-12-25",
@@ -27723,7 +28129,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 685
+        "organizer_id": 685,
+        "participants": 4
       },
       {
         "date": "2026-12-14",
@@ -27731,7 +28138,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 685
+        "organizer_id": 685,
+        "participants": 4
       },
       {
         "date": "2026-12-21",
@@ -28093,7 +28501,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 493
+        "organizer_id": 493,
+        "participants": 1
       },
       {
         "date": "2026-12-16",
@@ -28101,7 +28510,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 493
+        "organizer_id": 493,
+        "participants": 1
       },
       {
         "date": "2026-12-20",
@@ -28331,7 +28741,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 134
+        "organizer_id": 134,
+        "participants": 6
       },
       {
         "date": "2026-12-22",
@@ -28554,7 +28965,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 395
+        "organizer_id": 395,
+        "participants": 6
       },
       {
         "date": "2026-12-26",
@@ -28807,7 +29219,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 290
+        "organizer_id": 290,
+        "participants": 4
       },
       {
         "date": "2026-12-17",
@@ -28815,7 +29228,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 290
+        "organizer_id": 290,
+        "participants": 2
       },
       {
         "date": "2026-12-23",
@@ -29213,7 +29627,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 63
+        "organizer_id": 63,
+        "participants": 7
       },
       {
         "date": "2026-12-24",
@@ -29368,7 +29783,8 @@
         "time": "07:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 50
+        "organizer_id": 50,
+        "participants": 2
       },
       {
         "date": "2026-12-26",
@@ -29590,7 +30006,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 44
+        "organizer_id": 44,
+        "participants": 2
       },
       {
         "date": "2026-12-23",
@@ -29977,7 +30394,8 @@
         "time": "05:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 138
+        "organizer_id": 138,
+        "participants": 3
       },
       {
         "date": "2026-12-26",
@@ -30108,7 +30526,8 @@
         "time": "09:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 188
+        "organizer_id": 188,
+        "participants": 1
       },
       {
         "date": "2027-01-06",
@@ -30248,7 +30667,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 151
+        "organizer_id": 151,
+        "participants": 8
       },
       {
         "date": "2026-12-28",
@@ -30503,7 +30923,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 146
+        "organizer_id": 146,
+        "participants": 1
       },
       {
         "date": "2026-12-17",
@@ -30511,7 +30932,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 146
+        "organizer_id": 146,
+        "participants": 3
       },
       {
         "date": "2026-12-24",
@@ -30750,7 +31172,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 71
+        "organizer_id": 71,
+        "participants": 0
       },
       {
         "date": "2026-12-21",
@@ -31127,7 +31550,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 831
+        "organizer_id": 831,
+        "participants": 8
       },
       {
         "date": "2026-12-21",
@@ -31303,7 +31727,7 @@
   },
   "イノセント下関店": {
     "pref_code": 35,
-    "address": "下関市上条町1-1 上条改良ビル１F",
+    "address": "下関市上条町1-1",
     "lat": 33.9563675,
     "lng": 130.9234574,
     "upcoming": [
@@ -31520,7 +31944,8 @@
         "time": "08:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 185
+        "organizer_id": 185,
+        "participants": 2
       },
       {
         "date": "2026-12-19",
@@ -31528,7 +31953,8 @@
         "time": "04:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 185
+        "organizer_id": 185,
+        "participants": 2
       },
       {
         "date": "2026-12-22",
@@ -31852,7 +32278,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 276
+        "organizer_id": 276,
+        "participants": 1
       },
       {
         "date": "2026-12-20",
@@ -31968,7 +32395,8 @@
         "time": "04:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 324
+        "organizer_id": 324,
+        "participants": 2
       },
       {
         "date": "2026-12-26",
@@ -32131,7 +32559,8 @@
         "time": "09:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1076
+        "organizer_id": 1076,
+        "participants": 2
       },
       {
         "date": "2026-12-26",
@@ -32621,7 +33050,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 595
+        "organizer_id": 595,
+        "participants": 5
       },
       {
         "date": "2026-12-22",
@@ -32903,7 +33333,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1016
+        "organizer_id": 1016,
+        "participants": 1
       },
       {
         "date": "2026-12-16",
@@ -32911,7 +33342,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1016
+        "organizer_id": 1016,
+        "participants": 2
       },
       {
         "date": "2026-12-23",
@@ -33683,7 +34115,8 @@
         "time": "02:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1282
+        "organizer_id": 1282,
+        "participants": 1
       },
       {
         "date": "2026-12-20",
@@ -34043,7 +34476,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1133
+        "organizer_id": 1133,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -34051,7 +34485,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1133
+        "organizer_id": 1133,
+        "participants": 0
       },
       {
         "date": "2026-12-22",
@@ -34368,7 +34803,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 378
+        "organizer_id": 378,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -34376,7 +34812,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 378
+        "organizer_id": 378,
+        "participants": 0
       },
       {
         "date": "2026-12-22",
@@ -34728,7 +35165,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 28
+        "organizer_id": 28,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -34736,7 +35174,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 28
+        "organizer_id": 28,
+        "participants": 0
       },
       {
         "date": "2026-12-26",
@@ -34955,7 +35394,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 174
+        "organizer_id": 174,
+        "participants": 0
       },
       {
         "date": "2026-12-25",
@@ -35250,7 +35690,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 141
+        "organizer_id": 141,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -35577,7 +36018,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 160
+        "organizer_id": 160,
+        "participants": 4
       },
       {
         "date": "2026-12-19",
@@ -35585,7 +36027,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 160
+        "organizer_id": 160,
+        "participants": 4
       },
       {
         "date": "2026-12-23",
@@ -35748,9 +36191,9 @@
   },
   "カードキングダム福岡藤崎店": {
     "pref_code": 40,
-    "address": "福岡市早良区高取2-2-14　藤崎駅前ビル１Ｆ",
-    "lat": 33.5816038,
-    "lng": 130.3502011,
+    "address": "福岡市早良区高取2丁目2番14号藤崎駅前ビル1F",
+    "lat": 33.5816053,
+    "lng": 130.350208,
     "last_cs": null,
     "upcoming": [],
     "_last_seen": "2024-05-26",
@@ -36100,7 +36543,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1008
+        "organizer_id": 1008,
+        "participants": 2
       },
       {
         "date": "2026-12-25",
@@ -36488,7 +36932,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 714
+        "organizer_id": 714,
+        "participants": 0
       },
       {
         "date": "2026-12-23",
@@ -36724,7 +37169,7 @@
     "lat": 35.7005483,
     "lng": 139.4123049,
     "last_cs": {
-      "date": "2026-11-07",
+      "date": "2026-12-19",
       "participants": 17
     },
     "upcoming": [
@@ -36824,7 +37269,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1652
+        "organizer_id": 1652,
+        "participants": 1
       },
       {
         "date": "2026-12-19",
@@ -36832,7 +37278,8 @@
         "time": "02:30",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 1652
+        "organizer_id": 1652,
+        "participants": 21
       },
       {
         "date": "2026-12-25",
@@ -37340,7 +37787,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 486
+        "organizer_id": 486,
+        "participants": 0
       },
       {
         "date": "2026-12-25",
@@ -37636,7 +38084,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 692
+        "organizer_id": 692,
+        "participants": 2
       },
       {
         "date": "2026-12-18",
@@ -37644,7 +38093,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 692
+        "organizer_id": 692,
+        "participants": 1
       },
       {
         "date": "2026-12-25",
@@ -37964,7 +38414,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 845
+        "organizer_id": 845,
+        "participants": 5
       },
       {
         "date": "2026-12-26",
@@ -38767,7 +39218,8 @@
         "time": "03:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 309
+        "organizer_id": 309,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -38775,7 +39227,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 309
+        "organizer_id": 309,
+        "participants": 1
       },
       {
         "date": "2026-12-26",
@@ -39118,7 +39571,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 191
+        "organizer_id": 191,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -39126,7 +39580,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 191
+        "organizer_id": 191,
+        "participants": 0
       },
       {
         "date": "2026-12-23",
@@ -39462,7 +39917,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 906
+        "organizer_id": 906,
+        "participants": 0
       },
       {
         "date": "2026-12-15",
@@ -39470,7 +39926,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 906
+        "organizer_id": 906,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -39874,7 +40331,8 @@
         "time": "07:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 545
+        "organizer_id": 545,
+        "participants": 0
       },
       {
         "date": "2026-12-18",
@@ -39882,7 +40340,8 @@
         "time": "07:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 545
+        "organizer_id": 545,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -39890,7 +40349,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 545
+        "organizer_id": 545,
+        "participants": 0
       },
       {
         "date": "2026-12-21",
@@ -40233,7 +40693,8 @@
         "time": "04:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1043
+        "organizer_id": 1043,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -40241,7 +40702,8 @@
         "time": "03:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1043
+        "organizer_id": 1043,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -40574,7 +41036,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 594
+        "organizer_id": 594,
+        "participants": 2
       },
       {
         "date": "2026-12-19",
@@ -40582,7 +41045,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 594
+        "organizer_id": 594,
+        "participants": 3
       },
       {
         "date": "2027-01-08",
@@ -40810,7 +41274,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 431
+        "organizer_id": 431,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -41175,7 +41640,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 218
+        "organizer_id": 218,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -41379,7 +41845,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 376
+        "organizer_id": 376,
+        "participants": 1
       },
       {
         "date": "2026-12-23",
@@ -41568,7 +42035,8 @@
         "time": "08:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 934
+        "organizer_id": 934,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -41576,7 +42044,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 934
+        "organizer_id": 934,
+        "participants": 7
       },
       {
         "date": "2026-12-24",
@@ -41772,7 +42241,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 511
+        "organizer_id": 511,
+        "participants": 1
       },
       {
         "date": "2026-12-20",
@@ -42082,7 +42552,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1138
+        "organizer_id": 1138,
+        "participants": 2
       },
       {
         "date": "2026-12-17",
@@ -42090,7 +42561,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1138
+        "organizer_id": 1138,
+        "participants": 3
       },
       {
         "date": "2026-12-23",
@@ -42415,7 +42887,8 @@
         "time": "08:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1058
+        "organizer_id": 1058,
+        "participants": 0
       },
       {
         "date": "2026-12-14",
@@ -42423,7 +42896,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1058
+        "organizer_id": 1058,
+        "participants": 3
       },
       {
         "date": "2026-12-14",
@@ -42431,7 +42905,8 @@
         "time": "06:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1058
+        "organizer_id": 1058,
+        "participants": 1
       },
       {
         "date": "2026-12-21",
@@ -42750,7 +43225,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 178
+        "organizer_id": 178,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -43046,7 +43522,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 18
+        "organizer_id": 18,
+        "participants": 0
       },
       {
         "date": "2026-12-16",
@@ -43054,7 +43531,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 18
+        "organizer_id": 18,
+        "participants": 0
       },
       {
         "date": "2026-12-23",
@@ -43352,7 +43830,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1095
+        "organizer_id": 1095,
+        "participants": 2
       },
       {
         "date": "2026-12-18",
@@ -43360,7 +43839,8 @@
         "time": "07:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1095
+        "organizer_id": 1095,
+        "participants": 2
       },
       {
         "date": "2026-12-20",
@@ -43696,7 +44176,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 366
+        "organizer_id": 366,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -44048,7 +44529,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 559
+        "organizer_id": 559,
+        "participants": 1
       },
       {
         "date": "2026-12-19",
@@ -44056,7 +44538,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 559
+        "organizer_id": 559,
+        "participants": 0
       },
       {
         "date": "2026-12-21",
@@ -44290,7 +44773,8 @@
         "time": "05:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1007
+        "organizer_id": 1007,
+        "participants": 10
       },
       {
         "date": "2027-01-09",
@@ -44594,7 +45078,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 525
+        "organizer_id": 525,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -44602,7 +45087,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 525
+        "organizer_id": 525,
+        "participants": 0
       },
       {
         "date": "2026-12-24",
@@ -45002,7 +45488,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 917
+        "organizer_id": 917,
+        "participants": 0
       },
       {
         "date": "2026-12-25",
@@ -45091,7 +45578,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 323
+        "organizer_id": 323,
+        "participants": 3
       },
       {
         "date": "2026-12-19",
@@ -45099,7 +45587,8 @@
         "time": "02:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 323
+        "organizer_id": 323,
+        "participants": 1
       },
       {
         "date": "2026-12-26",
@@ -45316,7 +45805,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 483
+        "organizer_id": 483,
+        "participants": 0
       },
       {
         "date": "2026-12-18",
@@ -45324,7 +45814,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 483
+        "organizer_id": 483,
+        "participants": 3
       },
       {
         "date": "2026-12-24",
@@ -45615,7 +46106,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 797
+        "organizer_id": 797,
+        "participants": 3
       },
       {
         "date": "2026-12-19",
@@ -45623,7 +46115,8 @@
         "time": "10:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 797
+        "organizer_id": 797,
+        "participants": 2
       },
       {
         "date": "2026-12-26",
@@ -45897,7 +46390,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1084
+        "organizer_id": 1084,
+        "participants": 0
       },
       {
         "date": "2026-12-25",
@@ -46175,7 +46669,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 536
+        "organizer_id": 536,
+        "participants": 0
       },
       {
         "date": "2026-12-21",
@@ -46464,7 +46959,8 @@
         "time": "05:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 592
+        "organizer_id": 592,
+        "participants": 4
       },
       {
         "date": "2026-12-19",
@@ -46472,7 +46968,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 592
+        "organizer_id": 592,
+        "participants": 3
       },
       {
         "date": "2026-12-19",
@@ -46480,7 +46977,8 @@
         "time": "09:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 592
+        "organizer_id": 592,
+        "participants": 1
       },
       {
         "date": "2026-12-19",
@@ -46488,7 +46986,8 @@
         "time": "02:00",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 592
+        "organizer_id": 592,
+        "participants": 14
       },
       {
         "date": "2026-12-26",
@@ -46597,8 +47096,8 @@
     ],
     "_last_seen": "2027-01-30",
     "last_cs": {
-      "date": "2026-11-01",
-      "participants": 19
+      "date": "2026-12-19",
+      "participants": 14
     },
     "organizer_id": 592,
     "_addr_src": "shop",
@@ -46924,7 +47423,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1011
+        "organizer_id": 1011,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -47100,7 +47600,8 @@
         "time": "07:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 804
+        "organizer_id": 804,
+        "participants": 16
       },
       {
         "date": "2026-12-26",
@@ -47288,7 +47789,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 462
+        "organizer_id": 462,
+        "participants": 1
       },
       {
         "date": "2026-12-20",
@@ -47500,7 +48002,8 @@
         "time": "05:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 668
+        "organizer_id": 668,
+        "participants": 2
       },
       {
         "date": "2026-12-26",
@@ -47937,7 +48440,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1195
+        "organizer_id": 1195,
+        "participants": 0
       },
       {
         "date": "2026-12-18",
@@ -47945,7 +48449,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1195
+        "organizer_id": 1195,
+        "participants": 0
       },
       {
         "date": "2026-12-25",
@@ -48329,6 +48834,221 @@
       "url": "http://www.cardbox.sc/shop/4273/"
     }
   },
+  "カードボックス 野々市店": {
+    "pref_code": 17,
+    "address": "野々市市上林4-666",
+    "lat": 36.503844,
+    "lng": 136.6059055,
+    "last_cs": null,
+    "upcoming": [
+      {
+        "date": "2026-12-24",
+        "type": "クロスオーバーショップ大会",
+        "time": "09:00",
+        "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
+        "series_id": 3574,
+        "organizer_id": 905
+      },
+      {
+        "date": "2026-12-24",
+        "type": "その他",
+        "time": "10:00",
+        "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
+        "series_id": 3596,
+        "organizer_id": 905
+      },
+      {
+        "date": "2026-12-24",
+        "type": "ショップ大会",
+        "time": "11:00",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 905
+      },
+      {
+        "date": "2026-12-28",
+        "type": "クロスオーバーショップ大会",
+        "time": "09:00",
+        "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
+        "series_id": 3574,
+        "organizer_id": 905
+      },
+      {
+        "date": "2026-12-28",
+        "type": "その他",
+        "time": "10:00",
+        "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
+        "series_id": 3596,
+        "organizer_id": 905
+      },
+      {
+        "date": "2026-12-28",
+        "type": "ショップ大会",
+        "time": "11:00",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 905
+      },
+      {
+        "date": "2027-01-04",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 905,
+        "place": {
+          "address": "野々市市市 上林4-666",
+          "pref_code": 17,
+          "lat": 36.519657,
+          "lng": 136.609741,
+          "geocoded": true
+        }
+      },
+      {
+        "date": "2027-01-04",
+        "type": "ショップ大会",
+        "time": "11:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 905,
+        "place": {
+          "address": "野々市市市 上林4-666",
+          "pref_code": 17,
+          "lat": 36.519657,
+          "lng": 136.609741,
+          "geocoded": true
+        }
+      },
+      {
+        "date": "2027-01-11",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 905,
+        "place": {
+          "address": "野々市市市 上林4-666",
+          "pref_code": 17,
+          "lat": 36.519657,
+          "lng": 136.609741,
+          "geocoded": true
+        }
+      },
+      {
+        "date": "2027-01-11",
+        "type": "ショップ大会",
+        "time": "11:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 905,
+        "place": {
+          "address": "野々市市市 上林4-666",
+          "pref_code": 17,
+          "lat": 36.519657,
+          "lng": 136.609741,
+          "geocoded": true
+        }
+      },
+      {
+        "date": "2027-01-14",
+        "type": "その他",
+        "time": "11:00",
+        "name": "[エボルヴ]1月度「グランブルーファンタジー」限定構築大会(2027)",
+        "series_id": 3597,
+        "organizer_id": 905,
+        "place": {
+          "address": "野々市市市 上林4-666",
+          "pref_code": 17,
+          "lat": 36.519657,
+          "lng": 136.609741,
+          "geocoded": true
+        }
+      },
+      {
+        "date": "2027-01-18",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 905,
+        "place": {
+          "address": "野々市市市 上林4-666",
+          "pref_code": 17,
+          "lat": 36.519657,
+          "lng": 136.609741,
+          "geocoded": true
+        }
+      },
+      {
+        "date": "2027-01-18",
+        "type": "ショップ大会",
+        "time": "11:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 905,
+        "place": {
+          "address": "野々市市市 上林4-666",
+          "pref_code": 17,
+          "lat": 36.519657,
+          "lng": 136.609741,
+          "geocoded": true
+        }
+      },
+      {
+        "date": "2027-01-21",
+        "type": "その他",
+        "time": "11:00",
+        "name": "[エボルヴ]1月度「グランブルーファンタジー」限定構築大会(2027)",
+        "series_id": 3597,
+        "organizer_id": 905,
+        "place": {
+          "address": "野々市市市 上林4-666",
+          "pref_code": 17,
+          "lat": 36.519657,
+          "lng": 136.609741,
+          "geocoded": true
+        }
+      },
+      {
+        "date": "2027-01-25",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 905,
+        "place": {
+          "address": "野々市市市 上林4-666",
+          "pref_code": 17,
+          "lat": 36.519657,
+          "lng": 136.609741,
+          "geocoded": true
+        }
+      },
+      {
+        "date": "2027-01-25",
+        "type": "ショップ大会",
+        "time": "11:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 905,
+        "place": {
+          "address": "野々市市市 上林4-666",
+          "pref_code": 17,
+          "lat": 36.519657,
+          "lng": 136.609741,
+          "geocoded": true
+        }
+      }
+    ],
+    "_last_seen": "2027-01-25",
+    "organizer_id": 905,
+    "_addr_src": "shop",
+    "shop_info": {
+      "phone": "0762468708",
+      "hours": "［月・火・水・木・金・土・日・祝］10:00〜23:00",
+      "holiday": "年中無休"
+    }
+  },
   "カードボックス　アリオン浜乃木店": {
     "pref_code": 32,
     "address": "松江市浜乃木6-1-31",
@@ -48423,7 +49143,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 731
+        "organizer_id": 731,
+        "participants": 8
       },
       {
         "date": "2026-12-26",
@@ -48677,9 +49398,17 @@
         "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
         "series_id": 3677,
         "organizer_id": 1141
+      },
+      {
+        "date": "2027-01-31",
+        "type": "CS",
+        "time": "04:00",
+        "name": "[エボルヴ]【個人戦】1月開催 Championship (2027)",
+        "series_id": 3674,
+        "organizer_id": 1141
       }
     ],
-    "_last_seen": "2027-01-26",
+    "_last_seen": "2027-01-31",
     "organizer_id": 1141,
     "_addr_src": "shop",
     "shop_info": {
@@ -49028,7 +49757,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 849
+        "organizer_id": 849,
+        "participants": 4
       },
       {
         "date": "2026-12-24",
@@ -49215,7 +49945,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 492
+        "organizer_id": 492,
+        "participants": 2
       },
       {
         "date": "2026-12-24",
@@ -49372,7 +50103,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1564
+        "organizer_id": 1564,
+        "participants": 2
       },
       {
         "date": "2026-12-22",
@@ -49713,7 +50445,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1280
+        "organizer_id": 1280,
+        "participants": 7
       },
       {
         "date": "2026-12-26",
@@ -49982,7 +50715,8 @@
         "time": "09:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1380
+        "organizer_id": 1380,
+        "participants": 0
       },
       {
         "date": "2026-12-18",
@@ -49990,7 +50724,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1380
+        "organizer_id": 1380,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -50358,7 +51093,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 333
+        "organizer_id": 333,
+        "participants": 14
       },
       {
         "date": "2026-12-20",
@@ -50615,7 +51351,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 277
+        "organizer_id": 277,
+        "participants": 3
       },
       {
         "date": "2026-12-22",
@@ -51060,7 +51797,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 177
+        "organizer_id": 177,
+        "participants": 0
       },
       {
         "date": "2027-01-09",
@@ -51374,7 +52112,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 386
+        "organizer_id": 386,
+        "participants": 2
       },
       {
         "date": "2026-12-19",
@@ -51382,7 +52121,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 386
+        "organizer_id": 386,
+        "participants": 3
       },
       {
         "date": "2026-12-25",
@@ -51647,7 +52387,8 @@
         "time": "07:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 812
+        "organizer_id": 812,
+        "participants": 3
       },
       {
         "date": "2026-12-28",
@@ -51829,7 +52570,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 644
+        "organizer_id": 644,
+        "participants": 0
       },
       {
         "date": "2026-12-22",
@@ -52199,7 +52941,8 @@
         "time": "09:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 588
+        "organizer_id": 588,
+        "participants": 0
       },
       {
         "date": "2026-12-21",
@@ -52382,7 +53125,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1135
+        "organizer_id": 1135,
+        "participants": 0
       }
     ],
     "_last_seen": "2026-12-16",
@@ -52489,7 +53233,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 623
+        "organizer_id": 623,
+        "participants": 2
       },
       {
         "date": "2027-01-15",
@@ -52726,7 +53471,8 @@
         "time": "08:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1068
+        "organizer_id": 1068,
+        "participants": 7
       },
       {
         "date": "2026-12-24",
@@ -52892,7 +53638,8 @@
         "time": "09:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 117
+        "organizer_id": 117,
+        "participants": 2
       },
       {
         "date": "2026-12-21",
@@ -53179,7 +53926,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 115
+        "organizer_id": 115,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -53187,7 +53935,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 115
+        "organizer_id": 115,
+        "participants": 7
       },
       {
         "date": "2026-12-25",
@@ -53538,7 +54287,8 @@
         "time": "02:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 23
+        "organizer_id": 23,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -53989,7 +54739,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 204
+        "organizer_id": 204,
+        "participants": 1
       },
       {
         "date": "2026-12-19",
@@ -53997,7 +54748,8 @@
         "time": "03:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 204
+        "organizer_id": 204,
+        "participants": 11
       },
       {
         "date": "2026-12-21",
@@ -54334,7 +55086,8 @@
         "time": "07:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1231
+        "organizer_id": 1231,
+        "participants": 2
       },
       {
         "date": "2026-12-20",
@@ -54589,7 +55342,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 255
+        "organizer_id": 255,
+        "participants": 6
       },
       {
         "date": "2026-12-30",
@@ -54951,7 +55705,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 315
+        "organizer_id": 315,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -54959,7 +55714,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 315
+        "organizer_id": 315,
+        "participants": 0
       },
       {
         "date": "2026-12-26",
@@ -55269,9 +56025,9 @@
   },
   "ゲームショップ　フリーダム": {
     "pref_code": 24,
-    "address": "鈴鹿市庄野共進3-5-53　羽山ビル1階",
-    "lat": 34.8771704,
-    "lng": 136.533063,
+    "address": "鈴鹿市庄野共進3丁目5番53号 羽山ビル1階",
+    "lat": 34.8771703,
+    "lng": 136.5330608,
     "upcoming": [
       {
         "date": "2026-10-05",
@@ -55724,7 +56480,8 @@
         "time": "10:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 100
+        "organizer_id": 100,
+        "participants": 4
       },
       {
         "date": "2026-12-18",
@@ -55732,7 +56489,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 100
+        "organizer_id": 100,
+        "participants": 5
       },
       {
         "date": "2026-12-20",
@@ -55846,6 +56604,175 @@
       "phone": "0538847235",
       "hours": "［月・水・木・金・土・日・祝］13:00〜25:00",
       "holiday": "火"
+    }
+  },
+  "ゲームショップフリーダム": {
+    "pref_code": 24,
+    "address": "鈴鹿市庄野共進3丁目5番53号 羽山ビル1階",
+    "lat": 34.8771703,
+    "lng": 136.5330608,
+    "last_cs": null,
+    "upcoming": [
+      {
+        "date": "2026-12-07",
+        "type": "クロスオーバーショップ大会",
+        "time": "08:00",
+        "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
+        "series_id": 3574,
+        "organizer_id": 485,
+        "participants": 2,
+        "game_title_id": 6
+      },
+      {
+        "date": "2026-12-10",
+        "type": "ショップ大会",
+        "time": "09:00",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 485,
+        "participants": 2,
+        "game_title_id": 6
+      },
+      {
+        "date": "2026-12-14",
+        "type": "クロスオーバーショップ大会",
+        "time": "08:00",
+        "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
+        "series_id": 3574,
+        "organizer_id": 485,
+        "participants": 2,
+        "game_title_id": 6
+      },
+      {
+        "date": "2026-12-17",
+        "type": "ショップ大会",
+        "time": "09:00",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 485,
+        "participants": 2,
+        "game_title_id": 6
+      },
+      {
+        "date": "2026-12-21",
+        "type": "クロスオーバーショップ大会",
+        "time": "08:00",
+        "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
+        "series_id": 3574,
+        "organizer_id": 485
+      },
+      {
+        "date": "2026-12-24",
+        "type": "ショップ大会",
+        "time": "09:00",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 485
+      },
+      {
+        "date": "2026-12-28",
+        "type": "クロスオーバーショップ大会",
+        "time": "08:00",
+        "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
+        "series_id": 3574,
+        "organizer_id": 485
+      },
+      {
+        "date": "2026-12-31",
+        "type": "ショップ大会",
+        "time": "09:00",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 485
+      },
+      {
+        "date": "2027-01-04",
+        "type": "クロスオーバーショップ大会",
+        "time": "07:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 485
+      },
+      {
+        "date": "2027-01-07",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 485
+      },
+      {
+        "date": "2027-01-08",
+        "type": "その他",
+        "time": "07:00",
+        "name": "[エボルヴ]1月度「グランブルーファンタジー」限定構築大会(2027)",
+        "series_id": 3597,
+        "organizer_id": 485
+      },
+      {
+        "date": "2027-01-11",
+        "type": "クロスオーバーショップ大会",
+        "time": "07:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 485
+      },
+      {
+        "date": "2027-01-14",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 485
+      },
+      {
+        "date": "2027-01-15",
+        "type": "その他",
+        "time": "07:00",
+        "name": "[エボルヴ]1月度「グランブルーファンタジー」限定構築大会(2027)",
+        "series_id": 3597,
+        "organizer_id": 485
+      },
+      {
+        "date": "2027-01-18",
+        "type": "クロスオーバーショップ大会",
+        "time": "07:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 485
+      },
+      {
+        "date": "2027-01-21",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 485
+      },
+      {
+        "date": "2027-01-25",
+        "type": "クロスオーバーショップ大会",
+        "time": "07:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 485
+      },
+      {
+        "date": "2027-01-28",
+        "type": "ショップ大会",
+        "time": "08:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 485
+      }
+    ],
+    "_last_seen": "2027-01-28",
+    "organizer_id": 485,
+    "_addr_src": "shop",
+    "shop_info": {
+      "phone": "0593734018",
+      "hours": "平日・休日：13：00～21：00",
+      "holiday": "火曜日"
     }
   },
   "ゲームショップブリックス": {
@@ -56085,7 +57012,8 @@
         "time": "10:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 442
+        "organizer_id": 442,
+        "participants": 1
       },
       {
         "date": "2026-12-17",
@@ -56093,7 +57021,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 442
+        "organizer_id": 442,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -56101,7 +57030,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 442
+        "organizer_id": 442,
+        "participants": 0
       },
       {
         "date": "2026-12-24",
@@ -56462,7 +57392,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1114
+        "organizer_id": 1114,
+        "participants": 3
       },
       {
         "date": "2026-12-16",
@@ -56470,7 +57401,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1114
+        "organizer_id": 1114,
+        "participants": 8
       },
       {
         "date": "2026-12-23",
@@ -56800,7 +57732,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 129
+        "organizer_id": 129,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -56808,7 +57741,8 @@
         "time": "06:00",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 129
+        "organizer_id": 129,
+        "participants": 8
       },
       {
         "date": "2026-12-20",
@@ -56901,8 +57835,8 @@
     ],
     "_last_seen": "2027-01-31",
     "last_cs": {
-      "date": "2026-09-26",
-      "participants": 9
+      "date": "2026-12-19",
+      "participants": 8
     },
     "organizer_id": 129,
     "_addr_src": "shop",
@@ -57015,7 +57949,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 211
+        "organizer_id": 211,
+        "participants": 3
       },
       {
         "date": "2026-12-14",
@@ -57023,7 +57958,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 211
+        "organizer_id": 211,
+        "participants": 3
       },
       {
         "date": "2026-12-21",
@@ -57526,7 +58462,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 394
+        "organizer_id": 394,
+        "participants": 0
       },
       {
         "date": "2026-12-24",
@@ -57720,7 +58657,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 807
+        "organizer_id": 807,
+        "participants": 3
       },
       {
         "date": "2026-12-17",
@@ -57728,7 +58666,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 807
+        "organizer_id": 807,
+        "participants": 5
       },
       {
         "date": "2026-12-22",
@@ -58099,7 +59038,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 205
+        "organizer_id": 205,
+        "participants": 3
       },
       {
         "date": "2026-12-25",
@@ -58240,7 +59180,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 27
+        "organizer_id": 27,
+        "participants": 4
       },
       {
         "date": "2026-12-21",
@@ -58412,7 +59353,8 @@
         "time": "04:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 289
+        "organizer_id": 289,
+        "participants": 0
       },
       {
         "date": "2026-12-26",
@@ -58470,6 +59412,79 @@
       "phone": "0276528610",
       "hours": "平日12:00～21:00\n休日10:00～21:00\n※休日該当日：日土祝",
       "holiday": "なし"
+    }
+  },
+  "コミかる高崎店": {
+    "pref_code": 10,
+    "address": "高崎市江木町333-1　EXビル1F",
+    "lat": 36.3298944,
+    "lng": 139.0128438,
+    "last_cs": null,
+    "upcoming": [
+      {
+        "date": "2026-12-25",
+        "type": "ショップ大会",
+        "time": "10:00",
+        "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
+        "series_id": 3573,
+        "organizer_id": 205
+      },
+      {
+        "date": "2026-12-26",
+        "type": "CS",
+        "time": "04:00",
+        "name": "【個人戦】12月開催 Championship (2026)",
+        "series_id": 3600,
+        "organizer_id": 205
+      },
+      {
+        "date": "2027-01-08",
+        "type": "CS",
+        "time": "05:00",
+        "name": "[エボルヴ]【個人戦】1月開催 Championship (2027)",
+        "series_id": 3674,
+        "organizer_id": 205
+      },
+      {
+        "date": "2027-01-08",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 205
+      },
+      {
+        "date": "2027-01-15",
+        "type": "クロスオーバーショップ大会",
+        "time": "10:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVE クロスオーバーショップ大会(2027)",
+        "series_id": 3676,
+        "organizer_id": 205
+      },
+      {
+        "date": "2027-01-22",
+        "type": "その他",
+        "time": "10:00",
+        "name": "[エボルヴ]1月度「グランブルーファンタジー」限定構築大会(2027)",
+        "series_id": 3597,
+        "organizer_id": 205
+      },
+      {
+        "date": "2027-01-29",
+        "type": "ショップ大会",
+        "time": "10:00",
+        "name": "[エボルヴ]1月度 Shadowverse EVOLVEショップ大会(2027)",
+        "series_id": 3677,
+        "organizer_id": 205
+      }
+    ],
+    "_last_seen": "2027-01-29",
+    "organizer_id": 205,
+    "_addr_src": "shop",
+    "shop_info": {
+      "phone": "0273888107",
+      "hours": "［月・火・水・木・祝］12:00〜21:00 / ［金］12:00〜24:00 / ［土・日］10:00〜21:00",
+      "holiday": "年中無休"
     }
   },
   "コーギーアール名古屋": {
@@ -58628,7 +59643,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1478
+        "organizer_id": 1478,
+        "participants": 1
       },
       {
         "date": "2026-12-16",
@@ -58636,7 +59652,8 @@
         "time": "10:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1478
+        "organizer_id": 1478,
+        "participants": 3
       },
       {
         "date": "2026-12-18",
@@ -58644,7 +59661,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1478
+        "organizer_id": 1478,
+        "participants": 1
       },
       {
         "date": "2026-12-21",
@@ -58815,7 +59833,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1092
+        "organizer_id": 1092,
+        "participants": 0
       },
       {
         "date": "2027-01-20",
@@ -59477,7 +60496,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1037
+        "organizer_id": 1037,
+        "participants": 2
       },
       {
         "date": "2026-12-19",
@@ -59485,7 +60505,8 @@
         "time": "08:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1037
+        "organizer_id": 1037,
+        "participants": 1
       },
       {
         "date": "2026-12-22",
@@ -59832,7 +60853,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 275
+        "organizer_id": 275,
+        "participants": 5
       },
       {
         "date": "2027-01-11",
@@ -59901,13 +60923,14 @@
         "time": "04:00",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 1003
+        "organizer_id": 1003,
+        "participants": 12
       }
     ],
     "_last_seen": "2026-12-19",
     "last_cs": {
-      "date": "2026-10-18",
-      "participants": 15
+      "date": "2026-12-19",
+      "participants": 12
     },
     "organizer_id": 1003,
     "_addr_src": "shop",
@@ -60777,7 +61800,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 89
+        "organizer_id": 89,
+        "participants": 1
       },
       {
         "date": "2027-01-07",
@@ -61541,7 +62565,8 @@
         "time": "07:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 329
+        "organizer_id": 329,
+        "participants": 0
       },
       {
         "date": "2026-12-16",
@@ -61549,7 +62574,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 329
+        "organizer_id": 329,
+        "participants": 0
       },
       {
         "date": "2026-12-18",
@@ -61557,7 +62583,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 329
+        "organizer_id": 329,
+        "participants": 0
       },
       {
         "date": "2026-12-23",
@@ -61958,7 +62985,10 @@
     "address": "磐田市磐田市二之宮東2-3",
     "lat": 34.7170989,
     "lng": 137.8578848,
-    "last_cs": null,
+    "last_cs": {
+      "date": "2026-12-12",
+      "participants": 8
+    },
     "upcoming": [
       {
         "date": "2026-12-09",
@@ -62310,7 +63340,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1423
+        "organizer_id": 1423,
+        "participants": 2
       },
       {
         "date": "2026-12-20",
@@ -62551,7 +63582,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 790
+        "organizer_id": 790,
+        "participants": 5
       },
       {
         "date": "2026-12-24",
@@ -62775,7 +63807,8 @@
         "time": "10:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 24
+        "organizer_id": 24,
+        "participants": 2
       },
       {
         "date": "2026-12-20",
@@ -63001,7 +64034,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 21
+        "organizer_id": 21,
+        "participants": 4
       },
       {
         "date": "2026-12-26",
@@ -63316,7 +64350,8 @@
         "time": "07:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 430
+        "organizer_id": 430,
+        "participants": 1
       },
       {
         "date": "2026-12-16",
@@ -63324,7 +64359,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 430
+        "organizer_id": 430,
+        "participants": 1
       },
       {
         "date": "2026-12-23",
@@ -63708,7 +64744,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 680
+        "organizer_id": 680,
+        "participants": 0
       },
       {
         "date": "2026-12-18",
@@ -63716,7 +64753,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 680
+        "organizer_id": 680,
+        "participants": 0
       },
       {
         "date": "2026-12-25",
@@ -64285,7 +65323,8 @@
         "time": "08:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 425
+        "organizer_id": 425,
+        "participants": 1
       },
       {
         "date": "2026-12-16",
@@ -64293,7 +65332,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 425
+        "organizer_id": 425,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -64301,7 +65341,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 425
+        "organizer_id": 425,
+        "participants": 0
       },
       {
         "date": "2026-12-23",
@@ -65032,7 +66073,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 723
+        "organizer_id": 723,
+        "participants": 1
       },
       {
         "date": "2026-12-17",
@@ -65040,7 +66082,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 723
+        "organizer_id": 723,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -65265,7 +66308,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 706
+        "organizer_id": 706,
+        "participants": 0
       },
       {
         "date": "2026-12-21",
@@ -65550,7 +66594,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 821
+        "organizer_id": 821,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -65558,7 +66603,8 @@
         "time": "09:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 821
+        "organizer_id": 821,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -66224,7 +67270,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1183
+        "organizer_id": 1183,
+        "participants": 6
       },
       {
         "date": "2026-12-19",
@@ -66232,7 +67279,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1183
+        "organizer_id": 1183,
+        "participants": 11
       },
       {
         "date": "2026-12-22",
@@ -66434,7 +67482,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 254
+        "organizer_id": 254,
+        "participants": 4
       },
       {
         "date": "2026-12-26",
@@ -66492,7 +67541,10 @@
     "address": "大阪市住之江区粉浜西1-4-3 エバーグリーン住吉2F",
     "lat": 34.6226184,
     "lng": 135.4886285,
-    "last_cs": null,
+    "last_cs": {
+      "date": "2026-12-14",
+      "participants": 8
+    },
     "upcoming": [
       {
         "date": "2026-12-02",
@@ -66528,7 +67580,8 @@
         "time": "05:30",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 142
+        "organizer_id": 142,
+        "participants": 8
       },
       {
         "date": "2026-12-16",
@@ -66536,7 +67589,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 142
+        "organizer_id": 142,
+        "participants": 3
       },
       {
         "date": "2026-12-23",
@@ -66757,7 +67811,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 165
+        "organizer_id": 165,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -67011,7 +68066,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1151
+        "organizer_id": 1151,
+        "participants": 3
       },
       {
         "date": "2026-12-25",
@@ -67375,7 +68431,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1125
+        "organizer_id": 1125,
+        "participants": 9
       },
       {
         "date": "2026-12-18",
@@ -67383,7 +68440,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1125
+        "organizer_id": 1125,
+        "participants": 5
       },
       {
         "date": "2026-12-22",
@@ -67939,7 +68997,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1432
+        "organizer_id": 1432,
+        "participants": 1
       },
       {
         "date": "2026-12-22",
@@ -68187,7 +69246,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 655
+        "organizer_id": 655,
+        "participants": 1
       },
       {
         "date": "2026-12-22",
@@ -68358,7 +69418,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 697
+        "organizer_id": 697,
+        "participants": 3
       },
       {
         "date": "2026-12-26",
@@ -68588,7 +69649,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 554
+        "organizer_id": 554,
+        "participants": 7
       },
       {
         "date": "2026-12-23",
@@ -68868,7 +69930,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 678
+        "organizer_id": 678,
+        "participants": 0
       },
       {
         "date": "2026-12-18",
@@ -68876,7 +69939,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 678
+        "organizer_id": 678,
+        "participants": 0
       },
       {
         "date": "2026-12-24",
@@ -69180,7 +70244,8 @@
         "time": "05:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 322
+        "organizer_id": 322,
+        "participants": 6
       },
       {
         "date": "2026-12-26",
@@ -69410,7 +70475,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1598
+        "organizer_id": 1598,
+        "participants": 0
       },
       {
         "date": "2026-12-15",
@@ -69418,7 +70484,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1598
+        "organizer_id": 1598,
+        "participants": 0
       },
       {
         "date": "2026-12-22",
@@ -70126,7 +71193,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1447
+        "organizer_id": 1447,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -70134,7 +71202,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1447
+        "organizer_id": 1447,
+        "participants": 1
       },
       {
         "date": "2026-12-18",
@@ -70142,7 +71211,8 @@
         "time": "08:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1447
+        "organizer_id": 1447,
+        "participants": 2
       },
       {
         "date": "2026-12-22",
@@ -70474,7 +71544,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 96
+        "organizer_id": 96,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -70976,7 +72047,8 @@
         "time": "10:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1482
+        "organizer_id": 1482,
+        "participants": 3
       },
       {
         "date": "2026-12-17",
@@ -70984,7 +72056,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1482
+        "organizer_id": 1482,
+        "participants": 6
       },
       {
         "date": "2026-12-19",
@@ -70992,7 +72065,8 @@
         "time": "03:00",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 1482
+        "organizer_id": 1482,
+        "participants": 28
       },
       {
         "date": "2026-12-24",
@@ -71094,8 +72168,8 @@
     "_last_seen": "2027-01-28",
     "organizer_id": 1482,
     "last_cs": {
-      "date": "2026-11-14",
-      "participants": 33
+      "date": "2026-12-19",
+      "participants": 26
     },
     "_addr_src": "shop",
     "shop_info": {
@@ -71165,7 +72239,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 606
+        "organizer_id": 606,
+        "participants": 6
       },
       {
         "date": "2026-12-22",
@@ -71602,7 +72677,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 750
+        "organizer_id": 750,
+        "participants": 9
       },
       {
         "date": "2026-12-23",
@@ -72057,7 +73133,8 @@
         "time": "03:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 239
+        "organizer_id": 239,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -72065,7 +73142,8 @@
         "time": "04:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 239
+        "organizer_id": 239,
+        "participants": 0
       },
       {
         "date": "2026-12-26",
@@ -72195,8 +73273,8 @@
     "lat": 36.3231608,
     "lng": 139.011267,
     "last_cs": {
-      "date": "2026-11-15",
-      "participants": 12
+      "date": "2026-12-19",
+      "participants": 8
     },
     "upcoming": [
       {
@@ -72205,7 +73283,8 @@
         "time": "04:00",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 779
+        "organizer_id": 779,
+        "participants": 8
       },
       {
         "date": "2027-01-10",
@@ -72363,7 +73442,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 799
+        "organizer_id": 799,
+        "participants": 10
       },
       {
         "date": "2026-12-24",
@@ -72522,7 +73602,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1153
+        "organizer_id": 1153,
+        "participants": 4
       },
       {
         "date": "2026-12-23",
@@ -72863,7 +73944,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1102
+        "organizer_id": 1102,
+        "participants": 0
       },
       {
         "date": "2026-12-30",
@@ -73041,7 +74123,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 677
+        "organizer_id": 677,
+        "participants": 7
       },
       {
         "date": "2026-12-23",
@@ -73971,7 +75054,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 744
+        "organizer_id": 744,
+        "participants": 1
       },
       {
         "date": "2026-12-18",
@@ -73979,7 +75063,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 744
+        "organizer_id": 744,
+        "participants": 4
       },
       {
         "date": "2026-12-25",
@@ -74206,7 +75291,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 639
+        "organizer_id": 639,
+        "participants": 1
       },
       {
         "date": "2026-12-21",
@@ -74531,7 +75617,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1103
+        "organizer_id": 1103,
+        "participants": 2
       },
       {
         "date": "2026-12-21",
@@ -74859,7 +75946,8 @@
         "time": "09:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1050
+        "organizer_id": 1050,
+        "participants": 1
       },
       {
         "date": "2026-12-23",
@@ -75309,7 +76397,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 365
+        "organizer_id": 365,
+        "participants": 1
       },
       {
         "date": "2026-12-22",
@@ -75760,7 +76849,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 446
+        "organizer_id": 446,
+        "participants": 0
       },
       {
         "date": "2026-12-15",
@@ -75768,7 +76858,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 446
+        "organizer_id": 446,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -75776,7 +76867,8 @@
         "time": "07:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 446
+        "organizer_id": 446,
+        "participants": 0
       },
       {
         "date": "2026-12-21",
@@ -76135,7 +77227,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 851
+        "organizer_id": 851,
+        "participants": 10
       },
       {
         "date": "2026-12-24",
@@ -76380,7 +77473,8 @@
         "time": "04:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 300
+        "organizer_id": 300,
+        "participants": 13
       },
       {
         "date": "2026-12-20",
@@ -76689,7 +77783,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 154
+        "organizer_id": 154,
+        "participants": 5
       },
       {
         "date": "2026-12-15",
@@ -76697,7 +77792,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 154
+        "organizer_id": 154,
+        "participants": 2
       },
       {
         "date": "2026-12-18",
@@ -76705,7 +77801,8 @@
         "time": "09:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 154
+        "organizer_id": 154,
+        "participants": 2
       },
       {
         "date": "2026-12-22",
@@ -76960,7 +78057,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1131
+        "organizer_id": 1131,
+        "participants": 3
       },
       {
         "date": "2026-12-26",
@@ -77492,7 +78590,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1239
+        "organizer_id": 1239,
+        "participants": 8
       },
       {
         "date": "2026-12-23",
@@ -77800,7 +78899,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 346
+        "organizer_id": 346,
+        "participants": 11
       },
       {
         "date": "2026-12-18",
@@ -77808,7 +78908,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 346
+        "organizer_id": 346,
+        "participants": 0
       },
       {
         "date": "2026-12-22",
@@ -78061,7 +79162,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 652
+        "organizer_id": 652,
+        "participants": 4
       },
       {
         "date": "2026-12-24",
@@ -78450,7 +79552,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 704
+        "organizer_id": 704,
+        "participants": 6
       },
       {
         "date": "2026-12-18",
@@ -78458,7 +79561,8 @@
         "time": "08:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 704
+        "organizer_id": 704,
+        "participants": 2
       },
       {
         "date": "2026-12-19",
@@ -78466,7 +79570,8 @@
         "time": "02:00",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 704
+        "organizer_id": 704,
+        "participants": 11
       },
       {
         "date": "2026-12-19",
@@ -78474,7 +79579,8 @@
         "time": "10:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 704
+        "organizer_id": 704,
+        "participants": 3
       },
       {
         "date": "2026-12-25",
@@ -78584,8 +79690,8 @@
     "_last_seen": "2027-01-30",
     "organizer_id": 704,
     "last_cs": {
-      "date": "2026-10-10",
-      "participants": 14
+      "date": "2026-12-19",
+      "participants": 10
     },
     "_addr_src": "shop",
     "shop_info": {
@@ -78939,7 +80045,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 152
+        "organizer_id": 152,
+        "participants": 2
       },
       {
         "date": "2026-12-18",
@@ -78947,7 +80054,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 152
+        "organizer_id": 152,
+        "participants": 3
       },
       {
         "date": "2026-12-25",
@@ -79346,7 +80454,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 415
+        "organizer_id": 415,
+        "participants": 4
       },
       {
         "date": "2026-12-19",
@@ -79354,7 +80463,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 415
+        "organizer_id": 415,
+        "participants": 3
       },
       {
         "date": "2026-12-20",
@@ -79702,7 +80812,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 153
+        "organizer_id": 153,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -79997,7 +81108,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 128
+        "organizer_id": 128,
+        "participants": 0
       },
       {
         "date": "2026-12-26",
@@ -80681,7 +81793,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 57
+        "organizer_id": 57,
+        "participants": 7
       },
       {
         "date": "2026-12-20",
@@ -80977,7 +82090,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 62
+        "organizer_id": 62,
+        "participants": 10
       },
       {
         "date": "2026-12-21",
@@ -81208,7 +82322,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1026
+        "organizer_id": 1026,
+        "participants": 0
       },
       {
         "date": "2026-12-21",
@@ -81496,7 +82611,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1642
+        "organizer_id": 1642,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -81504,7 +82620,8 @@
         "time": "02:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1642
+        "organizer_id": 1642,
+        "participants": 16
       },
       {
         "date": "2026-12-19",
@@ -81512,7 +82629,8 @@
         "time": "04:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1642
+        "organizer_id": 1642,
+        "participants": 10
       },
       {
         "date": "2026-12-24",
@@ -81700,7 +82818,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1009
+        "organizer_id": 1009,
+        "participants": 4
       },
       {
         "date": "2027-01-07",
@@ -81786,7 +82905,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 688
+        "organizer_id": 688,
+        "participants": 8
       },
       {
         "date": "2027-01-09",
@@ -82059,7 +83179,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 763
+        "organizer_id": 763,
+        "participants": 2
       },
       {
         "date": "2026-12-17",
@@ -82067,7 +83188,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 763
+        "organizer_id": 763,
+        "participants": 6
       },
       {
         "date": "2026-12-18",
@@ -82075,7 +83197,8 @@
         "time": "10:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 763
+        "organizer_id": 763,
+        "participants": 3
       },
       {
         "date": "2026-12-23",
@@ -82266,7 +83389,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 941
+        "organizer_id": 941,
+        "participants": 1
       },
       {
         "date": "2026-12-22",
@@ -82385,7 +83509,8 @@
         "time": "10:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 730
+        "organizer_id": 730,
+        "participants": 2
       },
       {
         "date": "2026-12-28",
@@ -82549,9 +83674,9 @@
   },
   "ブックオフ イオンタウン金沢駅西本町店": {
     "pref_code": 17,
-    "address": "金沢市駅西本町5-2-13",
-    "lat": 36.583984,
-    "lng": 136.6296635,
+    "address": "金沢市駅西本町5-2-13 イオンタウンテナント棟",
+    "lat": 36.5841286,
+    "lng": 136.6296031,
     "last_cs": null,
     "upcoming": [
       {
@@ -82787,7 +83912,7 @@
   },
   "ブックオフスーパーバザー仙台泉古内店": {
     "pref_code": 4,
-    "address": "仙台市泉区古内新坂の上34-6",
+    "address": "仙台市泉区古内字新坂の上34-6",
     "lat": 38.3187482,
     "lng": 140.8440269,
     "last_cs": null,
@@ -82798,8 +83923,7 @@
     "shop_info": {
       "phone": "0227721861",
       "hours": "平日：10時00分～21時00分\n休日：10時00分～21時00分",
-      "holiday": "特になし",
-      "url": "https://www.bookoff.co.jp/shop/shop20232.html"
+      "holiday": "特になし"
     }
   },
   "ブックオフスーパーバザー東千葉祐光店": {
@@ -83085,7 +84209,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1473
+        "organizer_id": 1473,
+        "participants": 1
       },
       {
         "date": "2026-12-21",
@@ -83484,7 +84609,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 925
+        "organizer_id": 925,
+        "participants": 5
       },
       {
         "date": "2026-12-19",
@@ -83492,7 +84618,8 @@
         "time": "02:00",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 925
+        "organizer_id": 925,
+        "participants": 14
       },
       {
         "date": "2026-12-25",
@@ -83537,8 +84664,8 @@
     ],
     "_last_seen": "2027-01-29",
     "last_cs": {
-      "date": "2026-11-21",
-      "participants": 13
+      "date": "2026-12-19",
+      "participants": 14
     },
     "organizer_id": 925,
     "_addr_src": "shop",
@@ -83730,7 +84857,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 860
+        "organizer_id": 860,
+        "participants": 7
       },
       {
         "date": "2026-12-20",
@@ -83771,16 +84899,16 @@
   },
   "ブックオフ武蔵小金井": {
     "pref_code": 13,
-    "address": "小金井市貫井北町2-11-3",
-    "lat": 35.706365,
-    "lng": 139.4996929,
+    "address": "小金井市貫井北町",
+    "lat": 35.7057482,
+    "lng": 139.4936455,
     "last_cs": null,
     "upcoming": [],
     "_last_seen": "2026-04-24",
     "organizer_id": 1185,
     "_addr_src": "shop",
     "shop_info": {
-      "phone": "0423800085",
+      "phone": "0423800086",
       "hours": "10時00分～22時00分",
       "holiday": "なし",
       "url": "https://www.bookoff.co.jp/shop/shop20539.html"
@@ -83791,7 +84919,10 @@
     "address": "横浜市港北区綱島西2-12-8",
     "lat": 35.5363533,
     "lng": 139.6312624,
-    "last_cs": null,
+    "last_cs": {
+      "date": "2026-12-17",
+      "participants": 18
+    },
     "upcoming": [
       {
         "date": "2026-12-17",
@@ -83799,7 +84930,8 @@
         "time": "05:15",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 1152
+        "organizer_id": 1152,
+        "participants": 19
       },
       {
         "date": "2027-01-28",
@@ -83905,7 +85037,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1229
+        "organizer_id": 1229,
+        "participants": 4
       },
       {
         "date": "2026-12-24",
@@ -84816,7 +85949,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 626
+        "organizer_id": 626,
+        "participants": 2
       },
       {
         "date": "2026-12-19",
@@ -84824,7 +85958,8 @@
         "time": "11:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 626
+        "organizer_id": 626,
+        "participants": 2
       },
       {
         "date": "2026-12-26",
@@ -85289,7 +86424,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 321
+        "organizer_id": 321,
+        "participants": 3
       },
       {
         "date": "2026-12-17",
@@ -85297,7 +86433,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 321
+        "organizer_id": 321,
+        "participants": 3
       },
       {
         "date": "2026-12-23",
@@ -85901,7 +87038,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 738
+        "organizer_id": 738,
+        "participants": 6
       },
       {
         "date": "2026-12-22",
@@ -86162,7 +87300,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1584
+        "organizer_id": 1584,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -86525,7 +87664,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 794
+        "organizer_id": 794,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -86748,7 +87888,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 308
+        "organizer_id": 308,
+        "participants": 2
       },
       {
         "date": "2026-12-18",
@@ -86756,7 +87897,8 @@
         "time": "08:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 308
+        "organizer_id": 308,
+        "participants": 2
       },
       {
         "date": "2026-12-24",
@@ -86902,7 +88044,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 163
+        "organizer_id": 163,
+        "participants": 0
       },
       {
         "date": "2026-12-23",
@@ -87468,7 +88611,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 357
+        "organizer_id": 357,
+        "participants": 9
       },
       {
         "date": "2026-12-22",
@@ -87560,7 +88704,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 409
+        "organizer_id": 409,
+        "participants": 1
       },
       {
         "date": "2026-12-22",
@@ -87697,7 +88842,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 113
+        "organizer_id": 113,
+        "participants": 5
       },
       {
         "date": "2026-12-21",
@@ -87848,7 +88994,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 200
+        "organizer_id": 200,
+        "participants": 10
       },
       {
         "date": "2026-12-19",
@@ -87856,7 +89003,8 @@
         "time": "02:00",
         "name": "【トリオバトル】12月開催 Championship (2026)",
         "series_id": 3601,
-        "organizer_id": 200
+        "organizer_id": 200,
+        "participants": 9
       },
       {
         "date": "2026-12-22",
@@ -88025,7 +89173,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 600
+        "organizer_id": 600,
+        "participants": 2
       },
       {
         "date": "2026-12-15",
@@ -88033,7 +89182,8 @@
         "time": "08:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 600
+        "organizer_id": 600,
+        "participants": 4
       },
       {
         "date": "2026-12-20",
@@ -89543,7 +90693,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 98
+        "organizer_id": 98,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -89551,7 +90702,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 98
+        "organizer_id": 98,
+        "participants": 1
       },
       {
         "date": "2026-12-24",
@@ -89973,7 +91125,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 550
+        "organizer_id": 550,
+        "participants": 2
       },
       {
         "date": "2026-12-18",
@@ -89981,7 +91134,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 550
+        "organizer_id": 550,
+        "participants": 5
       },
       {
         "date": "2026-12-20",
@@ -90932,7 +92086,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 368
+        "organizer_id": 368,
+        "participants": 3
       },
       {
         "date": "2026-12-25",
@@ -91147,7 +92302,8 @@
         "time": "10:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 101
+        "organizer_id": 101,
+        "participants": 0
       },
       {
         "date": "2027-01-24",
@@ -91417,7 +92573,8 @@
         "time": "07:30",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1420
+        "organizer_id": 1420,
+        "participants": 6
       },
       {
         "date": "2026-12-19",
@@ -91425,7 +92582,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1420
+        "organizer_id": 1420,
+        "participants": 7
       },
       {
         "date": "2026-12-26",
@@ -91879,7 +93037,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 161
+        "organizer_id": 161,
+        "participants": 2
       },
       {
         "date": "2026-12-16",
@@ -91887,7 +93046,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 161
+        "organizer_id": 161,
+        "participants": 2
       },
       {
         "date": "2026-12-21",
@@ -92534,7 +93694,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 544
+        "organizer_id": 544,
+        "participants": 2
       },
       {
         "date": "2026-12-20",
@@ -92775,7 +93936,8 @@
         "time": "09:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1294
+        "organizer_id": 1294,
+        "participants": 2
       },
       {
         "date": "2026-12-20",
@@ -92944,7 +94106,8 @@
         "time": "08:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 662
+        "organizer_id": 662,
+        "participants": 2
       },
       {
         "date": "2027-01-02",
@@ -93155,7 +94318,8 @@
         "time": "10:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 92
+        "organizer_id": 92,
+        "participants": 2
       },
       {
         "date": "2026-12-19",
@@ -93163,7 +94327,8 @@
         "time": "04:00",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 92
+        "organizer_id": 92,
+        "participants": 7
       },
       {
         "date": "2026-12-24",
@@ -93666,7 +94831,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1405
+        "organizer_id": 1405,
+        "participants": 5
       },
       {
         "date": "2026-12-20",
@@ -94343,7 +95509,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 881
+        "organizer_id": 881,
+        "participants": 6
       },
       {
         "date": "2026-12-18",
@@ -94351,7 +95518,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 881
+        "organizer_id": 881,
+        "participants": 3
       },
       {
         "date": "2026-12-23",
@@ -94493,7 +95661,8 @@
           "pref_code": 23,
           "lat": 35.2817642,
           "lng": 137.0479316
-        }
+        },
+        "participants": 0
       },
       {
         "date": "2026-12-23",
@@ -95102,7 +96271,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 227
+        "organizer_id": 227,
+        "participants": 6
       },
       {
         "date": "2026-12-21",
@@ -95190,7 +96360,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 312
+        "organizer_id": 312,
+        "participants": 2
       },
       {
         "date": "2026-12-23",
@@ -95389,7 +96560,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 119
+        "organizer_id": 119,
+        "participants": 0
       },
       {
         "date": "2026-12-24",
@@ -95956,7 +97128,8 @@
         "time": "08:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 172
+        "organizer_id": 172,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -95964,7 +97137,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 172
+        "organizer_id": 172,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -95972,7 +97146,8 @@
         "time": "07:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 172
+        "organizer_id": 172,
+        "participants": 2
       },
       {
         "date": "2026-12-24",
@@ -96137,7 +97312,8 @@
         "time": "03:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 369
+        "organizer_id": 369,
+        "participants": 7
       },
       {
         "date": "2027-01-09",
@@ -96263,7 +97439,8 @@
         "time": "10:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 1031
+        "organizer_id": 1031,
+        "participants": 3
       },
       {
         "date": "2027-01-22",
@@ -96753,7 +97930,8 @@
         "time": "04:30",
         "name": "【個人戦】12月開催 Championship (2026)",
         "series_id": 3600,
-        "organizer_id": 877
+        "organizer_id": 877,
+        "participants": 24
       },
       {
         "date": "2026-12-18",
@@ -96761,7 +97939,8 @@
         "time": "08:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 877
+        "organizer_id": 877,
+        "participants": 9
       },
       {
         "date": "2026-12-25",
@@ -96774,7 +97953,7 @@
     ],
     "_last_seen": "2026-12-25",
     "last_cs": {
-      "date": "2026-11-27",
+      "date": "2026-12-14",
       "participants": 22
     },
     "organizer_id": 877,
@@ -97030,7 +98209,8 @@
         "time": "08:30",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 42
+        "organizer_id": 42,
+        "participants": 4
       },
       {
         "date": "2026-12-17",
@@ -97038,7 +98218,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 42
+        "organizer_id": 42,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -97546,7 +98727,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 752
+        "organizer_id": 752,
+        "participants": 8
       },
       {
         "date": "2026-12-20",
@@ -98086,7 +99268,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 1429
+        "organizer_id": 1429,
+        "participants": 0
       },
       {
         "date": "2026-12-15",
@@ -98094,7 +99277,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 1429
+        "organizer_id": 1429,
+        "participants": 3
       },
       {
         "date": "2026-12-21",
@@ -98437,7 +99621,8 @@
         "time": "04:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 233
+        "organizer_id": 233,
+        "participants": 3
       },
       {
         "date": "2026-12-19",
@@ -98445,7 +99630,8 @@
         "time": "05:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 233
+        "organizer_id": 233,
+        "participants": 3
       },
       {
         "date": "2026-12-26",
@@ -98787,7 +99973,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 732
+        "organizer_id": 732,
+        "participants": 0
       },
       {
         "date": "2026-12-25",
@@ -99058,7 +100245,8 @@
         "time": "06:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 55
+        "organizer_id": 55,
+        "participants": 0
       },
       {
         "date": "2026-12-17",
@@ -99066,7 +100254,8 @@
         "time": "08:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 55
+        "organizer_id": 55,
+        "participants": 0
       },
       {
         "date": "2026-12-21",
@@ -99348,7 +100537,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 79
+        "organizer_id": 79,
+        "participants": 1
       },
       {
         "date": "2026-12-20",
@@ -99769,7 +100959,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 719
+        "organizer_id": 719,
+        "participants": 0
       },
       {
         "date": "2027-01-15",
@@ -99852,7 +101043,8 @@
         "time": "10:30",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 49
+        "organizer_id": 49,
+        "participants": 13
       },
       {
         "date": "2026-12-25",
@@ -100268,7 +101460,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 878
+        "organizer_id": 878,
+        "participants": 0
       },
       {
         "date": "2026-12-18",
@@ -100276,7 +101469,8 @@
         "time": "11:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 878
+        "organizer_id": 878,
+        "participants": 0
       },
       {
         "date": "2026-12-25",
@@ -100728,7 +101922,8 @@
         "time": "09:00",
         "name": "12月度「グランブルーファンタジー」限定構築大会(2026)",
         "series_id": 3596,
-        "organizer_id": 524
+        "organizer_id": 524,
+        "participants": 0
       },
       {
         "date": "2026-12-20",
@@ -100960,7 +102155,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 954
+        "organizer_id": 954,
+        "participants": 4
       },
       {
         "date": "2026-12-22",
@@ -101291,7 +102487,8 @@
         "time": "01:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 353
+        "organizer_id": 353,
+        "participants": 0
       },
       {
         "date": "2026-12-19",
@@ -101299,7 +102496,8 @@
         "time": "02:00",
         "name": "12月度 Shadowverse EVOLVE クロスオーバーショップ大会(2026)",
         "series_id": 3574,
-        "organizer_id": 353
+        "organizer_id": 353,
+        "participants": 0
       },
       {
         "date": "2026-12-26",
@@ -101514,7 +102712,8 @@
         "time": "09:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 187
+        "organizer_id": 187,
+        "participants": 0
       },
       {
         "date": "2026-12-23",
@@ -101619,7 +102818,8 @@
         "time": "10:00",
         "name": "12月度 Shadowverse EVOLVEショップ大会(2026)",
         "series_id": 3573,
-        "organizer_id": 924
+        "organizer_id": 924,
+        "participants": 2
       }
     ],
     "_last_seen": "2026-12-14",
