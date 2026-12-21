@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/data/*",
+    "/og/*",
+    "/fonts/*",
+    "/feed/*",
+    "/card-icons/*",
+    "/cr-assets/*",
+    "/sim/*",
+    "/index.html",
+    "/favicon.png",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/sitemap-pages.xml",
+    "/sitemap-cards.xml",
+    "/sitemap-archetypes.xml",
+    "/opensearch.xml",
+    "/og-meta.png",
+    "/mercard.png",
+    "/mercard_2.png",
+    "/note.png",
+    "/twitter.png",
+    "/youtube.png",
+    "/qr-logo.svg"
+  ]
+}

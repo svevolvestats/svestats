@@ -12,13 +12,12 @@ async function fetchJson(url) {
   }));
   return JSON.parse(text);
 }
-var CRAWLER_RE = /bot|crawler|spider|discord|slack|twitter|facebook|kakao|telegram|whatsapp|line\/|skype|embed|preview|curl|wget|python-requests|pinterest/i;
-function isCrawler(request) {
-  return CRAWLER_RE.test(request.headers.get("user-agent") || "");
-}
 function serveIndex(context) {
   const origin = new URL(context.request.url).origin;
   return context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
+}
+function ogShard(id) {
+  return id.toLowerCase().split("-")[0].replace(/[^a-z0-9]/g, "") || "_";
 }
 function escapeHtml(str) {
   return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -58,6 +57,22 @@ function injectOG(html, { title, description, imageUrl, pageUrl, canonical }) {
   out = out.replace("</head>", `  ${extra}
 </head>`);
   return out;
+}
+async function serveNoindex(context) {
+  const origin = new URL(context.request.url).origin;
+  const indexRes = await context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
+  const html = (await indexRes.text()).replace(/<link rel="canonical"[^>]*>/g, "").replace("</head>", '  <meta name="robots" content="noindex" />\n</head>');
+  return new Response(html, {
+    status: 404,
+    headers: {
+      "Content-Type": "text/html;charset=UTF-8",
+      "Cache-Control": "public, max-age=30",
+      "X-Robots-Tag": "noindex"
+    }
+  });
+}
+function pathCanonical(origin, path) {
+  return `${origin}${path.length > 1 ? path.replace(/\/+$/, "") : path}`;
 }
 var CANONICAL_PARAMS = [
   ["/", ["period", "era"]],
@@ -115,22 +130,28 @@ async function serveWithOG(context, ogProps) {
 async function onRequest(context) {
   const { params, request } = context;
   const origin = new URL(request.url).origin;
-  if (!isCrawler(request)) return serveIndex(context);
+  let index;
   try {
-    const slug = String(params.slug || "");
-    const index = await fetchJson(`${origin}/data/columns/index.json`);
-    const col = Array.isArray(index) ? index.find((c) => c.slug === slug) : null;
-    if (!col) throw new Error("not found");
+    index = await fetchJson(`${origin}/data/columns/index.json`);
+  } catch {
+    return serveIndex(context);
+  }
+  const slug = String(params.slug || "");
+  const col = Array.isArray(index) ? index.find((c) => c.slug === slug) : null;
+  if (!col) return serveNoindex(context);
+  try {
     let imageUrl = null;
     if (col.cover) {
-      const slim = await fetchJson(`${origin}/data/prints_slim.json`).catch(() => null);
-      imageUrl = slim?.[col.cover] || null;
+      const shard = await fetchJson(`${origin}/data/og/cards/${ogShard(col.cover)}.json`).catch(() => null);
+      imageUrl = shard?.[String(col.cover).toLowerCase()]?.[2] || null;
     }
-    return serveWithOG(context, {
+    const canonical = pathCanonical(origin, `/column/${slug}`);
+    return await serveWithOG(context, {
       title: `${col.title || "\u8A18\u4E8B"} | \u30A8\u30DC\u30EB\u30F4\u7D71\u8A08\u5C40`,
       description: col.excerpt || "\u30A8\u30DC\u30EB\u30F4\u7D71\u8A08\u5C40\u306E\u8A18\u4E8B",
       imageUrl,
-      pageUrl: `${origin}/column/${slug}`
+      pageUrl: canonical,
+      canonical
     });
   } catch {
     return serveIndex(context);

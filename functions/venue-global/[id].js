@@ -62,10 +62,14 @@ function injectOG(html, { title, description, imageUrl, pageUrl, canonical }) {
 async function serveNoindex(context) {
   const origin = new URL(context.request.url).origin;
   const indexRes = await context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
-  const html = (await indexRes.text()).replace("</head>", '  <meta name="robots" content="noindex" />\n</head>');
+  const html = (await indexRes.text()).replace(/<link rel="canonical"[^>]*>/g, "").replace("</head>", '  <meta name="robots" content="noindex" />\n</head>');
   return new Response(html, {
     status: 404,
-    headers: { "Content-Type": "text/html;charset=UTF-8", "Cache-Control": "public, max-age=30" }
+    headers: {
+      "Content-Type": "text/html;charset=UTF-8",
+      "Cache-Control": "public, max-age=30",
+      "X-Robots-Tag": "noindex"
+    }
   });
 }
 var CANONICAL_PARAMS = [

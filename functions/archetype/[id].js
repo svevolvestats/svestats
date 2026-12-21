@@ -13,10 +13,6 @@ async function fetchJson(url) {
   }));
   return JSON.parse(text);
 }
-var CRAWLER_RE = /bot|crawler|spider|discord|slack|twitter|facebook|kakao|telegram|whatsapp|line\/|skype|embed|preview|curl|wget|python-requests|pinterest/i;
-function isCrawler(request) {
-  return CRAWLER_RE.test(request.headers.get("user-agent") || "");
-}
 function serveIndex(context) {
   const origin = new URL(context.request.url).origin;
   return context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
@@ -66,11 +62,18 @@ function injectOG(html, { title, description, imageUrl, pageUrl, canonical }) {
 async function serveNoindex(context) {
   const origin = new URL(context.request.url).origin;
   const indexRes = await context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
-  const html = (await indexRes.text()).replace("</head>", '  <meta name="robots" content="noindex" />\n</head>');
+  const html = (await indexRes.text()).replace(/<link rel="canonical"[^>]*>/g, "").replace("</head>", '  <meta name="robots" content="noindex" />\n</head>');
   return new Response(html, {
     status: 404,
-    headers: { "Content-Type": "text/html;charset=UTF-8", "Cache-Control": "public, max-age=30" }
+    headers: {
+      "Content-Type": "text/html;charset=UTF-8",
+      "Cache-Control": "public, max-age=30",
+      "X-Robots-Tag": "noindex"
+    }
   });
+}
+function pathCanonical(origin, path) {
+  return `${origin}${path.length > 1 ? path.replace(/\/+$/, "") : path}`;
 }
 var CANONICAL_PARAMS = [
   ["/", ["period", "era"]],
@@ -127,39 +130,46 @@ async function serveWithOG(context, ogProps) {
 // archetype/[id].js
 var NotFound = class extends Error {
 };
+var PERIOD_RE = /^\d{4}-\d{2}-\d{2}~\d{4}-\d{2}-\d{2}$/;
+var EVENT_RE = /^[0-9_]+$/;
 async function onRequest(context) {
   const { params, request } = context;
-  if (!isCrawler(request)) return serveIndex(context);
   const archId = decodeURIComponent(params.id);
   const url = new URL(request.url);
   const origin = url.origin;
-  const period = url.searchParams.get("period");
+  let period = url.searchParams.get("period");
   const recap = url.searchParams.get("recap");
   const trio = url.searchParams.get("trio");
   try {
-    const dataBase = trio ? `${origin}/data/recap_trio/${trio}` : recap ? `${origin}/data/recap/${recap}` : period ? `${origin}/data/archetypes/${period}` : `${origin}/data`;
-    const [meta, cardImg] = await Promise.all([
-      fetchJson(`${dataBase}/meta.json`),
-      // {card name: "EXP/file.jpg"} from scraper/build_og_lookup.py (alt/face names
-      // included) — parsing oracles+prints (7MB) here blew the Workers CPU limit.
-      fetchJson(`${origin}/data/og/card_img.json`)
-    ]);
-    const arch = meta.archetypes?.find((a) => a.id === archId);
-    if (!arch) {
-      if (!period && !recap && !trio) {
-        const map = await fetchJson(`${origin}/data/og/arch_period.json`);
-        const p2 = map[archId];
-        if (p2) return Response.redirect(`${origin}/archetype/${encodeURIComponent(archId)}?period=${encodeURIComponent(p2)}`, 301);
-      }
-      throw new NotFound();
+    if (period && !PERIOD_RE.test(period) || recap && !EVENT_RE.test(recap) || trio && !EVENT_RE.test(trio)) throw new NotFound();
+    const baseOf = (p2) => p2 ? `${origin}/data/archetypes/${p2}` : `${origin}/data`;
+    const dataBase = trio ? `${origin}/data/recap_trio/${trio}` : recap ? `${origin}/data/recap/${recap}` : baseOf(period);
+    const cardImgP = fetchJson(`${origin}/data/og/card_img.json`).catch(() => ({}));
+    let meta;
+    try {
+      meta = await fetchJson(`${dataBase}/meta.json`);
+    } catch (e) {
+      if (e instanceof SyntaxError || /→ 404$/.test(e?.message || "")) throw new NotFound();
+      throw e;
     }
+    let arch = meta.archetypes?.find((a) => a.id === archId);
+    if (!arch && !period && !recap && !trio) {
+      const map = await fetchJson(`${origin}/data/og/arch_period.json`);
+      if (map[archId]) {
+        period = map[archId];
+        meta = await fetchJson(`${baseOf(period)}/meta.json`);
+        arch = meta.archetypes?.find((a) => a.id === archId);
+      }
+    }
+    if (!arch) throw new NotFound();
+    const cardImg = await cardImgP;
     const imageUrl = ogImgUrl((arch.top_cards || []).map((n) => cardImg[n]).find(Boolean));
     const archName = arch.name || archId;
     const p = meta.period ?? {};
     let contextLabel = p.start && p.end ? `${p.start}\u301C${p.end}` : "";
     if (recap || trio) {
-      const index = await fetchJson(`${origin}/data/${trio ? "recap_trio" : "recap"}/index.json`);
-      const ev = index?.find((e) => e.event_id === (trio || recap));
+      const index = await fetchJson(`${origin}/data/${trio ? "recap_trio" : "recap"}/index.json`).catch(() => null);
+      const ev = Array.isArray(index) ? index.find((e) => e.event_id === (trio || recap)) : null;
       contextLabel = ev?.short_name || ev?.event_title || meta.event_title || p.start || "";
     }
     const periodStr = contextLabel ? `\uFF08${contextLabel}\uFF09` : "";
@@ -169,11 +179,12 @@ async function onRequest(context) {
     const totalLabel = recap && meta.total_decks ? `TOP${meta.total_decks}` : "TOP8";
     const teamPct = meta.total_teams ? ((arch.count ?? 0) / meta.total_teams * 100).toFixed(2) : "0.00";
     const desc = trio ? `\u30C1\u30FC\u30E0: ${arch.count ?? 0}/${meta.total_teams ?? 0}(${teamPct}%) | \u512A\u52DD\u30C1\u30FC\u30E0\u5185: ${arch.winner ?? 0}` : `\u512A\u52DD: ${arch.winner ?? 0}\u56DE(${winPct}%) | ${totalLabel}: ${arch.count ?? 0}\u56DE(${top8Pct}%)`;
-    const pageUrl = trio ? `${origin}/archetype/${archId}?trio=${trio}` : recap ? `${origin}/archetype/${archId}?recap=${recap}` : period ? `${origin}/archetype/${archId}?period=${encodeURIComponent(period)}` : `${origin}/archetype/${archId}`;
-    return await serveWithOG(context, { title, description: desc, imageUrl, pageUrl, canonical: pageUrl });
+    const bare = pathCanonical(origin, `/archetype/${archId}`);
+    const canonical = trio ? `${bare}?trio=${encodeURIComponent(trio)}` : recap ? `${bare}?recap=${encodeURIComponent(recap)}` : bare;
+    return await serveWithOG(context, { title, description: desc, imageUrl, pageUrl: canonical, canonical });
   } catch (e) {
     if (e instanceof NotFound) return serveNoindex(context);
-    return context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
+    return serveIndex(context);
   }
 }
 export {
