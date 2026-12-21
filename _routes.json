@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "include": ["/*"],
+  "include": ["/", "/*"],
   "exclude": [
     "/data/*",
     "/og/*",
@@ -9,7 +9,6 @@
     "/card-icons/*",
     "/cr-assets/*",
     "/sim/*",
-    "/index.html",
     "/favicon.png",
     "/robots.txt",
     "/sitemap.xml",
