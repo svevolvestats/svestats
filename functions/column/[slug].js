@@ -17,6 +17,7 @@ function serveIndex(context) {
   return context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
 }
 function ogShard(id) {
+  if (/^\d+$/.test(id)) return `n${Math.floor(Number(id) / 200)}`;
   return id.toLowerCase().split("-")[0].replace(/[^a-z0-9]/g, "") || "_";
 }
 function escapeHtml(str) {

@@ -1,0 +1,1 @@
+function o({lineage:u,classes:r,eraCodes:t,view:l,activeClass:e,activeEra:f,targetArchId:s}){if(!u)return!1;if(l==="era"){if(!f)return!1;const n=f.split("~");return!t.includes(n[0])||n.length>1&&!t.includes(n[1])}if(e&&!r.includes(e))return!0;if(s){const n=e||r[0];return!Object.values(u.nodes||{}).some(i=>i.id===s&&i.class===n)}return!1}export{o as l};
