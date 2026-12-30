@@ -4,8 +4,99 @@
   "end": "2026-12-27"
  },
  "total_decks": 291,
- "median_cost": null,
- "budget": [],
+ "median_cost": 10802,
+ "budget": [
+  {
+   "id": "1b0e09",
+   "name": "超越ウィッチ",
+   "class": "ウィッチ",
+   "cost": 6183,
+   "count": 6,
+   "winner": 0,
+   "share": 0.0206,
+   "win_share": 0.0,
+   "min": {
+    "cost": 4170,
+    "deck_id": "1M1W2L",
+    "date": "2026-12-26",
+    "rank": 2,
+    "player": "柚ノ木ルコト",
+    "friend_code": "MGBTF"
+   }
+  },
+  {
+   "id": "6cf588",
+   "name": "水グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 8282,
+   "count": 42,
+   "winner": 6,
+   "share": 0.1443,
+   "win_share": 0.15,
+   "min": {
+    "cost": 7350,
+    "deck_id": "B7KA8",
+    "date": "2026-12-19",
+    "rank": 1,
+    "player": "toya",
+    "friend_code": "ANSMJ"
+   }
+  },
+  {
+   "id": "319f19",
+   "name": "風水グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 9513,
+   "count": 6,
+   "winner": 0,
+   "share": 0.0206,
+   "win_share": 0.0,
+   "min": {
+    "cost": 7560,
+    "deck_id": "1UWVAY",
+    "date": "2026-12-27",
+    "rank": 5,
+    "player": "ぷーすけ",
+    "friend_code": "HIAQL"
+   }
+  },
+  {
+   "id": "c8ab45",
+   "name": "風グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 9979,
+   "count": 17,
+   "winner": 3,
+   "share": 0.0584,
+   "win_share": 0.075,
+   "min": {
+    "cost": 6420,
+    "deck_id": "U9S5S",
+    "date": "2026-12-27",
+    "rank": 6,
+    "player": "通りすがり。",
+    "friend_code": "EDNME"
+   }
+  },
+  {
+   "id": "73e193",
+   "name": "土グラブル",
+   "class": "グランブルーファンタジー",
+   "cost": 10519,
+   "count": 7,
+   "winner": 0,
+   "share": 0.0241,
+   "win_share": 0.0,
+   "min": {
+    "cost": 4120,
+    "deck_id": "2R51FJ",
+    "date": "2026-12-19",
+    "rank": 6,
+    "player": "つきしま",
+    "friend_code": "WAGGG"
+   }
+  }
+ ],
  "starters": [
   {
    "code": "EBD01",
