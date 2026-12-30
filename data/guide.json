@@ -1,120 +1,11 @@
 {
  "period": {
-  "start": "2026-11-30",
-  "end": "2026-12-13"
+  "start": "2026-12-14",
+  "end": "2026-12-27"
  },
- "total_decks": 384,
- "median_cost": 13335,
- "budget": [
-  {
-   "id": "8a96b0",
-   "name": "水グラブル",
-   "class": "グランブルーファンタジー",
-   "cost": 8337,
-   "count": 55,
-   "winner": 6,
-   "share": 0.1432,
-   "win_share": 0.1176,
-   "min": {
-    "cost": 7430,
-    "deck_id": "SGDJG",
-    "date": "2026-12-06",
-    "rank": 3,
-    "player": "永遠之久遠(トワノクオン)",
-    "friend_code": "EBCVN"
-   }
-  },
-  {
-   "id": "2640cd",
-   "name": "風水グラブル",
-   "class": "グランブルーファンタジー",
-   "cost": 9112,
-   "count": 15,
-   "winner": 1,
-   "share": 0.0391,
-   "win_share": 0.0196,
-   "min": {
-    "cost": 7750,
-    "deck_id": "2R2YLL",
-    "date": "2026-12-01",
-    "rank": 7,
-    "player": "優姫",
-    "friend_code": "UVWYO"
-   }
-  },
-  {
-   "id": "a3f7ef",
-   "name": "光グラブル",
-   "class": "グランブルーファンタジー",
-   "cost": 10168,
-   "count": 44,
-   "winner": 7,
-   "share": 0.1146,
-   "win_share": 0.1373,
-   "min": {
-    "cost": 8070,
-    "deck_id": "J45J8",
-    "date": "2026-12-13",
-    "rank": 6,
-    "player": "キュウ",
-    "friend_code": "RDWIA"
-   }
-  },
-  {
-   "id": "63d209",
-   "name": "風グラブル",
-   "class": "グランブルーファンタジー",
-   "cost": 11161,
-   "count": 37,
-   "winner": 3,
-   "share": 0.0964,
-   "win_share": 0.0588,
-   "min": {
-    "cost": 6300,
-    "deck_id": "1D390Q",
-    "date": "2026-12-05",
-    "rank": 1,
-    "player": "なぼる",
-    "friend_code": "JOEOY"
-   }
-  },
-  {
-   "id": "491cc5",
-   "name": "土グラブル",
-   "class": "グランブルーファンタジー",
-   "cost": 11369,
-   "count": 8,
-   "winner": 1,
-   "share": 0.0208,
-   "win_share": 0.0196,
-   "min": {
-    "cost": 6970,
-    "deck_id": "1D20NG",
-    "date": "2026-12-13",
-    "rank": 5,
-    "player": "すなちよ。",
-    "friend_code": "JLJCQ"
-   }
-  },
-  {
-   "id": "8d23eb",
-   "name": "火グラブル",
-   "class": "グランブルーファンタジー",
-   "cost": 13335,
-   "count": 10,
-   "winner": 0,
-   "share": 0.026,
-   "win_share": 0.0,
-   "min": {
-    "cost": 12770,
-    "deck_id": "C5JFJ",
-    "date": "2026-12-13",
-    "rank": 3,
-    "player": "らんらん(´ ・ω・｀)",
-    "friend_code": "CPHBG"
-   }
-  }
- ],
+ "total_decks": 291,
+ "median_cost": null,
+ "budget": [],
  "starters": [
   {
    "code": "EBD01",
@@ -144,11 +35,22 @@
    "kinds": 18,
    "cover": {
     "expansion": "EBD02",
-    "image_url": "ebd02-001.webp",
-    "cardno": "EBD02-001",
-    "name": "真理の大文豪・ユキシマ"
+    "image_url": "ebd02-007.webp",
+    "cardno": "EBD02-007",
+    "name": "次元の超越"
    },
-   "matches": []
+   "matches": [
+    {
+     "id": "1b0e09",
+     "name": "超越ウィッチ",
+     "class": "ウィッチ",
+     "coverage": 0.15,
+     "kinds": 3,
+     "count": 6,
+     "winner": 0,
+     "key_card": "次元の超越"
+    }
+   ]
   },
   {
    "code": "EBD03",
@@ -161,22 +63,11 @@
    "kinds": 24,
    "cover": {
     "expansion": "EBD03",
-    "image_url": "ebd03-007.webp",
-    "cardno": "EBD03-007",
-    "name": "ストレイホロウ・イルガンノ"
+    "image_url": "ebd03-001.webp",
+    "cardno": "EBD03-001",
+    "name": "奔放なる獄炎・ケルベロス"
    },
-   "matches": [
-    {
-     "id": "266711",
-     "name": "NCナイトメア",
-     "class": "ナイトメア",
-     "coverage": 0.545,
-     "kinds": 11,
-     "count": 3,
-     "winner": 1,
-     "key_card": "ストレイホロウ・イルガンノ"
-    }
-   ]
+   "matches": []
   },
   {
    "code": "EBD04",
@@ -195,13 +86,13 @@
    },
    "matches": [
     {
-     "id": "829a1b",
+     "id": "f21215",
      "name": "コントロールビショップ",
      "class": "ビショップ",
-     "coverage": 0.4,
-     "kinds": 7,
-     "count": 6,
-     "winner": 0,
+     "coverage": 0.387,
+     "kinds": 11,
+     "count": 13,
+     "winner": 2,
      "key_card": "ダークオファリング"
     }
    ]
@@ -223,13 +114,13 @@
    },
    "matches": [
     {
-     "id": "e28190",
+     "id": "d6885e",
      "name": "レヴィオンロイヤル",
      "class": "ロイヤル",
-     "coverage": 0.63,
-     "kinds": 12,
-     "count": 10,
-     "winner": 2,
+     "coverage": 0.635,
+     "kinds": 11,
+     "count": 5,
+     "winner": 0,
      "key_card": "レヴィオンの魔術師・ミイム"
     }
    ]
@@ -251,13 +142,13 @@
    },
    "matches": [
     {
-     "id": "09e732",
+     "id": "86249b",
      "name": "7ドラゴン",
      "class": "ドラゴン",
-     "coverage": 0.492,
-     "kinds": 9,
-     "count": 3,
-     "winner": 0,
+     "coverage": 0.525,
+     "kinds": 11,
+     "count": 4,
+     "winner": 1,
      "key_card": "オーブキャンサー"
     }
    ]
@@ -308,22 +199,11 @@
    "kinds": 32,
    "cover": {
     "expansion": "DSD01",
-    "image_url": "dsd01a-015.webp",
-    "cardno": "DSD01a-015",
-    "name": "術式の教師・ジル"
+    "image_url": "dsd01a-001.webp",
+    "cardno": "DSD01a-001",
+    "name": "マナリアの魔導姫・アン"
    },
-   "matches": [
-    {
-     "id": "1aed76",
-     "name": "学院ウィッチ",
-     "class": "ウィッチ",
-     "coverage": 0.278,
-     "kinds": 5,
-     "count": 8,
-     "winner": 2,
-     "key_card": "術式の教師・ジル"
-    }
-   ]
+   "matches": []
   },
   {
    "code": "CSD02A",

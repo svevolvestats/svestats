@@ -1,0 +1,35 @@
+{
+  "auto_splits": [],
+  "merges": [
+    {
+      "sources": [],
+      "class": "",
+      "rep_card": "",
+      "name": ""
+    }
+  ],
+  "moves": [
+    { "deck_id": "8UDSL", "date": "2026-12-19", "to": "bf8f26" },
+    { "deck_id": "1UWVAY", "date": "2026-12-27", "to": "d65b7f" },
+    { "deck_id": "X6M56", "date": "2026-12-26", "to": "d65b7f" },
+    { "deck_id": "1UKQQY", "date": "2026-12-20", "to": "d65b7f" },
+    { "deck_id": "1BCTSG", "date": "2026-12-20", "to": "d65b7f" },
+    { "deck_id": "197JHE", "date": "2026-12-19", "to": "d65b7f" }
+  ],
+  "splits": [
+    {
+      "source": "8096e3",
+      "rules": [
+        { "required": ["気高き雷・ロマロニア"], "name": "武闘竜人ドラゴン" },
+        { "required": [], "name": "八獄ドラゴン" }
+      ]
+    },
+    {
+      "source": "d65b7f",
+      "rules": [
+        { "required": ["どこにでもいるフツーの女の子・メグ"], "name": "闇風グラブル" },
+        { "required": [], "name": "風水グラブル" }
+      ]
+    }
+  ]
+}
