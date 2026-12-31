@@ -9057,25 +9057,11 @@
     "release_date": "2024-07-19",
     "set_name": "Gloryfinder Bundle #1 “Guide to Glory”",
     "prints": {
-      "BP04-026": "BP04-026EN"
-    }
-  },
-  "BP04-027": {
-    "name": "Chivalrous Charge",
-    "text": "Select a Commander follower on your field and deal X damage to each enemy follower on the field. X equals the selected follower's attack.",
-    "keywords": [],
-    "card_type": [
-      "Spell"
-    ],
-    "trait_en": [
-      "Commander"
-    ],
-    "cardno": "BP04-027EN",
-    "img": "BP04/BP04-027EN.webp",
-    "release_date": "2024-04-12",
-    "set_name": "Booster Set #4 “Cosmic Mythos”",
-    "prints": {
+      "BP04-026": "BP04-026EN",
       "BP04-027": "BP04-027EN"
+    },
+    "print_names": {
+      "BP04-027": "Chivalrous Charge"
     }
   },
   "BP04-028": {
@@ -9518,25 +9504,11 @@
     "release_date": "2024-04-12",
     "set_name": "Booster Set #4 “Cosmic Mythos”",
     "prints": {
-      "BP04-049": "BP04-049EN"
-    }
-  },
-  "BP04-050": {
-    "name": "Show of Loyalty",
-    "text": "Give your leader Defense+3. Draw a card. Earth Rite: Draw 2 instead.",
-    "keywords": [],
-    "card_type": [
-      "Spell"
-    ],
-    "trait_en": [
-      "Mage"
-    ],
-    "cardno": "BP04-050EN",
-    "img": "BP04/BP04-050EN.webp",
-    "release_date": "2024-04-12",
-    "set_name": "Booster Set #4 “Cosmic Mythos”",
-    "prints": {
+      "BP04-049": "BP04-049EN",
       "BP04-050": "BP04-050EN"
+    },
+    "print_names": {
+      "BP04-050": "Show of Loyalty"
     }
   },
   "BP04-051": {
@@ -9857,27 +9829,11 @@
     "set_name": "Gloryfinder Starter Deck \"Treacherous Ambitions\"",
     "prints": {
       "BP04-066": "BP04-066EN",
+      "BP04-067": "BP04-067EN",
       "BP04-P18": "BP04-P18EN"
-    }
-  },
-  "BP04-067": {
-    "name": "Guren Revolt",
-    "text": "【Quick】\nYou may play this card for 5 more play points.\nSelect an enemy follower on the field and banish it. If you played this card for 5 more play points, instead of banishing that follower, banish each enemy follower on the field.",
-    "keywords": [
-      "Quick"
-    ],
-    "card_type": [
-      "Spell"
-    ],
-    "trait_en": [
-      "Wyrmkin"
-    ],
-    "cardno": "BP04-067EN",
-    "img": "BP04/BP04-067EN.webp",
-    "release_date": "2024-04-12",
-    "set_name": "Booster Set #4 “Cosmic Mythos”",
-    "prints": {
-      "BP04-067": "BP04-067EN"
+    },
+    "print_names": {
+      "BP04-067": "Guren Revolt"
     }
   },
   "BP04-068": {
@@ -11330,7 +11286,8 @@
     "set_name": "Booster Set #5 “Omens Eternal”",
     "prints": {
       "BP05-001": "BP05-001EN",
-      "BP05-SL01": "BP05-SL01EN"
+      "BP05-SL01": "BP05-SL01EN",
+      "BP20-R01": "BP05-R001EN"
     }
   },
   "BP05-002": {
@@ -11355,7 +11312,8 @@
     "prints": {
       "BP05-002": "BP05-002EN",
       "BP05-SL02": "BP05-SL02EN",
-      "BP05-U01": "BP05-U01EN"
+      "BP05-U01": "BP05-U01EN",
+      "BP20-R02": "BP05-R002EN"
     }
   },
   "BP05-003": {
@@ -11697,7 +11655,8 @@
     "set_name": "Booster Set #5 “Omens Eternal”",
     "prints": {
       "BP05-018": "BP05-018EN",
-      "BP05-SL04": "BP05-SL04EN"
+      "BP05-SL04": "BP05-SL04EN",
+      "BP20-R03": "BP05-R018EN"
     }
   },
   "BP05-019": {
@@ -11721,7 +11680,8 @@
     "prints": {
       "BP05-019": "BP05-019EN",
       "BP05-SL05": "BP05-SL05EN",
-      "BP05-U02": "BP05-U02EN"
+      "BP05-U02": "BP05-U02EN",
+      "BP20-R04": "BP05-R019EN"
     }
   },
   "BP05-020": {
@@ -12053,7 +12013,8 @@
     "set_name": "Booster Set #5 “Omens Eternal”",
     "prints": {
       "BP05-035": "BP05-035EN",
-      "BP05-SL07": "BP05-SL07EN"
+      "BP05-SL07": "BP05-SL07EN",
+      "BP20-R05": "BP05-R035EN"
     }
   },
   "BP05-036": {
@@ -12074,7 +12035,8 @@
     "set_name": "Booster Set #5 “Omens Eternal”",
     "prints": {
       "BP05-036": "BP05-036EN",
-      "BP05-SL08": "BP05-SL08EN"
+      "BP05-SL08": "BP05-SL08EN",
+      "BP20-R06": "BP05-R036EN"
     }
   },
   "BP05-037": {
@@ -12097,7 +12059,9 @@
     "prints": {
       "BP05-037": "BP05-037EN",
       "BP05-SL09": "BP05-SL09EN",
-      "BP05-U03": "BP05-U03EN"
+      "BP05-U03": "BP05-U03EN",
+      "BP20-PR01": "BP20-SP01EN",
+      "BP20-R07": "BP05-R037EN"
     }
   },
   "BP05-038": {
@@ -12421,6 +12385,7 @@
     "prints": {
       "BP05-052": "BP05-052EN",
       "BP05-SL10": "BP05-SL10EN",
+      "BP20-R08": "BP05-R052EN",
       "SP01-028": "SP01-028EN",
       "SP01-SL28": "SP01-SL28EN",
       "SP01-SP18": "SP01-SP18EN",
@@ -12447,6 +12412,7 @@
       "BP05-053": "BP05-053EN",
       "BP05-SL11": "BP05-SL11EN",
       "BP05-U04": "BP05-U04EN",
+      "BP20-R09": "BP05-R053EN",
       "SP01-029": "SP01-029EN",
       "SP01-SL29": "SP01-SL29EN",
       "SP01-SP19": "SP01-SP19EN",
@@ -12789,7 +12755,8 @@
     "prints": {
       "BP05-069": "BP05-069EN",
       "BP05-SL13": "BP05-SL13EN",
-      "BP05-U05": "BP05-U05EN"
+      "BP05-U05": "BP05-U05EN",
+      "BP20-R10": "BP05-R069EN"
     }
   },
   "BP05-070": {
@@ -12812,7 +12779,8 @@
     "set_name": "Booster Set #5 “Omens Eternal”",
     "prints": {
       "BP05-070": "BP05-070EN",
-      "BP05-SL14": "BP05-SL14EN"
+      "BP05-SL14": "BP05-SL14EN",
+      "BP20-R11": "BP05-R070EN"
     }
   },
   "BP05-071": {
@@ -12833,7 +12801,8 @@
     "set_name": "Booster Set #5 “Omens Eternal”",
     "prints": {
       "BP05-071": "BP05-071EN",
-      "BP05-SL15": "BP05-SL15EN"
+      "BP05-SL15": "BP05-SL15EN",
+      "BP20-R12": "BP05-R071EN"
     }
   },
   "BP05-072": {
@@ -13151,7 +13120,8 @@
     "set_name": "Booster Set #5 “Omens Eternal”",
     "prints": {
       "BP05-086": "BP05-086EN",
-      "BP05-SL16": "BP05-SL16EN"
+      "BP05-SL16": "BP05-SL16EN",
+      "BP20-R13": "BP05-R086EN"
     }
   },
   "BP05-087": {
@@ -13173,7 +13143,8 @@
     "prints": {
       "BP05-087": "BP05-087EN",
       "BP05-SL17": "BP05-SL17EN",
-      "BP05-U06": "BP05-U06EN"
+      "BP05-U06": "BP05-U06EN",
+      "BP20-R14": "BP05-R087EN"
     }
   },
   "BP05-088": {
@@ -13507,7 +13478,8 @@
     "set_name": "Booster Set #5 “Omens Eternal”",
     "prints": {
       "BP05-103": "BP05-103EN",
-      "BP05-SL19": "BP05-SL19EN"
+      "BP05-SL19": "BP05-SL19EN",
+      "BP20-R15": "BP05-R103EN"
     }
   },
   "BP05-104": {
@@ -13527,7 +13499,8 @@
     "set_name": "Booster Set #5 “Omens Eternal”",
     "prints": {
       "BP05-104": "BP05-104EN",
-      "BP05-SL20": "BP05-SL20EN"
+      "BP05-SL20": "BP05-SL20EN",
+      "BP20-R16": "BP05-R104EN"
     }
   },
   "BP05-105": {
@@ -13550,6 +13523,7 @@
       "BP05-105": "BP05-105EN",
       "BP05-SL21": "BP05-SL21EN",
       "BP05-U07": "BP05-U07EN",
+      "BP20-R17": "BP05-R105EN",
       "PR-096": "PR-126EN"
     }
   },
@@ -17892,7 +17866,8 @@
     "prints": {
       "BP07-070": "BP07-070EN",
       "BP07-SL14": "BP07-SL14EN",
-      "BP07-U05": "BP07-U05EN"
+      "BP07-U05": "BP07-U05EN",
+      "BP21-PR01": "BP21-SP02EN"
     }
   },
   "BP07-071": {
@@ -23149,7 +23124,8 @@
     "prints": {
       "BP09-071": "BP09-091EN",
       "BP09-SL15": "BP09-SL21EN",
-      "BP09-U05": "BP09-U05EN"
+      "BP09-U05": "BP09-U05EN",
+      "BP22-R10": "BP09-R091EN"
     }
   },
   "BP09-072": {
@@ -26994,7 +26970,8 @@
     "prints": {
       "BP11-003": "BP11-003EN",
       "BP11-SL03": "BP11-SL03EN",
-      "BP11-U01": "BP11-U01EN"
+      "BP11-U01": "BP11-U01EN",
+      "BP21-PR02": "BP11-R003EN"
     }
   },
   "BP11-004": {
@@ -30918,7 +30895,8 @@
     "prints": {
       "BP12-071": "BP12-071EN",
       "BP12-SL20": "BP12-SL20EN",
-      "BP12-U05": "BP12-U05EN"
+      "BP12-U05": "BP12-U05EN",
+      "EBD03-004": "BP12-R071EN"
     }
   },
   "BP12-072": {
@@ -31882,7 +31860,8 @@
     "prints": {
       "BP13-001": "BP13-001EN",
       "BP13-SL01": "BP13-SL01EN",
-      "BP13-U01": "BP13-U01EN"
+      "BP13-U01": "BP13-U01EN",
+      "BP22-R01": "BP13-R001EN"
     }
   },
   "BP13-002": {
@@ -31907,7 +31886,8 @@
     "prints": {
       "BP13-002": "BP13-002EN",
       "BP13-SL02": "BP13-SL02EN",
-      "BP13-SP01": "BP13-SP01EN"
+      "BP13-SP01": "BP13-SP01EN",
+      "BP22-R02": "BP13-R002EN"
     }
   },
   "BP13-003": {
@@ -32647,7 +32627,8 @@
     "set_name": "Combined Set \"Worldreaver's Descent & Dominion of Darkness\"",
     "prints": {
       "BP13-036": "BP13-036EN",
-      "BP13-SL08": "BP13-SL08EN"
+      "BP13-SL08": "BP13-SL08EN",
+      "BP21-PR07": "BP13-R036EN"
     }
   },
   "BP13-037": {
@@ -33027,7 +33008,8 @@
     "set_name": "Combined Set \"Worldreaver's Descent & Dominion of Darkness\"",
     "prints": {
       "BP13-054": "BP13-054EN",
-      "BP13-SL12": "BP13-SL12EN"
+      "BP13-SL12": "BP13-SL12EN",
+      "BP21-PR11": "BP13-R054EN"
     }
   },
   "BP13-055": {
@@ -33813,6 +33795,7 @@
     "set_name": "Combined Set \"Worldreaver's Descent & Dominion of Darkness\"",
     "prints": {
       "BP13-091": "BP13-091EN",
+      "BP22-R14": "BP13-R091EN",
       "PR-415": "PR-410EN"
     }
   },
@@ -33834,6 +33817,7 @@
     "set_name": "Combined Set \"Worldreaver's Descent & Dominion of Darkness\"",
     "prints": {
       "BP13-092": "BP13-092EN",
+      "BP22-R15": "BP13-R092EN",
       "PR-416": "PR-411EN"
     }
   },
@@ -34786,7 +34770,8 @@
     "set_name": "Combined Set \"Banquet of Dreams & Trial of the Omens\"",
     "prints": {
       "BP14-018": "BP14-018EN",
-      "BP14-SL04": "BP14-SL04EN"
+      "BP14-SL04": "BP14-SL04EN",
+      "BP22-R03": "BP14-R018EN"
     }
   },
   "BP14-019": {
@@ -34811,7 +34796,8 @@
     "set_name": "Combined Set \"Banquet of Dreams & Trial of the Omens\"",
     "prints": {
       "BP14-019": "BP14-019EN",
-      "BP14-SL05": "BP14-SL05EN"
+      "BP14-SL05": "BP14-SL05EN",
+      "BP22-R04": "BP14-R019EN"
     }
   },
   "BP14-020": {
@@ -35896,7 +35882,8 @@
     "set_name": "Combined Set \"Banquet of Dreams & Trial of the Omens\"",
     "prints": {
       "BP14-070": "BP14-070EN",
-      "BP14-SL14": "BP14-SL14EN"
+      "BP14-SL14": "BP14-SL14EN",
+      "BP21-PR12": "BP14-R070EN"
     }
   },
   "BP14-071": {
@@ -35921,6 +35908,7 @@
     "prints": {
       "BP14-071": "BP14-071EN",
       "BP14-SL15": "BP14-SL15EN",
+      "BP21-PR13": "BP14-R071EN",
       "PR-386": "PR-522EN"
     }
   },
@@ -38239,7 +38227,8 @@
     "set_name": "Combined Set \"Banquet of Dreams & Trial of the Omens\"",
     "prints": {
       "BP15-060": "BP15-060EN",
-      "BP15-SL18": "BP15-SL18EN"
+      "BP15-SL18": "BP15-SL18EN",
+      "BP22-R07": "BP15-R060EN"
     }
   },
   "BP15-061": {
@@ -38261,7 +38250,8 @@
     "set_name": "Combined Set \"Banquet of Dreams & Trial of the Omens\"",
     "prints": {
       "BP15-061": "BP15-061EN",
-      "BP15-SL19": "BP15-SL19EN"
+      "BP15-SL19": "BP15-SL19EN",
+      "BP22-R08": "BP15-R061EN"
     }
   },
   "BP15-062": {
@@ -38615,7 +38605,8 @@
     "set_name": "Combined Set \"Banquet of Dreams & Trial of the Omens\"",
     "prints": {
       "BP15-078": "BP15-078EN",
-      "BP15-SL22": "BP15-SL22EN"
+      "BP15-SL22": "BP15-SL22EN",
+      "EBD03-003": "BP15-R078EN"
     }
   },
   "BP15-079": {
@@ -38956,7 +38947,8 @@
     "set_name": "Combined Set \"Banquet of Dreams & Trial of the Omens\"",
     "prints": {
       "BP15-094": "BP15-094EN",
-      "BP15-SL24": "BP15-SL24EN"
+      "BP15-SL24": "BP15-SL24EN",
+      "EBD04-004": "BP15-R094EN"
     }
   },
   "BP15-095": {
@@ -38977,7 +38969,8 @@
     "set_name": "Combined Set \"Banquet of Dreams & Trial of the Omens\"",
     "prints": {
       "BP15-095": "BP15-095EN",
-      "BP15-SL25": "BP15-SL25EN"
+      "BP15-SL25": "BP15-SL25EN",
+      "EBD04-005": "BP15-R095EN"
     }
   },
   "BP15-096": {
@@ -39370,7 +39363,8 @@
     "prints": {
       "BP15-113": "BP15-113EN",
       "BP15-SL29": "BP15-SL29EN",
-      "BP15-SP02": "BP15-SP02EN"
+      "BP15-SP02": "BP15-SP02EN",
+      "BP22-R16": "BP15-R113EN"
     }
   },
   "BP15-114": {
@@ -39391,7 +39385,8 @@
     "prints": {
       "BP15-114": "BP15-114EN",
       "BP15-SL30": "BP15-SL30EN",
-      "BP15-U07": "BP15-U07EN"
+      "BP15-U07": "BP15-U07EN",
+      "BP22-R17": "BP15-R114EN"
     }
   },
   "BP15-115": {
@@ -39914,7 +39909,8 @@
     "release_date": "2026-03-27",
     "set_name": "Booster Set \"New World Genesis\"",
     "prints": {
-      "BP16-007": "BP16-007EN"
+      "BP16-007": "BP16-007EN",
+      "PR-626": "PR-396EN"
     }
   },
   "BP16-008": {
@@ -69754,6 +69750,272 @@
       "SP01-U13": "SP01-U13EN"
     }
   },
+  "DSD01a-006": {
+    "name": "Owen, Knight of Mysteria",
+    "text": "Rush.\n【Fanfare】 If there are at least 5 Academic cards in your cemetery, give this follower Attack+1/Defense+1 and Assail.\nStrike - Put a Mysterian Missile token into your EX area.",
+    "keywords": [
+      "Fanfare"
+    ],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Mage",
+      "Academic"
+    ],
+    "cardno": "BP09-044EN",
+    "img": "BP09/BP09-044EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01a-006": "BP09-044EN",
+      "DSD01a-P01": "BP09-P13EN"
+    }
+  },
+  "DSD01a-008": {
+    "name": "Anne's Sorcery",
+    "text": "Choose one of the following. (1) Select an enemy leader or enemy follower on the field. Deal it 4 damage and draw a card. (2) Cost 3: Select an enemy leader or enemy follower on the field. If there are at least 10 Academic cards in your cemetery, deal it 8 damage and draw 2 cards.",
+    "keywords": [],
+    "card_type": [
+      "Spell"
+    ],
+    "trait_en": [
+      "Mage",
+      "Academic",
+      "Princess"
+    ],
+    "cardno": "BP09-046EN",
+    "img": "BP09/BP09-046EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01a-008": "BP09-046EN",
+      "DSD01a-P02": "BP09-P14EN"
+    }
+  },
+  "DSD01a-009": {
+    "name": "Grea's Ember",
+    "text": "【Quick】\nSelect an enemy follower on the field and deal it 2 damage. If there are at least 5 Academic cards in your cemetery, deal 3 damage instead.",
+    "keywords": [
+      "Quick"
+    ],
+    "card_type": [
+      "Spell"
+    ],
+    "trait_en": [
+      "Mage",
+      "Academic",
+      "Princess"
+    ],
+    "cardno": "BP09-047EN",
+    "img": "BP09/BP09-047EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "BP21-PR10": "BP09-R047EN",
+      "DSD01a-009": "BP09-047EN",
+      "DSD01a-P03": "BP09-P15EN"
+    }
+  },
+  "DSD01a-010": {
+    "name": "Vayle, Mysterian Summoner",
+    "text": "【Evolve】 Cost 1: Evolve this follower.",
+    "keywords": [
+      "Evolve"
+    ],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Mage",
+      "Arcanaform",
+      "Academic"
+    ],
+    "cardno": "BP09-051EN",
+    "img": "BP09/BP09-051EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01a-010": "BP09-051EN",
+      "DSD01a-P04": "BP09-P18EN"
+    }
+  },
+  "DSD01a-011": {
+    "name": "Vayle, Mysterian Summoner",
+    "text": "On Evolve - Look at the top 5 cards of your deck. You may put up to 2 Academic cards that cost 2 or less from among them into your EX area. They cost 2 less to play this turn. Put the rest on the bottom of your deck in any order.",
+    "keywords": [],
+    "card_type": [
+      "Follower",
+      "Evolved"
+    ],
+    "trait_en": [
+      "Mage",
+      "Arcanaform",
+      "Academic"
+    ],
+    "cardno": "BP09-052EN",
+    "img": "BP09/BP09-052EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01a-011": "BP09-052EN",
+      "DSD01a-P05": "BP09-P19EN"
+    }
+  },
+  "DSD01a-014": {
+    "name": "Mysterian Knowledge",
+    "text": "As an additional cost to play this card, reveal 2 Academic cards from your hand.\n----------\nDraw a card. Put a Mysterian Missile token into your EX area.",
+    "keywords": [],
+    "card_type": [
+      "Spell"
+    ],
+    "trait_en": [
+      "Mage",
+      "Academic"
+    ],
+    "cardno": "BP09-053EN",
+    "img": "BP09/BP09-053EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01a-014": "BP09-053EN",
+      "DSD01a-P06": "BP09-P20EN"
+    }
+  },
+  "DSD01a-015": {
+    "name": "Mr. Bertrand, Magic Mentor",
+    "text": "【Fanfare】 Choose one of the following. (1) Put a Mysterian Missile token into your EX area. (2) Select an Academic spell in your cemetery and, if there are at least 5 Academic cards in your cemetery, add it to your hand.",
+    "keywords": [
+      "Fanfare"
+    ],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Mage",
+      "Academic"
+    ],
+    "cardno": "BP09-060EN",
+    "img": "BP09/BP09-060EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01a-015": "BP09-060EN",
+      "DSD01a-P07": "BP09-P22EN"
+    }
+  },
+  "DSD01b-001": {
+    "name": "Romelia, Lightning Striker",
+    "text": "【Evolve】 Cost 1: Evolve this follower.\nBane.\n【Last Words】 If there's an Aftershock on your field, place a lightning counter on each Aftershock on your field. If not, summon one.",
+    "keywords": [
+      "Evolve",
+      "Last Words"
+    ],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Dragonewt",
+      "Draconic Duelist"
+    ],
+    "cardno": "BP09-065EN",
+    "img": "BP09/BP09-065EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01b-001": "BP09-065EN",
+      "DSD01b-SL01": "BP09-SL16EN"
+    }
+  },
+  "DSD01b-002": {
+    "name": "Romelia, Lightning Striker",
+    "text": "Assail. Bane.\nOn Evolve - Select an enemy follower on the field and, if there's an amulet on your field, deal it 3 damage.\n【Last Words】 If there's an Aftershock on your field, place a lightning counter on each Aftershock on your field. If not, summon one.",
+    "keywords": [
+      "Last Words"
+    ],
+    "card_type": [
+      "Follower",
+      "Evolved"
+    ],
+    "trait_en": [
+      "Dragonewt",
+      "Draconic Duelist"
+    ],
+    "cardno": "BP09-066EN",
+    "img": "BP09/BP09-066EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01b-002": "BP09-066EN",
+      "DSD01b-SL02": "BP09-SL17EN"
+    }
+  },
+  "DSD01b-003": {
+    "name": "Masamune, Raging Dragon",
+    "text": "Bane.\n【Fanfare】 If there are at least 3 Draconic Duelist cards on your field, give this follower Attack+2/Defense+2 and Storm.",
+    "keywords": [
+      "Fanfare"
+    ],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Dragonheart",
+      "Draconic Duelist"
+    ],
+    "cardno": "BP09-067EN",
+    "img": "BP09/BP09-067EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01b-003": "BP09-067EN",
+      "DSD01b-SL03": "BP09-SL18EN"
+    }
+  },
+  "DSD01b-006": {
+    "name": "Poseidon",
+    "text": "Ward.\n【Fanfare】 Search your deck for up to 2 Draconic Duelist followers with different names that cost 2 or less, summon them, then shuffle your deck.",
+    "keywords": [
+      "Fanfare"
+    ],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Marine",
+      "Draconic Duelist"
+    ],
+    "cardno": "BP09-071EN",
+    "img": "BP09/BP09-071EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01b-006": "BP09-071EN",
+      "DSD01b-P01": "BP09-P25EN"
+    }
+  },
+  "DSD01b-007": {
+    "name": "Pure-Voiced Dragoon",
+    "text": "【Fanfare】 Search your deck for a Draconic Duelist follower that costs 4 or less, summon it, then shuffle your deck. If Overflow is active for you, give your leader Defense+3.",
+    "keywords": [
+      "Fanfare"
+    ],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Dragonheart",
+      "Draconic Duelist"
+    ],
+    "cardno": "BP09-072EN",
+    "img": "BP09/BP09-072EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01b-007": "BP09-072EN",
+      "DSD01b-P02": "BP09-P26EN"
+    }
+  },
   "DSD01b-010": {
     "name": "Katakura Kojuro",
     "text": "【Evolve】 Cost 1: Evolve this follower.\n【Fanfare】 Select another Draconic Duelist follower on your field and, if Overflow is active for you, give it Attack+1/Defense+1.",
@@ -69774,6 +70036,91 @@
     "prints": {
       "DSD01b-010": "BP09-077EN",
       "DSD01b-P03": "BP09-P29EN"
+    }
+  },
+  "DSD01b-011": {
+    "name": "Katakura Kojuro",
+    "text": "On Evolve - Look at the top 4 cards of your deck. You may reveal a Draconic Duelist follower from among them and add it to your hand. Put the rest on the bottom of your deck in any order.",
+    "keywords": [],
+    "card_type": [
+      "Follower",
+      "Evolved"
+    ],
+    "trait_en": [
+      "Draconic Duelist"
+    ],
+    "cardno": "BP09-078EN",
+    "img": "BP09/BP09-078EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01b-011": "BP09-078EN",
+      "DSD01b-P04": "BP09-P30EN"
+    }
+  },
+  "DSD01b-012": {
+    "name": "Dragoon Scyther",
+    "text": "Bane.\nWhile there's another Draconic Duelist card on your field, this follower has Storm.",
+    "keywords": [],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Dragonheart",
+      "Draconic Duelist"
+    ],
+    "cardno": "BP09-079EN",
+    "img": "BP09/BP09-079EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01b-012": "BP09-079EN",
+      "DSD01b-P05": "BP09-P31EN"
+    }
+  },
+  "DSD01b-013": {
+    "name": "Gargouille",
+    "text": "Rush. Ward.\n【Fanfare】 If there are at least 3 Draconic Duelist cards on your field, draw 2 cards.",
+    "keywords": [
+      "Fanfare"
+    ],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Draconic Duelist",
+      "Dragonewt",
+      "Cutthroat"
+    ],
+    "cardno": "BP09-080EN",
+    "img": "BP09/BP09-080EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01b-013": "BP09-080EN",
+      "DSD01b-P06": "BP09-P32EN"
+    }
+  },
+  "DSD01b-016": {
+    "name": "Hypersonic Dragonewt",
+    "text": "While there's another Draconic Duelist card on your field, this follower has Rush and Assail.\n【Fanfare】 Cost 1: If Overflow is active for you, search your deck for a Hypersonic Dragonewt, summon it, then shuffle your deck.",
+    "keywords": [
+      "Fanfare"
+    ],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Dragonewt",
+      "Draconic Duelist"
+    ],
+    "cardno": "BP09-087EN",
+    "img": "BP09/BP09-087EN.webp",
+    "release_date": "2025-04-11",
+    "set_name": "Booster Set #9 \"Duet of Dawn and Dusk\"",
+    "prints": {
+      "DSD01b-016": "BP09-087EN",
+      "DSD01b-P07": "BP09-P34EN"
     }
   },
   "ECP01-001": {
@@ -69999,6 +70346,7 @@
     "release_date": "2025-12-19",
     "set_name": "EX Crossover Set \"Umamusume: Pretty Derby\"",
     "prints": {
+      "BP22-R18": "ECP01-R010EN",
       "BP22-SL30": "BP22-SL30EN",
       "ECP01-010": "ECP01-010EN",
       "ECP01-SL05": "ECP01-SL05EN",
@@ -70024,6 +70372,7 @@
     "release_date": "2025-12-19",
     "set_name": "EX Crossover Set \"Umamusume: Pretty Derby\"",
     "prints": {
+      "BP22-R19": "ECP01-R011EN",
       "BP22-SL31": "BP22-SL31EN",
       "ECP01-011": "ECP01-011EN",
       "ECP01-SL06": "ECP01-SL06EN",
@@ -70072,6 +70421,7 @@
     "release_date": "2025-12-19",
     "set_name": "EX Crossover Set \"Umamusume: Pretty Derby\"",
     "prints": {
+      "BP22-R20": "ECP01-R013EN",
       "BP22-SL32": "BP22-SL32EN",
       "ECP01-013": "ECP01-013EN",
       "ECP01-SL08": "ECP01-SL08EN",
@@ -70205,6 +70555,7 @@
     "release_date": "2025-12-19",
     "set_name": "EX Crossover Set \"Umamusume: Pretty Derby\"",
     "prints": {
+      "BP22-R21": "ECP01-R019EN",
       "BP22-SL33": "BP22-SL33EN",
       "ECP01-019": "ECP01-019EN",
       "ECP01-SL09": "ECP01-SL09EN",
@@ -70228,6 +70579,7 @@
     "release_date": "2025-12-19",
     "set_name": "EX Crossover Set \"Umamusume: Pretty Derby\"",
     "prints": {
+      "BP22-R22": "ECP01-R020EN",
       "BP22-SL34": "BP22-SL34EN",
       "ECP01-020": "ECP01-020EN",
       "ECP01-SL10": "ECP01-SL10EN",
@@ -70480,6 +70832,7 @@
     "release_date": "2025-12-19",
     "set_name": "EX Crossover Set \"Umamusume: Pretty Derby\"",
     "prints": {
+      "BP22-R23": "ECP01-R031EN",
       "BP22-SL35": "BP22-SL35EN",
       "ECP01-031": "ECP01-031EN",
       "ECP01-SL16": "ECP01-SL16EN",
@@ -70890,6 +71243,7 @@
     "release_date": "2025-12-19",
     "set_name": "EX Crossover Set \"Umamusume: Pretty Derby\"",
     "prints": {
+      "BP22-R24": "ECP01-R049EN",
       "BP22-SL36": "BP22-SL36EN",
       "ECP01-049": "ECP01-049EN",
       "ECP01-SL24": "ECP01-SL24EN",
@@ -74939,6 +75293,26 @@
       "BP16-P06": "BP16-P06EN"
     }
   },
+  "SD07-012": {
+    "name": "Jeno, Levin Axeraider",
+    "text": "When this is discarded, look at the top card of your deck. If it's a Levin card, you may reveal it and add it to your hand.\n----------\nWhile there are at least 5 Levin cards in your cemetery, this has Storm.",
+    "keywords": [],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Officer",
+      "Beast",
+      "Levin"
+    ],
+    "cardno": "BP16-031EN",
+    "img": "BP16/BP16-031EN.webp",
+    "release_date": "2026-03-27",
+    "set_name": "Booster Set \"New World Genesis\"",
+    "prints": {
+      "SD07-012": "BP16-031EN"
+    }
+  },
   "SD07-LD01": {
     "name": "Marie Malisse",
     "text": "",
@@ -74949,6 +75323,93 @@
     "trait_en": [],
     "cardno": "SDD02-LD01EN",
     "img": "SDD02/SDD02-LD01EN.webp"
+  },
+  "SD08-001": {
+    "name": "Forte, Blackwing Dragoon",
+    "text": "Storm. Intimidate.\n【Fanfare】 If you have 10 max play points, give this Attack+1 and Aura.",
+    "keywords": [
+      "Fanfare"
+    ],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Dragonheart"
+    ],
+    "cardno": "BP16-057EN",
+    "img": "BP16/BP16-057EN.webp",
+    "release_date": "2026-03-27",
+    "set_name": "Booster Set \"New World Genesis\"",
+    "prints": {
+      "BP16-056": "BP16-057EN",
+      "BP16-SL14": "BP16-SL14EN",
+      "BP16-U04": "BP16-U04EN",
+      "PR-444": "PR-449EN"
+    }
+  },
+  "SD08-007": {
+    "name": "Liu Feng, Goldennote Ward",
+    "text": "【Evolve】 Cost 1: Evolve this.",
+    "keywords": [
+      "Evolve"
+    ],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Dragonheart",
+      "Dragonewt"
+    ],
+    "cardno": "BP16-062EN",
+    "img": "BP16/BP16-062EN.webp",
+    "release_date": "2026-03-27",
+    "set_name": "Booster Set \"New World Genesis\"",
+    "prints": {
+      "BP16-061": "BP16-062EN",
+      "BP16-P13": "BP16-P13EN"
+    }
+  },
+  "SD08-008": {
+    "name": "Liu Feng, Goldennote Ward",
+    "text": "On Evolve - Select an enemy follower on the field and deal it 3 damage.\nOn Super-Evolve - Increase your max play points by 1. Give your leader Defense+2.",
+    "keywords": [],
+    "card_type": [
+      "Follower",
+      "Evolved"
+    ],
+    "trait_en": [
+      "Dragonheart",
+      "Dragonewt"
+    ],
+    "cardno": "BP16-063EN",
+    "img": "BP16/BP16-063EN.webp",
+    "release_date": "2026-03-27",
+    "set_name": "Booster Set \"New World Genesis\"",
+    "prints": {
+      "BP16-062": "BP16-063EN",
+      "BP16-P14": "BP16-P14EN"
+    }
+  },
+  "SD08-011": {
+    "name": "Zahar, Stormwave Dragoon",
+    "text": "When this is discarded, look at the top 2 cards of your deck. You may reveal a Dragoncraft card that costs 7 or more from among them and add it to your hand. Put the rest on the bottom of your deck in any order.\n----------\n【Fanfare】 Look at the top 3 cards of your deck. You may summon a Dragoncraft follower not named Zahar, Stormwave Dragoon from among them. Put the rest on the bottom of your deck in any order.",
+    "keywords": [
+      "Fanfare"
+    ],
+    "card_type": [
+      "Follower"
+    ],
+    "trait_en": [
+      "Dragonheart",
+      "Marine"
+    ],
+    "cardno": "BP16-070EN",
+    "img": "BP16/BP16-070EN.webp",
+    "release_date": "2026-03-27",
+    "set_name": "Booster Set \"New World Genesis\"",
+    "prints": {
+      "SD08-011": "BP16-070EN"
+    }
   },
   "SD08-LD01": {
     "name": "Galan",
