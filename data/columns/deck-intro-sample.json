@@ -1,0 +1,1953 @@
+{
+  "meta": {
+    "slug": "deck-intro-sample",
+    "title": "【表示確認用】先輩のデッキ紹介サンプル",
+    "description": "ace / meter ブロックの表示確認用。公開しない。",
+    "author": {
+      "name": "エース先輩（自動）"
+    },
+    "date": "2026-12-31",
+    "published": false,
+    "period": "2026-11-30~2026-12-13",
+    "archetypes": [],
+    "unlisted": true
+  },
+  "doc": {
+    "type": "doc",
+    "content": [
+      {
+        "type": "callout",
+        "attrs": {
+          "tone": "warn"
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "この記事は吹き出し・位置バーの表示確認用サンプルです。",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "内容は以前の期間のもので、公開用ではありません。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {},
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "先輩のデッキ紹介コーナー、はじまります！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "大会の集計とは別に、先輩の感覚でデッキの性格をご紹介しますね♪"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "強い・弱いのお話ではありません",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "よ！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {
+          "mood": "calm"
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "目盛りの位置は、今回のデッキ同士でくらべたものです。"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "地上戦は場のフォロワーさんで削る戦い方、空中戦は疾走や能力ダメージで場を飛び越える戦い方です！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meters",
+        "attrs": {
+          "caption": "今回のデッキ一覧",
+          "axes": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い"
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "tone": "terra"
+            }
+          ],
+          "rows": [
+            {
+              "label": "闇グラブル",
+              "steps": [
+                3,
+                2
+              ]
+            },
+            {
+              "label": "水グラブル",
+              "steps": [
+                5,
+                3
+              ]
+            },
+            {
+              "label": "光グラブル",
+              "steps": [
+                4,
+                3
+              ]
+            },
+            {
+              "label": "風グラブル",
+              "steps": [
+                1,
+                1
+              ]
+            },
+            {
+              "label": "侮蔑ドラゴン",
+              "steps": [
+                4,
+                5
+              ]
+            },
+            {
+              "label": "風水グラブル",
+              "steps": [
+                1,
+                1
+              ]
+            },
+            {
+              "label": "レヴィオンロイヤル",
+              "steps": [
+                4,
+                3
+              ]
+            },
+            {
+              "label": "火グラブル",
+              "steps": [
+                4,
+                4
+              ]
+            },
+            {
+              "label": "学院ウィッチ",
+              "steps": [
+                4,
+                4
+              ]
+            },
+            {
+              "label": "土グラブル",
+              "steps": [
+                3,
+                2
+              ]
+            },
+            {
+              "label": "守護ビショップ",
+              "steps": [
+                5,
+                2
+              ]
+            },
+            {
+              "label": "宴楽ナイトメア",
+              "steps": [
+                2,
+                5
+              ]
+            },
+            {
+              "label": "闇風グラブル",
+              "steps": [
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "闇グラブル",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/f902f2?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {
+          "mood": "calm"
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "速さはちょうど真ん中あたり、マイペースなデッキですね！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "フォロワーさんを並べて戦うのが基本のようです。ときどき空からも失礼します！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "削り役は"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "CP05-074"
+                }
+              },
+              {
+                "type": "text",
+                "text": "！能力でじわじわ、ときにはどかんと削ります！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 3
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 2,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "CP05-074"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-072"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-107"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "size": "s",
+          "caption": "キーカード",
+          "items": [
+            {
+              "cards": [
+                "CP05-065"
+              ]
+            },
+            {
+              "cards": [
+                "CP05-110"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "水グラブル",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/8a96b0?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {
+          "mood": "calm"
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "時間をかけるほど味が出る、煮込み料理みたいなデッキですね！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "殴り合いもするし、飛び越えもする。欲張りさんです♪"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "CP05-007"
+                }
+              },
+              {
+                "type": "text",
+                "text": "さんが殴って削る、というのが基本の形みたいです♪"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 5
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 3,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "CP05-007"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-008"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-038"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "光グラブル",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/a3f7ef?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {},
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "序盤はおとなしめ、後半にかけてエンジンがかかるタイプです！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "地上も空中も、どっちもいけちゃう器用なデッキですね！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "殴るより先に"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "CP05-105"
+                }
+              },
+              {
+                "type": "text",
+                "text": "の能力が飛んでいきます！せっかちですね……。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 4
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 3,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "CP05-105"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-001"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-021"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "size": "s",
+          "caption": "キーカード",
+          "items": [
+            {
+              "cards": [
+                "CP05-070"
+              ]
+            },
+            {
+              "cards": [
+                "CP05-078"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "風グラブル",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/63d209?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {
+          "mood": "smug"
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "序盤からぐいぐい、まっしぐらです！見ていて気持ちいいくらい速いですね！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "戦いの舞台はもっぱら地上です！フォロワーさん同士でがっぷり組み合います！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "いちばんよく殴っているのは"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "CP05-034"
+                }
+              },
+              {
+                "type": "text",
+                "text": "さんですね！お疲れさまです！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 1
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 1,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "CP05-034"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-036"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-064"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "size": "s",
+          "caption": "キーカード",
+          "items": [
+            {
+              "cards": [
+                "CP05-003"
+              ]
+            },
+            {
+              "cards": [
+                "CP05-110"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "侮蔑ドラゴン",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/51f9fa?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {
+          "mood": "calm"
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "急いではいないようです。準備の時間もしっかり楽しむタイプですね！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "戦いの舞台はほとんど空の上です！場を飛び越えて、びゅーんと削っていきます！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "打点はおもに"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "BP05-052"
+                }
+              },
+              {
+                "type": "text",
+                "text": "の能力ダメージです！殴らなくても削れちゃうんですね。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 4
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 5,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "BP05-052"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "BP15-057"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "BP08-063"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "size": "s",
+          "caption": "キーカード",
+          "items": [
+            {
+              "cards": [
+                "BP15-057"
+              ]
+            },
+            {
+              "cards": [
+                "SD04-002"
+              ]
+            },
+            {
+              "cards": [
+                "BP20-067"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "風水グラブル",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/2640cd?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {
+          "mood": "smug"
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "ゆっくりお茶を飲むひまもありません！駆け足で決めにいくデッキです！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "とにかく場に並べて、みんなで殴る！わかりやすくて気持ちいいですね♪"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "おもに"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "CP05-038"
+                }
+              },
+              {
+                "type": "text",
+                "text": "の能力で削っていくようです。場を越えて届くのがにくいですね♪"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 1
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 1,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "CP05-038"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-036"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-064"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "レヴィオンロイヤル",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/e28190?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {},
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "あわてない、あわてない。じっくり準備してから動くデッキですね♪"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "場で戦う日もあれば、頭の上を飛び越える日もあるみたいです！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "BP21-022"
+                }
+              },
+              {
+                "type": "text",
+                "text": "の能力が主砲みたいです！撃ちますよー！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 4
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 3,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "BP21-022"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "BP18-023"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "SD07-001"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "size": "s",
+          "caption": "キーカード",
+          "items": [
+            {
+              "cards": [
+                "BP21-022"
+              ]
+            },
+            {
+              "cards": [
+                "SD07-012"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "火グラブル",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/8d23eb?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {},
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "前半は静かに、後半でにぎやかに。そんな進み方のデッキみたいです♪"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "どちらかといえば空中派、場を飛び越えて削るのが好きみたいです！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "CP05-002"
+                }
+              },
+              {
+                "type": "text",
+                "text": "の能力ダメージが頼みの綱みたいです！ぴしっと当てていきます！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 4
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 4,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "CP05-002"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-056"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-025"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "学院ウィッチ",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/1aed76?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {
+          "mood": "calm"
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "少しゆっくりめ、腰をすえて戦うタイプみたいです！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "疾走や能力ダメージがお気に入りのようですね！場はほどほどに、です。"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "打点はおもに"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "BP19-040"
+                }
+              },
+              {
+                "type": "text",
+                "text": "さんの攻撃です！頼りにされてますね！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 4
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 4,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "BP19-040"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "BP13-039"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "DSD01a-008"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "size": "s",
+          "caption": "キーカード",
+          "items": [
+            {
+              "cards": [
+                "BP17-054"
+              ]
+            },
+            {
+              "cards": [
+                "BP21-052"
+              ]
+            },
+            {
+              "cards": [
+                "BP21-037"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "土グラブル",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/491cc5?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {
+          "mood": "calm"
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "急ぎすぎず、のんびりしすぎず。ほどよい足どりのデッキです♪"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "地上戦が得意科目みたいです！場を作ってから削っていきます♪"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "削るお仕事は、おもに"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "CP05-054"
+                }
+              },
+              {
+                "type": "text",
+                "text": "の能力におまかせのようですね！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 3
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 2,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "CP05-054"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-020"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃・能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-060"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃・能力"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "size": "s",
+          "caption": "キーカード",
+          "items": [
+            {
+              "cards": [
+                "CP05-110"
+              ]
+            },
+            {
+              "cards": [
+                "CP05-015"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "守護ビショップ",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/eb44a1?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {
+          "mood": "sly"
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "今回のなかでは、いちばんののんびり屋さんグループですね♪"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "どちらかといえば地上派、場のフォロワーさんに頑張ってもらうデッキです！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "BP06-090"
+                }
+              },
+              {
+                "type": "text",
+                "text": "さんが攻撃と能力の両方で削っていくようです！大忙しですね！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 5
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 2,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "BP06-090"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃・能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-105"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "BP15-097"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "size": "s",
+          "caption": "キーカード",
+          "items": [
+            {
+              "cards": [
+                "BP06-090"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "宴楽ナイトメア",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/4303df?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {},
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "わりと早めに勝負をつけたがる、前のめりなデッキですね！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "場のフォロワーさんの頭の上を、遠慮なく飛び越えちゃいます！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "おもに"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "BP14-072"
+                }
+              },
+              {
+                "type": "text",
+                "text": "さんで削ります。攻撃も能力も、どっちも任されちゃってます！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 2
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 5,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "BP14-072"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃・能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "BP14-085"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "BP21-081"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "size": "s",
+          "caption": "キーカード",
+          "items": [
+            {
+              "cards": [
+                "BP14-077"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "闇風グラブル",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "/archetype/5954f1?period=2026-11-30~2026-12-13"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ace",
+        "attrs": {
+          "mood": "smug"
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "とにかく速いんです！よーいドンで、もう走り出しちゃってます！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "場のフォロワーさんたちが主役です！正面からの殴り合い、大好きみたいですね！"
+              },
+              {
+                "type": "hard_break"
+              },
+              {
+                "type": "text",
+                "text": "打点のまんなかにいるのは"
+              },
+              {
+                "type": "card",
+                "attrs": {
+                  "oid": "CP05-074"
+                }
+              },
+              {
+                "type": "text",
+                "text": "ですね。能力ダメージ、たっぷりお届けします！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "meter",
+        "attrs": {
+          "rows": [
+            {
+              "label": "速さ",
+              "left": "早い",
+              "right": "遅い",
+              "step": 1
+            },
+            {
+              "label": "戦い方",
+              "left": "地上戦",
+              "right": "空中戦",
+              "step": 1,
+              "tone": "terra"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "attrs": {
+          "caption": "ダメージ源（主にこのカードで削る）",
+          "items": [
+            {
+              "cards": [
+                "CP05-074"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "能力"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-072"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃"
+                }
+              ]
+            },
+            {
+              "cards": [
+                "CP05-107"
+              ],
+              "text": [
+                {
+                  "type": "text",
+                  "text": "攻撃・能力"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

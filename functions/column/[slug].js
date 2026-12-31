@@ -61,12 +61,12 @@ function injectOG(html, { title, description, imageUrl, pageUrl, canonical }) {
 </head>`);
   return out;
 }
-async function serveNoindex(context) {
+async function serveNoindex(context, status = 404) {
   const origin = new URL(context.request.url).origin;
   const indexRes = await context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
   const html = (await indexRes.text()).replace(/<link rel="canonical"[^>]*>/g, "").replace("</head>", '  <meta name="robots" content="noindex" />\n</head>');
   return new Response(html, {
-    status: 404,
+    status,
     headers: {
       "Content-Type": "text/html;charset=UTF-8",
       "Cache-Control": "public, max-age=30",
@@ -141,7 +141,14 @@ async function onRequest(context) {
   }
   const slug = String(params.slug || "");
   const col = Array.isArray(index) ? index.find((c) => c.slug === slug) : null;
-  if (!col) return serveNoindex(context);
+  if (!col) {
+    let exists = false;
+    if (/^[a-z0-9-]{1,80}$/.test(slug) && slug !== "index") {
+      const head = await fetch(`${origin}/data/columns/${slug}.json`, { method: "HEAD" }).catch(() => null);
+      exists = !!head?.ok && (head.headers.get("content-type") || "").includes("json");
+    }
+    return serveNoindex(context, exists ? 200 : 404);
+  }
   try {
     let imageUrl = null;
     if (col.cover) {
