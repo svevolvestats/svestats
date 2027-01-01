@@ -2,6 +2,1146 @@
   "generated_at": "2027-01-01",
   "expansions": [
     {
+      "expansion": "BP23",
+      "name": "ブースターパック「舞い踊る六華」",
+      "release_date": "2027-01-29",
+      "card_eval": false,
+      "eval_group": "class",
+      "totals": {
+        "LG": 27,
+        "GR": 28,
+        "SR": 27,
+        "BR": 36
+      },
+      "total_count": 118,
+      "main_count": 118,
+      "main_totals": {
+        "LG": 27,
+        "GR": 28,
+        "SR": 27,
+        "BR": 36
+      },
+      "revealed_count": 6,
+      "n_layouts": 101219287136,
+      "unique": false,
+      "classes": [
+        "エルフ",
+        "ロイヤル",
+        "ウィッチ",
+        "ドラゴン",
+        "ナイトメア",
+        "ビショップ",
+        "ニュートラル"
+      ],
+      "rarities": [
+        "LG",
+        "GR",
+        "SR",
+        "BR"
+      ],
+      "cells": {
+        "エルフ|LG": {
+          "class": "エルフ",
+          "rarity": "LG",
+          "slots": [
+            {
+              "num": 1,
+              "cardno": "BP23-001",
+              "status": "confirmed"
+            },
+            {
+              "num": 2,
+              "cardno": "BP23-002",
+              "status": "confirmed"
+            },
+            {
+              "num": 3,
+              "cardno": "BP23-003",
+              "status": "revealed",
+              "oracle_id": "BP23-003",
+              "kind": "base"
+            },
+            {
+              "num": 4,
+              "cardno": "BP23-004",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 1,
+          "confirmed_count": 2,
+          "estimated_count": 1,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "エルフ|GR": {
+          "class": "エルフ",
+          "rarity": "GR",
+          "slots": [
+            {
+              "num": 5,
+              "cardno": "BP23-005",
+              "status": "revealed",
+              "oracle_id": "BP23-005",
+              "kind": "base"
+            },
+            {
+              "num": 6,
+              "cardno": "BP23-006",
+              "status": "revealed",
+              "oracle_id": "BP23-006",
+              "kind": "evolve"
+            },
+            {
+              "num": 7,
+              "cardno": "BP23-007",
+              "status": "estimated"
+            },
+            {
+              "num": 8,
+              "cardno": "BP23-008",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 2,
+          "confirmed_count": 0,
+          "estimated_count": 2,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 1
+        },
+        "エルフ|SR": {
+          "class": "エルフ",
+          "rarity": "SR",
+          "slots": [
+            {
+              "num": 9,
+              "cardno": "BP23-009",
+              "status": "estimated"
+            },
+            {
+              "num": 10,
+              "cardno": "BP23-010",
+              "status": "estimated"
+            },
+            {
+              "num": 11,
+              "cardno": "BP23-011",
+              "status": "estimated"
+            },
+            {
+              "num": 12,
+              "cardno": "BP23-012",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "エルフ|BR": {
+          "class": "エルフ",
+          "rarity": "BR",
+          "slots": [
+            {
+              "num": 13,
+              "cardno": "BP23-013",
+              "status": "estimated"
+            },
+            {
+              "num": 14,
+              "cardno": "BP23-014",
+              "status": "estimated"
+            },
+            {
+              "num": 15,
+              "cardno": "BP23-015",
+              "status": "estimated"
+            },
+            {
+              "num": 16,
+              "cardno": "BP23-016",
+              "status": "estimated"
+            },
+            {
+              "num": 17,
+              "cardno": "BP23-017",
+              "status": "estimated"
+            },
+            {
+              "num": 18,
+              "cardno": "BP23-018",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 6,
+          "size": 6,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ロイヤル|LG": {
+          "class": "ロイヤル",
+          "rarity": "LG",
+          "slots": [
+            {
+              "num": 19,
+              "cardno": "BP23-019",
+              "status": "estimated"
+            },
+            {
+              "num": 20,
+              "cardno": "BP23-020",
+              "status": "estimated"
+            },
+            {
+              "num": 21,
+              "cardno": "BP23-021",
+              "status": "estimated"
+            },
+            {
+              "num": 22,
+              "cardno": "BP23-022",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ロイヤル|GR": {
+          "class": "ロイヤル",
+          "rarity": "GR",
+          "slots": [
+            {
+              "num": 23,
+              "cardno": "BP23-023",
+              "status": "estimated"
+            },
+            {
+              "num": 24,
+              "cardno": "BP23-024",
+              "status": "estimated"
+            },
+            {
+              "num": 25,
+              "cardno": "BP23-025",
+              "status": "estimated"
+            },
+            {
+              "num": 26,
+              "cardno": "BP23-026",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ロイヤル|SR": {
+          "class": "ロイヤル",
+          "rarity": "SR",
+          "slots": [
+            {
+              "num": 27,
+              "cardno": "BP23-027",
+              "status": "estimated"
+            },
+            {
+              "num": 28,
+              "cardno": "BP23-028",
+              "status": "estimated"
+            },
+            {
+              "num": 29,
+              "cardno": "BP23-029",
+              "status": "estimated"
+            },
+            {
+              "num": 30,
+              "cardno": "BP23-030",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ロイヤル|BR": {
+          "class": "ロイヤル",
+          "rarity": "BR",
+          "slots": [
+            {
+              "num": 31,
+              "cardno": "BP23-031",
+              "status": "estimated"
+            },
+            {
+              "num": 32,
+              "cardno": "BP23-032",
+              "status": "estimated"
+            },
+            {
+              "num": 33,
+              "cardno": "BP23-033",
+              "status": "estimated"
+            },
+            {
+              "num": 34,
+              "cardno": "BP23-034",
+              "status": "estimated"
+            },
+            {
+              "num": 35,
+              "cardno": "BP23-035",
+              "status": "estimated"
+            },
+            {
+              "num": 36,
+              "cardno": "BP23-036",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 6,
+          "size": 6,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ウィッチ|LG": {
+          "class": "ウィッチ",
+          "rarity": "LG",
+          "slots": [
+            {
+              "num": 37,
+              "cardno": "BP23-037",
+              "status": "estimated"
+            },
+            {
+              "num": 38,
+              "cardno": "BP23-038",
+              "status": "estimated"
+            },
+            {
+              "num": 39,
+              "cardno": "BP23-039",
+              "status": "estimated"
+            },
+            {
+              "num": 40,
+              "cardno": "BP23-040",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ウィッチ|GR": {
+          "class": "ウィッチ",
+          "rarity": "GR",
+          "slots": [
+            {
+              "num": 41,
+              "cardno": "BP23-041",
+              "status": "estimated"
+            },
+            {
+              "num": 42,
+              "cardno": "BP23-042",
+              "status": "estimated"
+            },
+            {
+              "num": 43,
+              "cardno": "BP23-043",
+              "status": "estimated"
+            },
+            {
+              "num": 44,
+              "cardno": "BP23-044",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ウィッチ|SR": {
+          "class": "ウィッチ",
+          "rarity": "SR",
+          "slots": [
+            {
+              "num": 45,
+              "cardno": "BP23-045",
+              "status": "estimated"
+            },
+            {
+              "num": 46,
+              "cardno": "BP23-046",
+              "status": "estimated"
+            },
+            {
+              "num": 47,
+              "cardno": "BP23-047",
+              "status": "estimated"
+            },
+            {
+              "num": 48,
+              "cardno": "BP23-048",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ウィッチ|BR": {
+          "class": "ウィッチ",
+          "rarity": "BR",
+          "slots": [
+            {
+              "num": 49,
+              "cardno": "BP23-049",
+              "status": "estimated"
+            },
+            {
+              "num": 50,
+              "cardno": "BP23-050",
+              "status": "estimated"
+            },
+            {
+              "num": 51,
+              "cardno": "BP23-051",
+              "status": "estimated"
+            },
+            {
+              "num": 52,
+              "cardno": "BP23-052",
+              "status": "estimated"
+            },
+            {
+              "num": 53,
+              "cardno": "BP23-053",
+              "status": "estimated"
+            },
+            {
+              "num": 54,
+              "cardno": "BP23-054",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 6,
+          "size": 6,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ドラゴン|LG": {
+          "class": "ドラゴン",
+          "rarity": "LG",
+          "slots": [
+            {
+              "num": 55,
+              "cardno": "BP23-055",
+              "status": "estimated"
+            },
+            {
+              "num": 56,
+              "cardno": "BP23-056",
+              "status": "estimated"
+            },
+            {
+              "num": 57,
+              "cardno": "BP23-057",
+              "status": "estimated"
+            },
+            {
+              "num": 58,
+              "cardno": "BP23-058",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ドラゴン|GR": {
+          "class": "ドラゴン",
+          "rarity": "GR",
+          "slots": [
+            {
+              "num": 59,
+              "cardno": "BP23-059",
+              "status": "estimated"
+            },
+            {
+              "num": 60,
+              "cardno": "BP23-060",
+              "status": "estimated"
+            },
+            {
+              "num": 61,
+              "cardno": "BP23-061",
+              "status": "estimated"
+            },
+            {
+              "num": 62,
+              "cardno": "BP23-062",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ドラゴン|SR": {
+          "class": "ドラゴン",
+          "rarity": "SR",
+          "slots": [
+            {
+              "num": 63,
+              "cardno": "BP23-063",
+              "status": "estimated"
+            },
+            {
+              "num": 64,
+              "cardno": "BP23-064",
+              "status": "estimated"
+            },
+            {
+              "num": 65,
+              "cardno": "BP23-065",
+              "status": "estimated"
+            },
+            {
+              "num": 66,
+              "cardno": "BP23-066",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ドラゴン|BR": {
+          "class": "ドラゴン",
+          "rarity": "BR",
+          "slots": [
+            {
+              "num": 67,
+              "cardno": "BP23-067",
+              "status": "estimated"
+            },
+            {
+              "num": 68,
+              "cardno": "BP23-068",
+              "status": "estimated"
+            },
+            {
+              "num": 69,
+              "cardno": "BP23-069",
+              "status": "estimated"
+            },
+            {
+              "num": 70,
+              "cardno": "BP23-070",
+              "status": "estimated"
+            },
+            {
+              "num": 71,
+              "cardno": "BP23-071",
+              "status": "estimated"
+            },
+            {
+              "num": 72,
+              "cardno": "BP23-072",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 6,
+          "size": 6,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ナイトメア|LG": {
+          "class": "ナイトメア",
+          "rarity": "LG",
+          "slots": [
+            {
+              "num": 73,
+              "cardno": "BP23-073",
+              "status": "estimated"
+            },
+            {
+              "num": 74,
+              "cardno": "BP23-074",
+              "status": "estimated"
+            },
+            {
+              "num": 75,
+              "cardno": "BP23-075",
+              "status": "estimated"
+            },
+            {
+              "num": 76,
+              "cardno": "BP23-076",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ナイトメア|GR": {
+          "class": "ナイトメア",
+          "rarity": "GR",
+          "slots": [
+            {
+              "num": 77,
+              "cardno": "BP23-077",
+              "status": "estimated"
+            },
+            {
+              "num": 78,
+              "cardno": "BP23-078",
+              "status": "estimated"
+            },
+            {
+              "num": 79,
+              "cardno": "BP23-079",
+              "status": "estimated"
+            },
+            {
+              "num": 80,
+              "cardno": "BP23-080",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ナイトメア|SR": {
+          "class": "ナイトメア",
+          "rarity": "SR",
+          "slots": [
+            {
+              "num": 81,
+              "cardno": "BP23-081",
+              "status": "estimated"
+            },
+            {
+              "num": 82,
+              "cardno": "BP23-082",
+              "status": "estimated"
+            },
+            {
+              "num": 83,
+              "cardno": "BP23-083",
+              "status": "estimated"
+            },
+            {
+              "num": 84,
+              "cardno": "BP23-084",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ナイトメア|BR": {
+          "class": "ナイトメア",
+          "rarity": "BR",
+          "slots": [
+            {
+              "num": 85,
+              "cardno": "BP23-085",
+              "status": "estimated"
+            },
+            {
+              "num": 86,
+              "cardno": "BP23-086",
+              "status": "estimated"
+            },
+            {
+              "num": 87,
+              "cardno": "BP23-087",
+              "status": "estimated"
+            },
+            {
+              "num": 88,
+              "cardno": "BP23-088",
+              "status": "estimated"
+            },
+            {
+              "num": 89,
+              "cardno": "BP23-089",
+              "status": "estimated"
+            },
+            {
+              "num": 90,
+              "cardno": "BP23-090",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 6,
+          "size": 6,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ビショップ|LG": {
+          "class": "ビショップ",
+          "rarity": "LG",
+          "slots": [
+            {
+              "num": 91,
+              "cardno": "BP23-091",
+              "status": "estimated"
+            },
+            {
+              "num": 92,
+              "cardno": "BP23-092",
+              "status": "estimated"
+            },
+            {
+              "num": 93,
+              "cardno": "BP23-093",
+              "status": "estimated"
+            },
+            {
+              "num": 94,
+              "cardno": "BP23-094",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ビショップ|GR": {
+          "class": "ビショップ",
+          "rarity": "GR",
+          "slots": [
+            {
+              "num": 95,
+              "cardno": "BP23-095",
+              "status": "estimated"
+            },
+            {
+              "num": 96,
+              "cardno": "BP23-096",
+              "status": "estimated"
+            },
+            {
+              "num": 97,
+              "cardno": "BP23-097",
+              "status": "estimated"
+            },
+            {
+              "num": 98,
+              "cardno": "BP23-098",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ビショップ|SR": {
+          "class": "ビショップ",
+          "rarity": "SR",
+          "slots": [
+            {
+              "num": 99,
+              "cardno": "BP23-099",
+              "status": "estimated"
+            },
+            {
+              "num": 100,
+              "cardno": "BP23-100",
+              "status": "estimated"
+            },
+            {
+              "num": 101,
+              "cardno": "BP23-101",
+              "status": "estimated"
+            },
+            {
+              "num": 102,
+              "cardno": "BP23-102",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 4,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ビショップ|BR": {
+          "class": "ビショップ",
+          "rarity": "BR",
+          "slots": [
+            {
+              "num": 103,
+              "cardno": "BP23-103",
+              "status": "estimated"
+            },
+            {
+              "num": 104,
+              "cardno": "BP23-104",
+              "status": "estimated"
+            },
+            {
+              "num": 105,
+              "cardno": "BP23-105",
+              "status": "estimated"
+            },
+            {
+              "num": 106,
+              "cardno": "BP23-106",
+              "status": "confirmed"
+            },
+            {
+              "num": 107,
+              "cardno": "BP23-107",
+              "status": "confirmed"
+            },
+            {
+              "num": 108,
+              "cardno": "BP23-108",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 2,
+          "estimated_count": 4,
+          "size": 6,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ニュートラル|LG": {
+          "class": "ニュートラル",
+          "rarity": "LG",
+          "slots": [
+            {
+              "num": 109,
+              "cardno": "BP23-109",
+              "status": "revealed",
+              "oracle_id": "BP23-109",
+              "kind": "base"
+            },
+            {
+              "num": 110,
+              "cardno": "BP23-110",
+              "status": "revealed",
+              "oracle_id": "BP23-110",
+              "kind": "evolve"
+            },
+            {
+              "num": 111,
+              "cardno": "BP23-111",
+              "status": "confirmed"
+            }
+          ],
+          "revealed_count": 2,
+          "confirmed_count": 1,
+          "estimated_count": 0,
+          "size": 3,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 1
+        },
+        "ニュートラル|GR": {
+          "class": "ニュートラル",
+          "rarity": "GR",
+          "slots": [
+            {
+              "num": 112,
+              "cardno": "BP23-112",
+              "status": "estimated"
+            },
+            {
+              "num": 113,
+              "cardno": "BP23-113",
+              "status": "confirmed"
+            },
+            {
+              "num": 114,
+              "cardno": "BP23-114",
+              "status": "confirmed"
+            },
+            {
+              "num": 115,
+              "cardno": "BP23-115",
+              "status": "revealed",
+              "oracle_id": "BP23-115",
+              "kind": "base"
+            }
+          ],
+          "revealed_count": 1,
+          "confirmed_count": 2,
+          "estimated_count": 1,
+          "size": 4,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ニュートラル|SR": {
+          "class": "ニュートラル",
+          "rarity": "SR",
+          "slots": [
+            {
+              "num": 116,
+              "cardno": "BP23-116",
+              "status": "estimated"
+            },
+            {
+              "num": 117,
+              "cardno": "BP23-117",
+              "status": "estimated"
+            },
+            {
+              "num": 118,
+              "cardno": "BP23-118",
+              "status": "estimated"
+            }
+          ],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 3,
+          "size": 3,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 1,
+          "evolve_revealed": 0
+        },
+        "ニュートラル|BR": {
+          "class": "ニュートラル",
+          "rarity": "BR",
+          "slots": [],
+          "revealed_count": 0,
+          "confirmed_count": 0,
+          "estimated_count": 0,
+          "size": 0,
+          "size_status": "estimated",
+          "advance": 0,
+          "evolve_pred": 0,
+          "evolve_revealed": 0
+        }
+      },
+      "appendix": null,
+      "tokens": {
+        "count": 18,
+        "reprint_count": 4,
+        "revealed_count": 4,
+        "slots": [
+          {
+            "num": 1,
+            "cardno": "BP23-T01",
+            "status": "confirmed"
+          },
+          {
+            "num": 2,
+            "cardno": "BP23-T02",
+            "status": "confirmed"
+          },
+          {
+            "num": 3,
+            "cardno": "BP23-T03",
+            "status": "confirmed"
+          },
+          {
+            "num": 4,
+            "cardno": "BP23-T04",
+            "status": "confirmed"
+          },
+          {
+            "num": 5,
+            "cardno": "BP23-T05",
+            "status": "confirmed"
+          },
+          {
+            "num": 6,
+            "cardno": "BP23-T06",
+            "status": "confirmed"
+          },
+          {
+            "num": 7,
+            "cardno": "BP23-T07",
+            "status": "confirmed"
+          },
+          {
+            "num": 8,
+            "cardno": "BP23-T08",
+            "status": "confirmed"
+          },
+          {
+            "num": 9,
+            "cardno": "BP23-T09",
+            "status": "confirmed"
+          },
+          {
+            "num": 10,
+            "cardno": "BP23-T10",
+            "status": "revealed",
+            "oracle_id": "BP23-T10"
+          },
+          {
+            "num": 11,
+            "cardno": "BP23-T11",
+            "status": "revealed",
+            "oracle_id": "BP23-T11"
+          },
+          {
+            "num": 12,
+            "cardno": "BP23-T12",
+            "status": "revealed",
+            "oracle_id": "BP23-T12"
+          },
+          {
+            "num": 13,
+            "cardno": "BP23-T13",
+            "status": "revealed",
+            "oracle_id": "BP23-T13"
+          },
+          {
+            "num": 14,
+            "cardno": "BP23-T14",
+            "status": "confirmed"
+          },
+          {
+            "num": 15,
+            "cardno": "BP23-T15",
+            "status": "confirmed",
+            "reprint": true
+          },
+          {
+            "num": 16,
+            "cardno": "BP23-T16",
+            "status": "confirmed",
+            "reprint": true
+          },
+          {
+            "num": 17,
+            "cardno": "BP23-T17",
+            "status": "confirmed",
+            "reprint": true
+          },
+          {
+            "num": 18,
+            "cardno": "BP23-T18",
+            "status": "confirmed",
+            "reprint": true
+          }
+        ]
+      }
+    },
+    {
       "expansion": "CP05",
       "name": "コラボパック「グランブルーファンタジー」",
       "release_date": "2026-11-27",
