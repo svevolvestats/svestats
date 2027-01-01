@@ -129,6 +129,30 @@ async function serveWithOG(context, ogProps) {
   });
 }
 
+// ../../scraper/column_summary.mjs
+var plain = (n) => n.type === "text" ? n.text || "" : n.type === "ruby" ? n.attrs?.base || "" : (n.content || []).map(plain).join("");
+function excerpt(doc, max = 120) {
+  for (const n of doc?.content || []) {
+    if (n.type !== "paragraph") continue;
+    const s = plain(n).replace(/\s+/g, " ").trim();
+    if (s) return s.length > max ? `${s.slice(0, max)}\u2026` : s;
+  }
+  return "";
+}
+function coverCard(doc) {
+  let chip = null;
+  const walk = (n) => {
+    if (n.type === "cards") return n.attrs?.items?.find((it) => it.cards?.length)?.cards[0] || null;
+    if (n.type === "card" && !chip) chip = n.attrs?.oid;
+    for (const c of n.content || []) {
+      const r = walk(c);
+      if (r) return r;
+    }
+    return null;
+  };
+  return walk(doc || {}) || chip;
+}
+
 // column/[slug].js
 async function onRequest(context) {
   const { params, request } = context;
@@ -140,14 +164,20 @@ async function onRequest(context) {
     return serveIndex(context);
   }
   const slug = String(params.slug || "");
-  const col = Array.isArray(index) ? index.find((c) => c.slug === slug) : null;
-  if (!col) {
-    let exists = false;
+  let col = Array.isArray(index) ? index.find((c) => c.slug === slug) : null;
+  const listed = !!col;
+  if (!listed) {
+    let res = null;
     if (/^[a-z0-9-]{1,80}$/.test(slug) && slug !== "index") {
-      const head = await fetch(`${origin}/data/columns/${slug}.json`, { method: "HEAD" }).catch(() => null);
-      exists = !!head?.ok && (head.headers.get("content-type") || "").includes("json");
+      res = await fetch(`${origin}/data/columns/${slug}.json`).catch(() => null);
     }
-    return serveNoindex(context, exists ? 200 : 404);
+    if (!res?.ok || !(res.headers.get("content-type") || "").includes("json")) return serveNoindex(context);
+    try {
+      const { meta = {}, doc } = await res.json();
+      col = { title: meta.title, excerpt: meta.description || excerpt(doc), cover: meta.cover || coverCard(doc) };
+    } catch {
+      return serveNoindex(context, 200);
+    }
   }
   try {
     let imageUrl = null;
@@ -155,16 +185,16 @@ async function onRequest(context) {
       const shard = await fetchJson(`${origin}/data/og/cards/${ogShard(col.cover)}.json`).catch(() => null);
       imageUrl = shard?.[String(col.cover).toLowerCase()]?.[2] || null;
     }
-    const canonical = pathCanonical(origin, `/column/${slug}`);
+    const pageUrl = pathCanonical(origin, `/column/${slug}`);
     return await serveWithOG(context, {
       title: `${col.title || "\u8A18\u4E8B"} | \u30A8\u30DC\u30EB\u30F4\u7D71\u8A08\u5C40`,
       description: col.excerpt || "\u30A8\u30DC\u30EB\u30F4\u7D71\u8A08\u5C40\u306E\u8A18\u4E8B",
       imageUrl,
-      pageUrl: canonical,
-      canonical
+      pageUrl,
+      ...listed ? { canonical: pageUrl } : { noindex: "follow" }
     });
   } catch {
-    return serveIndex(context);
+    return listed ? serveIndex(context) : serveNoindex(context, 200);
   }
 }
 export {
