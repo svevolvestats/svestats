@@ -106,20 +106,26 @@ async function serveWithOG(context, ogProps) {
 }
 
 // crunch.js
+function defaultPack(expansions) {
+  const todayJst = new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10);
+  const onSale = (e) => e.release_date ? e.release_date <= todayJst : e.released === true;
+  const sorted = [...expansions].sort((a, b) => (a.release_date || "9999").localeCompare(b.release_date || "9999"));
+  return sorted.find((e) => !onSale(e) && (e.revealed_count || 0) > 0) || sorted.at(-1);
+}
 async function onRequest(context) {
-  const { request, env } = context;
-  const url = new URL(request.url);
+  const url = new URL(context.request.url);
   const origin = url.origin;
   const expParam = url.searchParams.get("exp");
   try {
     const crunch = await fetchJson(`${origin}/data/crunch.json`);
     const expansions = crunch?.expansions || [];
-    const exp = expansions.find((e) => e.expansion === expParam) || expansions[0];
+    const exp = expansions.find((e) => e.expansion === expParam) || defaultPack(expansions);
     const expLabel = exp ? `${exp.expansion} ${exp.name}` : "";
     const title = exp ? `\u65B0\u5F3E\u30AB\u30FC\u30C9\u756A\u53F7\u63A8\u5B9A ${exp.expansion} | \u30A8\u30DC\u30EB\u30F4\u7D71\u8A08\u5C40` : "\u65B0\u5F3E\u30AB\u30FC\u30C9\u756A\u53F7\u63A8\u5B9A | \u30A8\u30DC\u30EB\u30F4\u7D71\u8A08\u5C40";
     const description = exp ? `Shadowverse EVOLVE ${expLabel} \u306E\u672A\u767A\u58F2\u30AB\u30FC\u30C9\u756A\u53F7\u3092\u3001\u516C\u958B\u6E08\u307F\u30AB\u30FC\u30C9\u3068\u767A\u8868\u30EC\u30A2\u30EA\u30C6\u30A3\u679A\u6570\u304B\u3089\u63A8\u5B9A` : "Shadowverse EVOLVE \u672A\u767A\u58F2\u30D1\u30C3\u30AF\u306E\u30AB\u30FC\u30C9\u756A\u53F7\u3092\u30AF\u30E9\u30B9\u30FB\u30EC\u30A2\u30EA\u30C6\u30A3\u5225\u306B\u63A8\u5B9A";
     const pageUrl = expParam ? `${origin}/crunch?exp=${encodeURIComponent(expParam)}` : `${origin}/crunch`;
-    return await serveWithOG(context, { title, description, pageUrl });
+    const imageUrl = exp ? `${origin}/og/crunch/${exp.expansion}.png?v=${exp.revealed_count || 0}-${exp.tokens?.revealed_count || 0}` : null;
+    return await serveWithOG(context, { title, description, pageUrl, imageUrl });
   } catch {
     return await serveWithOG(context, {
       title: "\u65B0\u5F3E\u30AB\u30FC\u30C9\u756A\u53F7\u63A8\u5B9A | \u30A8\u30DC\u30EB\u30F4\u7D71\u8A08\u5C40",
