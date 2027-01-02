@@ -1,5 +1,6 @@
 // _shared.js
-var CACHE_NAME = "sve-og-v1";
+var CACHE_NAME = `sve-og-${true ? "myea4ggf" : "dev"}`;
+var CACHE_SECONDS = 600;
 async function fetchJson(url) {
   const cache = await caches.open(CACHE_NAME);
   const cached = await cache.match(url);
@@ -8,7 +9,7 @@ async function fetchJson(url) {
   if (!res.ok) throw new Error(`${url} \u2192 ${res.status}`);
   const text = await res.text();
   await cache.put(url, new Response(text, {
-    headers: { "Content-Type": "application/json", "Cache-Control": "max-age=3600" }
+    headers: { "Content-Type": "application/json", "Cache-Control": `max-age=${CACHE_SECONDS}` }
   }));
   return JSON.parse(text);
 }
