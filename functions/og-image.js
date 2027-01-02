@@ -2122,7 +2122,7 @@ var require_escape_html = __commonJS({
 });
 
 // _shared.js
-var CACHE_NAME = `sve-og-${true ? "myea4ggf" : "dev"}`;
+var CACHE_NAME = `sve-og-${true ? "myeaqqpt" : "dev"}`;
 var CACHE_SECONDS = 600;
 async function fetchJson(url) {
   const cache = await caches.open(CACHE_NAME);

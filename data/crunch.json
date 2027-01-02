@@ -21,8 +21,8 @@
         "SR": 27,
         "BR": 36
       },
-      "revealed_count": 8,
-      "n_layouts": 58195892226,
+      "revealed_count": 9,
+      "n_layouts": 39169884376,
       "unique": false,
       "classes": [
         "エルフ",
@@ -165,12 +165,12 @@
             {
               "num": 15,
               "cardno": "BP23-015",
-              "status": "estimated"
+              "status": "confirmed"
             },
             {
               "num": 16,
               "cardno": "BP23-016",
-              "status": "estimated"
+              "status": "confirmed"
             },
             {
               "num": 17,
@@ -184,8 +184,8 @@
             }
           ],
           "revealed_count": 0,
-          "confirmed_count": 0,
-          "estimated_count": 6,
+          "confirmed_count": 2,
+          "estimated_count": 4,
           "size": 6,
           "size_status": "estimated",
           "advance": 0,
@@ -248,12 +248,14 @@
             {
               "num": 26,
               "cardno": "BP23-026",
-              "status": "estimated"
+              "status": "revealed",
+              "oracle_id": "BP23-026",
+              "kind": "base"
             }
           ],
-          "revealed_count": 0,
+          "revealed_count": 1,
           "confirmed_count": 0,
-          "estimated_count": 4,
+          "estimated_count": 3,
           "size": 4,
           "size_status": "estimated",
           "advance": 0,
@@ -1042,7 +1044,7 @@
       "tokens": {
         "count": 18,
         "reprint_count": 4,
-        "revealed_count": 4,
+        "revealed_count": 6,
         "slots": [
           {
             "num": 1,
@@ -1062,12 +1064,14 @@
           {
             "num": 4,
             "cardno": "BP23-T04",
-            "status": "confirmed"
+            "status": "revealed",
+            "oracle_id": "BP23-T04"
           },
           {
             "num": 5,
             "cardno": "BP23-T05",
-            "status": "confirmed"
+            "status": "revealed",
+            "oracle_id": "BP23-T05"
           },
           {
             "num": 6,
