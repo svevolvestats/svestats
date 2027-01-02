@@ -2,7 +2,7 @@
 var define_SPA_ROUTES_default = ["/", "/cards", "/card/:id", "/archetype/:id", "/contact", "/about", "/guide", "/privacy-policy", "/mypage", "/judge", "/changelog", "/card-map", "/lineage", "/recap", "/player/ranking", "/player", "/player/:friendcode", "/venue", "/events", "/venue/:id", "/venue-global", "/venue-global/:id", "/deckbuilder", "/cr", "/card-limit", "/cs-prizes", "/shop-prizes", "/card-limit-predict", "/crunch", "/prices", "/card-eval", "/deck-survey", "/organizer", "/event/:code", "/svgdiff", "/recent-decks", "/tier-list", "/column", "/column/:slug", "/column-editor", "/my-columns", "/board-maker", "/simulator"];
 
 // _shared.js
-var CACHE_NAME = `sve-og-${true ? "myeaqqpt" : "dev"}`;
+var CACHE_NAME = `sve-og-${true ? "myeeyd3f" : "dev"}`;
 var CACHE_SECONDS = 600;
 async function fetchJson(url) {
   const cache = await caches.open(CACHE_NAME);

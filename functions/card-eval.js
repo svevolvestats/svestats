@@ -1,6 +1,6 @@
 // _shared.js
 var R2_BASE = "https://pub-bdbcbaf7e9804fe7a47da87d11c7064c.r2.dev";
-var CACHE_NAME = `sve-og-${true ? "myeaqqpt" : "dev"}`;
+var CACHE_NAME = `sve-og-${true ? "myeeyd3f" : "dev"}`;
 var CACHE_SECONDS = 600;
 async function fetchJson(url) {
   const cache = await caches.open(CACHE_NAME);
